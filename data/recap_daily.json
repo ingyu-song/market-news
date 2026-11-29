@@ -1,13 +1,47 @@
 {
-  "generated_at": "2026-11-29T02:46:23+00:00",
+  "generated_at": "2026-11-29T03:26:57+00:00",
   "mode": "daily",
   "for_date": "2026-11-29",
   "headline": "China / Tariffs / Geopolitics leads today's tape",
-  "summary": "Top topic by coverage: China / Tariffs / Geopolitics. 32 headlines bucketed into 6 editorial themes. X chatter highlights Semiconductor equipment suppliers securing 2028-2029 POs.",
+  "summary": "Top topic by coverage: China / Tariffs / Geopolitics. 36 headlines bucketed into 6 editorial themes. X chatter highlights Semiconductor equipment suppliers securing 2028-2029 POs.",
   "sections": [
     {
       "label": "China / Tariffs / Geopolitics",
       "bullets": [
+        {
+          "lead": "젠슨 황, 이번 주 미 의회 증언…'트럼프 개입'도 도마 위.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "젠슨 황, 이번 주 미 의회 증언…'트럼프 개입'도 도마 위",
+                  "link": "https://n.news.naver.com/mnews/article/055/0001406657?sid=104",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "트럼프가 구한 젠슨 황, 미 의회 시험대에···반도체 우회 공급부터 정...",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "트럼프가 구한 젠슨 황, 미 의회 시험대에···반도체 우회 공급부터 정...",
+                  "link": "https://n.news.naver.com/mnews/article/032/0003485669?sid=104",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
         {
           "lead": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term.",
           "segments": [
@@ -24,40 +58,6 @@
               "x_mentions": []
             }
           ]
-        },
-        {
-          "lead": "Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic.",
-          "segments": [
-            {
-              "text": "",
-              "sources": [
-                {
-                  "title": "Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic",
-                  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkQ2bFBwRmw5eHpGWEJVZXR6VWlTR0pRZkxLM3VrRm9kMTVBMFVJVGRlWnJQNXJzYnBrcjV1VW9RelFvUk1BSVJtY3NqNEU0ckpOU2MtMnFGWHB0WmNVaWJudVYtM2tkODhkTnZDelR1b3lGVFJrY1g4Ny1DQnBEaDNrTHVycHR3TUNDRndIYV9mOWIxWHdXd0hZZVA1bFBMQkwxZ3J3V2pKWUNoWjB2UFM4QmQtMUlaNWUxaVhlQThMbGFCcTBnM1V0YjloZmE0QTdaMFk5S284ZGFDZlE?oc=5",
-                  "source": "Forbes Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge.",
-          "segments": [
-            {
-              "text": "",
-              "sources": [
-                {
-                  "title": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge",
-                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjNGU0w5QzNDM3I2SFhoWUxYMXlDVExQUmVYY2RqdTVocllhYXFITm1WTXRjZXI4VTh6STAwMlhkWjVqbjFRdkthUGd5X2Q3ZFpZVGpwTTZ0a25RRDliZ1hOU1puTlRMcjBQNTNGdHN6cEo0ejVrTDVGWHhkTWpuUTgxeW9sZlZEVDM5ekh5MXc0RUVfYS1aV0g0WE81R3h4OGtaR1JSTGtFTzJv?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
         }
       ]
     },
@@ -65,16 +65,33 @@
       "label": "Fed / Rates / Macro",
       "bullets": [
         {
-          "lead": "1년간 4배 폭풍 성장한 메모리 시장…올해 1조 달러 육박할 듯.",
+          "lead": "반도체는 호황, 가계는 이자 부담…금리 인상에 커지는 온도차.",
           "segments": [
             {
               "text": "",
               "sources": [
                 {
-                  "title": "1년간 4배 폭풍 성장한 메모리 시장…올해 1조 달러 육박할 듯",
-                  "link": "https://www.livebiz.today/news/articleView.html?idxno=207027",
+                  "title": "반도체는 호황, 가계는 이자 부담…금리 인상에 커지는 온도차",
+                  "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611271351376700962",
                   "source": "Naver 뉴스 · 반도체",
                   "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’",
+                  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2g3T2NNRnFfQ3pTa3ZBaldiSjZlOElVeV9ubUJpQWQ4ZXhRRzJ1VWtDZVpXUnhMajVQXzRTemdoVml3WUVoQm9NNzlwd1A3N3BjVm44VExaYWhLelQyTkppcmNxNnRIRElVYnhOUThpcl9uZ3FTQUNIQU1WMk1iLV9YZU5RZ2M0dkhiOFotUk5MRGFxRWg4dzk2MFVJX25sa3RjZVVYeElVR1l4dEx2REFiU0NZZUFndUFvZGFMY29oTFNuZFpCVjFuMjNuSm92?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -97,29 +114,46 @@
               "x_mentions": []
             }
           ]
-        },
-        {
-          "lead": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite.",
-          "segments": [
-            {
-              "text": "",
-              "sources": [
-                {
-                  "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
-                  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
         }
       ]
     },
     {
       "label": "Trump 2.0 / US Policy",
       "bullets": [
+        {
+          "lead": "젠슨 황, 이번 주 미 의회 증언…'트럼프 개입'도 도마 위.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "젠슨 황, 이번 주 미 의회 증언…'트럼프 개입'도 도마 위",
+                  "link": "https://n.news.naver.com/mnews/article/055/0001406657?sid=104",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "트럼프가 구한 젠슨 황, 미 의회 시험대에···반도체 우회 공급부터 정...",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "트럼프가 구한 젠슨 황, 미 의회 시험대에···반도체 우회 공급부터 정...",
+                  "link": "https://n.news.naver.com/mnews/article/032/0003485669?sid=104",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
         {
           "lead": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term.",
           "segments": [
@@ -129,40 +163,6 @@
                 {
                   "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
                   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic.",
-          "segments": [
-            {
-              "text": "",
-              "sources": [
-                {
-                  "title": "Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic",
-                  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkQ2bFBwRmw5eHpGWEJVZXR6VWlTR0pRZkxLM3VrRm9kMTVBMFVJVGRlWnJQNXJzYnBrcjV1VW9RelFvUk1BSVJtY3NqNEU0ckpOU2MtMnFGWHB0WmNVaWJudVYtM2tkODhkTnZDelR1b3lGVFJrY1g4Ny1DQnBEaDNrTHVycHR3TUNDRndIYV9mOWIxWHdXd0hZZVA1bFBMQkwxZ3J3V2pKWUNoWjB2UFM4QmQtMUlaNWUxaVhlQThMbGFCcTBnM1V0YjloZmE0QTdaMFk5S284ZGFDZlE?oc=5",
-                  "source": "Forbes Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Musk Says Google Interested in Renting More Compute from SpaceX.",
-          "segments": [
-            {
-              "text": "",
-              "sources": [
-                {
-                  "title": "Musk Says Google Interested in Renting More Compute from SpaceX",
-                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbFJ0a29wVGQ1VlhSZ3VqUVZndmRaMVQyY1RVUHNvXzA4aDA4OUt6aUlSZGQ0VjZDckl5OWF4cVRaYzdUaHZVV2c2dEdVSUh6bG81ZWZTUGZmTDlpVXBZdG5EbHFpZy1yUXZSeGdsbXgyZDRrRTlOTDZGWk0yRXFqdmJPellfN09hRFI1elV3RDcxaDgzQmRmNmh4M1VRLVdDc2NUTzYzZExqRUFtLThLOFp5bWw?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
@@ -194,23 +194,6 @@
           ]
         },
         {
-          "lead": "A New Figure Emerges in the Nvidia Chip-Smuggling Saga.",
-          "segments": [
-            {
-              "text": "",
-              "sources": [
-                {
-                  "title": "A New Figure Emerges in the Nvidia Chip-Smuggling Saga",
-                  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUlhNXzR5WjJQLVh5WHE1dW1mdFE4MmZreUtrNHRhOVh1NEd5d2p5cjNkSlZRYzY0eU9wZUlfNms4NXM2Z1VnUDdUdnZkR20tekRUX1B4Mm01ZEJTVmFyMWdEdnFjVWFiMkFNZm5tTWtPVmJZV3ktMmdjQjdKQWY0blA1V210MGl3Q0ExTnRsZHpiakQyNWEw?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
           "lead": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge.",
           "segments": [
             {
@@ -226,12 +209,46 @@
               "x_mentions": []
             }
           ]
+        },
+        {
+          "lead": "Samsung hesitates to take on Nvidia in robot chips.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Samsung hesitates to take on Nvidia in robot chips",
+                  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3JYT1AzMlhRR1loX3ZpT3NuZ3B2OW04aktVWUxQRUlBc0NOMGI4SWlpZURPcFV4TWxSMVdFSDZaeXEzX0xaNWN1Z01rNWNVUWlDNXZYOVdLb3ljQzc0TjJGNDRjY20wSllEcVdpcVJwYmdTWmdNTDlhcEItUmcwR1ZhQzEzYnM1MmRWdThRb2U1M3plNFMw?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
         }
       ]
     },
     {
       "label": "Software / Internet / Platforms",
       "bullets": [
+        {
+          "lead": "Why Amazon’s Rival to Starlink Is Struggling to Catch Up With SpaceX.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Why Amazon’s Rival to Starlink Is Struggling to Catch Up With SpaceX",
+                  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWUtZX1p5dVJja3JzN1l2Q1p3VFc2UF9wSEhpNFJqQWZ0ZjJEWkFNV25HR1dLNDJLSXpDckRMN19JZWk5QWhFRGR3YWlwQWtDSDBaSjZLRTI4ZjVmZTFTUUpIOHM1Qm5uSURj?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
         {
           "lead": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More.",
           "segments": [
@@ -265,46 +282,12 @@
               "x_mentions": []
             }
           ]
-        },
-        {
-          "lead": "Netflix’s Best New Movie Has A 90% Rotten Tomatoes Audience Score.",
-          "segments": [
-            {
-              "text": "",
-              "sources": [
-                {
-                  "title": "Netflix’s Best New Movie Has A 90% Rotten Tomatoes Audience Score",
-                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWVsWUMxS09LcGdYR1dmMWZ3ZXFKNVpwOUlFVWZRVFRhTnZ1YmtmbzJGR1hyVnBaa0tWWTlYa1VsNWg4MGl0bkhoMkhsdnJuZzlVMndlNExXVEFieEtoQ3VYQ3BTTTUyNmxWcVViaTIyWFZqV1A4djQtMFo2R3hjSkVCckpIUGpNNHUwbENyb2Jaak9pRWpfbUE5MnNwbUxfWUhNaXlzelhaYTNNVkUwMEluaVQ?oc=5",
-                  "source": "Forbes Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
         }
       ]
     },
     {
       "label": "Memory (DRAM/HBM/NAND)",
       "bullets": [
-        {
-          "lead": "1년간 4배 폭풍 성장한 메모리 시장…올해 1조 달러 육박할 듯.",
-          "segments": [
-            {
-              "text": "",
-              "sources": [
-                {
-                  "title": "1년간 4배 폭풍 성장한 메모리 시장…올해 1조 달러 육박할 듯",
-                  "link": "https://www.livebiz.today/news/articleView.html?idxno=207027",
-                  "source": "Naver 뉴스 · 반도체",
-                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
         {
           "lead": "Samsung, SK Hynix pursue different DRAM designs.",
           "segments": [
@@ -522,6 +505,6 @@
       "change_pct": 0.12
     }
   ],
-  "story_count": 32,
+  "story_count": 36,
   "bucket_count": 11
 }
