@@ -1,39 +1,22 @@
 {
-  "generated_at": "2026-11-28T03:41:24+00:00",
+  "generated_at": "2026-11-29T02:46:23+00:00",
   "mode": "daily",
-  "for_date": "2026-11-28",
+  "for_date": "2026-11-29",
   "headline": "China / Tariffs / Geopolitics leads today's tape",
-  "summary": "Top topic by coverage: China / Tariffs / Geopolitics. 43 headlines bucketed into 6 editorial themes. X chatter highlights Semiconductor equipment suppliers securing 2028-2029 POs.",
+  "summary": "Top topic by coverage: China / Tariffs / Geopolitics. 32 headlines bucketed into 6 editorial themes. X chatter highlights Semiconductor equipment suppliers securing 2028-2029 POs.",
   "sections": [
     {
       "label": "China / Tariffs / Geopolitics",
       "bullets": [
         {
-          "lead": "Opinion | Brace for the Trump-Warren Credit Card.",
+          "lead": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term.",
           "segments": [
             {
               "text": "",
               "sources": [
                 {
-                  "title": "Opinion | Brace for the Trump-Warren Credit Card",
-                  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbFgwV0g0d1ZYMkRHX05sZGo1d2pxOUNFeVNidkcwbmEtQ2J5VkhoMm9HR0hYRXVUX1BCUEYzMDhUVjJhZ3l5SDBQU3F1ZVNrUEV0clVDWkxQWlNWOXNMY2h1YzJjQkVqeUh5bTRvSk1GU3A5QWhBZ3JodzllVWxTU2NIc0tkQQ?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "China’s Cabinet Stresses Market Support in Rare Midday Statement.",
-          "segments": [
-            {
-              "text": "",
-              "sources": [
-                {
-                  "title": "China’s Cabinet Stresses Market Support in Rare Midday Statement",
-                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQak5CQ2hzYk9WT0pEN2JpTjdqdU81V2pWSkxEVmdVcy11NDhqX0RfRngwU3ZXczl6dXFkZXg3aEpPakM2ZTY4QXNJVlpiVEJ2MUs0bUF0MzVJUXd3dWtvWFJna2U2aVhYbTNmM3o1UmZBaGxZRzVCS0JwS1FMYVlUSmltWE1GTkkwdmhxMG5xYi1sNDBDLURIVExoODFYVVhHZkdaa1VyUnFTLTNw?oc=5",
+                  "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
+                  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
@@ -43,16 +26,33 @@
           ]
         },
         {
-          "lead": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang.",
+          "lead": "Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic.",
           "segments": [
             {
               "text": "",
               "sources": [
                 {
-                  "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                  "title": "Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic",
+                  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkQ2bFBwRmw5eHpGWEJVZXR6VWlTR0pRZkxLM3VrRm9kMTVBMFVJVGRlWnJQNXJzYnBrcjV1VW9RelFvUk1BSVJtY3NqNEU0ckpOU2MtMnFGWHB0WmNVaWJudVYtM2tkODhkTnZDelR1b3lGVFJrY1g4Ny1DQnBEaDNrTHVycHR3TUNDRndIYV9mOWIxWHdXd0hZZVA1bFBMQkwxZ3J3V2pKWUNoWjB2UFM4QmQtMUlaNWUxaVhlQThMbGFCcTBnM1V0YjloZmE0QTdaMFk5S284ZGFDZlE?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge",
+                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjNGU0w5QzNDM3I2SFhoWUxYMXlDVExQUmVYY2RqdTVocllhYXFITm1WTXRjZXI4VTh6STAwMlhkWjVqbjFRdkthUGd5X2Q3ZFpZVGpwTTZ0a25RRDliZ1hOU1puTlRMcjBQNTNGdHN6cEo0ejVrTDVGWHhkTWpuUTgxeW9sZlZEVDM5ekh5MXc0RUVfYS1aV0g0WE81R3h4OGtaR1JSTGtFTzJv?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -65,14 +65,14 @@
       "label": "Fed / Rates / Macro",
       "bullets": [
         {
-          "lead": "//靑 \"미래기금 104조는 금융자산\" vs 학계 \"적자국채 찍어 마련\".",
+          "lead": "1년간 4배 폭풍 성장한 메모리 시장…올해 1조 달러 육박할 듯.",
           "segments": [
             {
               "text": "",
               "sources": [
                 {
-                  "title": "//靑 \"미래기금 104조는 금융자산\" vs 학계 \"적자국채 찍어 마련\"",
-                  "link": "https://n.news.naver.com/mnews/article/015/0005359316?sid=100",
+                  "title": "1년간 4배 폭풍 성장한 메모리 시장…올해 1조 달러 육박할 듯",
+                  "link": "https://www.livebiz.today/news/articleView.html?idxno=207027",
                   "source": "Naver 뉴스 · 반도체",
                   "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
                 }
@@ -82,16 +82,16 @@
           ]
         },
         {
-          "lead": "BOE’s Bailey Sees Lower Peak for Inflation if Energy Prices Stay Where They Are.",
+          "lead": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation.",
           "segments": [
             {
               "text": "",
               "sources": [
                 {
-                  "title": "BOE’s Bailey Sees Lower Peak for Inflation if Energy Prices Stay Where They Are",
-                  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2pwMGFrdlZwVnNHTFdvQldXRlRYeUF2bEJLTlJIdGxmOWdHTmN5eEk1MUZsdEFac0I5MFlCaUpUR3BqejZyVXc5WmlWd0N1YUNFZkpWTWRzaF9idVY2YWNnLWhYZ2VJX1kyOGd0TlgwcjNsVWFSME1ZM3U5ZG9UWWNFRHNkaWZVYnZJcGRCTkxEeEhQVnJpdXl5RVZUMGM5UkQ0SGd6RTVaSzBrMmF3azhTalBmVFdqMDJiTUFtY0pHOXRlM2c?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                  "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+                  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -99,16 +99,16 @@
           ]
         },
         {
-          "lead": "ECB officials signal further rate hikes as inflation remains elevated.",
+          "lead": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite.",
           "segments": [
             {
               "text": "",
               "sources": [
                 {
-                  "title": "ECB officials signal further rate hikes as inflation remains elevated",
-                  "link": "https://www.investing.com/news/stock-market-news/ecb-officials-signal-further-rate-hikes-as-inflation-remains-elevated-5054086",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                  "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+                  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -121,16 +121,16 @@
       "label": "Trump 2.0 / US Policy",
       "bullets": [
         {
-          "lead": "Opinion | Brace for the Trump-Warren Credit Card.",
+          "lead": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term.",
           "segments": [
             {
               "text": "",
               "sources": [
                 {
-                  "title": "Opinion | Brace for the Trump-Warren Credit Card",
-                  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbFgwV0g0d1ZYMkRHX05sZGo1d2pxOUNFeVNidkcwbmEtQ2J5VkhoMm9HR0hYRXVUX1BCUEYzMDhUVjJhZ3l5SDBQU3F1ZVNrUEV0clVDWkxQWlNWOXNMY2h1YzJjQkVqeUh5bTRvSk1GU3A5QWhBZ3JodzllVWxTU2NIc0tkQQ?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                  "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
+                  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -138,16 +138,33 @@
           ]
         },
         {
-          "lead": "Trump’s Nvidia intervention has a cost for US stocks.",
+          "lead": "Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic.",
           "segments": [
             {
               "text": "",
               "sources": [
                 {
-                  "title": "Trump’s Nvidia intervention has a cost for US stocks",
-                  "link": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
-                  "source": "Financial Times",
-                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+                  "title": "Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic",
+                  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkQ2bFBwRmw5eHpGWEJVZXR6VWlTR0pRZkxLM3VrRm9kMTVBMFVJVGRlWnJQNXJzYnBrcjV1VW9RelFvUk1BSVJtY3NqNEU0ckpOU2MtMnFGWHB0WmNVaWJudVYtM2tkODhkTnZDelR1b3lGVFJrY1g4Ny1DQnBEaDNrTHVycHR3TUNDRndIYV9mOWIxWHdXd0hZZVA1bFBMQkwxZ3J3V2pKWUNoWjB2UFM4QmQtMUlaNWUxaVhlQThMbGFCcTBnM1V0YjloZmE0QTdaMFk5S284ZGFDZlE?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Musk Says Google Interested in Renting More Compute from SpaceX.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Musk Says Google Interested in Renting More Compute from SpaceX",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbFJ0a29wVGQ1VlhSZ3VqUVZndmRaMVQyY1RVUHNvXzA4aDA4OUt6aUlSZGQ0VjZDckl5OWF4cVRaYzdUaHZVV2c2dEdVSUh6bG81ZWZTUGZmTDlpVXBZdG5EbHFpZy1yUXZSeGdsbXgyZDRrRTlOTDZGWk0yRXFqdmJPellfN09hRFI1elV3RDcxaDgzQmRmNmh4M1VRLVdDc2NUTzYzZExqRUFtLThLOFp5bWw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -160,72 +177,50 @@
       "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang.",
+          "lead": "Nvidia Tells Partners to Pause Shipments to Southeast Asia.",
           "segments": [
             {
               "text": "",
               "sources": [
                 {
-                  "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Trump’s Nvidia intervention has a cost for US stocks.",
-          "segments": [
-            {
-              "text": "",
-              "sources": [
-                {
-                  "title": "Trump’s Nvidia intervention has a cost for US stocks",
-                  "link": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
-                  "source": "Financial Times",
-                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals.",
-          "segments": [
-            {
-              "text": "",
-              "sources": [
-                {
-                  "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-                  "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-                  "source": "CNBC Finance",
-                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Earnings / Guidance",
-      "bullets": [
-        {
-          "lead": "Shein Profit Rises Despite Lower Revenue as It Adapts to Trade Challenges.",
-          "segments": [
-            {
-              "text": "",
-              "sources": [
-                {
-                  "title": "Shein Profit Rises Despite Lower Revenue as It Adapts to Trade Challenges",
-                  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRkJPeGRJc1h0T2dFNG9RdkJOS3JGcnp6Sk53aG9hazRuMEJYbU90OHBMTGlpQ01TYzh0S3lMTkpTdXdzU0tHTlFpc3NtZEdGWkhXU0E1MGdMVHl5YWt5WS1MRjNoaG5EMG1JYlQyMjR0aVBwZ0xSTUhkWmdWRXNBZFFWb0k2VmszZ2g5blFUUUtxOVBZWFBBRHYtSlRWQUphX1AxWk5hVGotN3hFSWNwOHNvNldBYXM?oc=5",
+                  "title": "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
+                  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFER2Vpbl9JMXo5TFF1MFdQemdLcWFENFE0eGhwRS1pWkVyVTJvMFQ3RnRxUURGSjBxbHVMVVlyYzk0N3ZVU0tfb0tJa3NJREFmSzNmbkVWd0xxdDlvLUlqNzQ1bnBmUExWNWxmVTczRG1UNEQzd3NReXh5N2xTU3IwbkRwcDJFT1BXYzExU3NLMVNkZ3RR?oc=5",
                   "source": "WSJ Markets",
                   "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "A New Figure Emerges in the Nvidia Chip-Smuggling Saga.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "A New Figure Emerges in the Nvidia Chip-Smuggling Saga",
+                  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUlhNXzR5WjJQLVh5WHE1dW1mdFE4MmZreUtrNHRhOVh1NEd5d2p5cjNkSlZRYzY0eU9wZUlfNms4NXM2Z1VnUDdUdnZkR20tekRUX1B4Mm01ZEJTVmFyMWdEdnFjVWFiMkFNZm5tTWtPVmJZV3ktMmdjQjdKQWY0blA1V210MGl3Q0ExTnRsZHpiakQyNWEw?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge",
+                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjNGU0w5QzNDM3I2SFhoWUxYMXlDVExQUmVYY2RqdTVocllhYXFITm1WTXRjZXI4VTh6STAwMlhkWjVqbjFRdkthUGd5X2Q3ZFpZVGpwTTZ0a25RRDliZ1hOU1puTlRMcjBQNTNGdHN6cEo0ejVrTDVGWHhkTWpuUTgxeW9sZlZEVDM5ekh5MXc0RUVfYS1aV0g0WE81R3h4OGtaR1JSTGtFTzJv?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -238,16 +233,16 @@
       "label": "Software / Internet / Platforms",
       "bullets": [
         {
-          "lead": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts.",
+          "lead": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More.",
           "segments": [
             {
               "text": "",
               "sources": [
                 {
-                  "title": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts",
-                  "link": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-set-to-exceed-13-billion-adobe-predicts-5054063",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                  "title": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+                  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRW03ZTlkMzhES0hkdEFEdTZKT3RpS3dMV0l4Yk1FNjR3eF8tU1prTWR4Q3NfR1A2eDJmQVNFTkYyeHFfY2s4SzBoNXVDU0VHZFlyaWhuLVVHb2w2eFdkVDBHT2FNaHdwMGpVQkliNVFNd21jVjdKYzhyQV8yRktyakpJb3VmazFYUnd3RC1famVuTFRIMG1udTZkOUpQNGd5LTRPNUFRQmtGTkotM2x2cDlzd2d0MmxpbWlXZ1ZKM2tEaHZld19jVmtDOU92dkluWlZXRkEydHBSajMyQnppVGhlTm1tdG13?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -255,16 +250,16 @@
           ]
         },
         {
-          "lead": "US Black Friday online sales to cross $13 billion, Adobe says.",
+          "lead": "Indian police disperse protest outside Meta offices with water cannon.",
           "segments": [
             {
               "text": "",
               "sources": [
                 {
-                  "title": "US Black Friday online sales to cross $13 billion, Adobe says",
-                  "link": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                  "title": "Indian police disperse protest outside Meta offices with water cannon",
+                  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -272,16 +267,55 @@
           ]
         },
         {
-          "lead": "US Black Friday online sales to cross $13 billion, Adobe says.",
+          "lead": "Netflix’s Best New Movie Has A 90% Rotten Tomatoes Audience Score.",
           "segments": [
             {
               "text": "",
               "sources": [
                 {
-                  "title": "US Black Friday online sales to cross $13 billion, Adobe says",
-                  "link": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                  "title": "Netflix’s Best New Movie Has A 90% Rotten Tomatoes Audience Score",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWVsWUMxS09LcGdYR1dmMWZ3ZXFKNVpwOUlFVWZRVFRhTnZ1YmtmbzJGR1hyVnBaa0tWWTlYa1VsNWg4MGl0bkhoMkhsdnJuZzlVMndlNExXVEFieEtoQ3VYQ3BTTTUyNmxWcVViaTIyWFZqV1A4djQtMFo2R3hjSkVCckpIUGpNNHUwbENyb2Jaak9pRWpfbUE5MnNwbUxfWUhNaXlzelhaYTNNVkUwMEluaVQ?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Memory (DRAM/HBM/NAND)",
+      "bullets": [
+        {
+          "lead": "1년간 4배 폭풍 성장한 메모리 시장…올해 1조 달러 육박할 듯.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "1년간 4배 폭풍 성장한 메모리 시장…올해 1조 달러 육박할 듯",
+                  "link": "https://www.livebiz.today/news/articleView.html?idxno=207027",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Samsung, SK Hynix pursue different DRAM designs.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Samsung, SK Hynix pursue different DRAM designs",
+                  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSWVpZm1VQnliZGtJU01hdmQ0Y3REYXpENm5pSXFQZVFjdldaNzZVX0hkYUgzTkw4bHVIX1plRHhWMG1USUJMQ1Y5TC1CRVZ1dlB2ZkJfXzFjVEc4YlJhM202OTFfV3FhR3lsdW5POU94ckN6WDVtMnZwLXkxWFZWc2NGQm85TWNwOHVLY3FwSDNpeF9oYlQxY21YbDg?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -293,12 +327,12 @@
   ],
   "watchlist": [
     {
-      "name": "Nvidia",
-      "note": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
+      "name": "TRUMP",
+      "note": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
       "sources": [
         {
-          "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
+          "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5",
           "source": "Bloomberg (via Google News)",
           "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
         }
@@ -306,38 +340,25 @@
       "x_mentions": []
     },
     {
-      "name": "TRUMP",
-      "note": "Opinion | Brace for the Trump-Warren Credit Card",
+      "name": "Nvidia",
+      "note": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge",
       "sources": [
         {
-          "title": "Opinion | Brace for the Trump-Warren Credit Card",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbFgwV0g0d1ZYMkRHX05sZGo1d2pxOUNFeVNidkcwbmEtQ2J5VkhoMm9HR0hYRXVUX1BCUEYzMDhUVjJhZ3l5SDBQU3F1ZVNrUEV0clVDWkxQWlNWOXNMY2h1YzJjQkVqeUh5bTRvSk1GU3A5QWhBZ3JodzllVWxTU2NIc0tkQQ?oc=5",
-          "source": "WSJ Markets",
-          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+          "title": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjNGU0w5QzNDM3I2SFhoWUxYMXlDVExQUmVYY2RqdTVocllhYXFITm1WTXRjZXI4VTh6STAwMlhkWjVqbjFRdkthUGd5X2Q3ZFpZVGpwTTZ0a25RRDliZ1hOU1puTlRMcjBQNTNGdHN6cEo0ejVrTDVGWHhkTWpuUTgxeW9sZlZEVDM5ekh5MXc0RUVfYS1aV0g0WE81R3h4OGtaR1JSTGtFTzJv?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "Adobe",
-      "note": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts",
+      "name": "Bitcoin",
+      "note": "Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic",
       "sources": [
         {
-          "title": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts",
-          "link": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-set-to-exceed-13-billion-adobe-predicts-5054063",
-          "source": "Investing.com",
-          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
-      "name": "Anthropic",
-      "note": "U.S. Stock Futures Surge As Nvidia, Anthropic And Other AI Shares Rally In Premarket Trading",
-      "sources": [
-        {
-          "title": "U.S. Stock Futures Surge As Nvidia, Anthropic And Other AI Shares Rally In Premarket Trading",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNXhhekVTYTY0MENIaVV0S2xLOWZpWE1MZFFDanR2VmZMSXN3Q0hnTzB4U1lsOC1KSFlWZDhVS2lIUlFfRG9yYnk1UTRMOXU2dTQzQzVuejJ3aVp5RDhTVm9hbDc4RV9UMlpWaWVBeWU2bXJkeTFwTFhfNmFVTXF3ai03Y25WbU5weTh3RDA3dmJkdmlvWk9iVk9ER0RxSHZjMXNyZC1JeXlTYlRXMVk0NGgyVmhaeDlRQWRZN0ZPdUZjdGFNYzhUOUpNd3lfQzhDb3FrcA?oc=5",
+          "title": "Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkQ2bFBwRmw5eHpGWEJVZXR6VWlTR0pRZkxLM3VrRm9kMTVBMFVJVGRlWnJQNXJzYnBrcjV1VW9RelFvUk1BSVJtY3NqNEU0ckpOU2MtMnFGWHB0WmNVaWJudVYtM2tkODhkTnZDelR1b3lGVFJrY1g4Ny1DQnBEaDNrTHVycHR3TUNDRndIYV9mOWIxWHdXd0hZZVA1bFBMQkwxZ3J3V2pKWUNoWjB2UFM4QmQtMUlaNWUxaVhlQThMbGFCcTBnM1V0YjloZmE0QTdaMFk5S284ZGFDZlE?oc=5",
           "source": "Forbes Markets",
           "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
         }
@@ -345,14 +366,27 @@
       "x_mentions": []
     },
     {
-      "name": "Palantir",
-      "note": "Poland signs contract with Palantir worth $300 mln over 5 years",
+      "name": "Samsung",
+      "note": "Samsung hesitates to take on Nvidia in robot chips",
       "sources": [
         {
-          "title": "Poland signs contract with Palantir worth $300 mln over 5 years",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE9acGJ4ZnNpRGhDSXVvN1lpUWNyQTlJalVfQ25acTN3Q0JuTW9ydHFPb3paNUx4MEQxQUhpSnVfV0xwaEVvblo3NG8xOGtMZHlLdEs0Qi1iSGVhM1RYcVg4ZlhjU0VfYW9ReFk2cU1DdXVWMzVweElzQjkyN0ZZUFZjTDNaZmk4TF9jTnhGZDVDRnRuVWxaaUhxckxQTEJQYVJmTERxRFlGaFpNSGc?oc=5",
-          "source": "Reuters Business (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+          "title": "Samsung hesitates to take on Nvidia in robot chips",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3JYT1AzMlhRR1loX3ZpT3NuZ3B2OW04aktVWUxQRUlBc0NOMGI4SWlpZURPcFV4TWxSMVdFSDZaeXEzX0xaNWN1Z01rNWNVUWlDNXZYOVdLb3ljQzc0TjJGNDRjY20wSllEcVdpcVJwYmdTWmdNTDlhcEItUmcwR1ZhQzEzYnM1MmRWdThRb2U1M3plNFMw?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Netflix",
+      "note": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+      "sources": [
+        {
+          "title": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRW03ZTlkMzhES0hkdEFEdTZKT3RpS3dMV0l4Yk1FNjR3eF8tU1prTWR4Q3NfR1A2eDJmQVNFTkYyeHFfY2s4SzBoNXVDU0VHZFlyaWhuLVVHb2w2eFdkVDBHT2FNaHdwMGpVQkliNVFNd21jVjdKYzhyQV8yRktyakpJb3VmazFYUnd3RC1famVuTFRIMG1udTZkOUpQNGd5LTRPNUFRQmtGTkotM2x2cDlzd2d0MmxpbWlXZ1ZKM2tEaHZld19jVmtDOU92dkluWlZXRkEydHBSajMyQnppVGhlTm1tdG13?oc=5",
+          "source": "Forbes Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
         }
       ],
       "x_mentions": []
@@ -452,7 +486,7 @@
       "symbol": "^RUT",
       "group": "US",
       "price": 2750.3,
-      "change": 46.78,
+      "change": 46.79,
       "change_pct": 1.73
     },
     {
@@ -488,6 +522,6 @@
       "change_pct": 0.12
     }
   ],
-  "story_count": 43,
+  "story_count": 32,
   "bucket_count": 11
 }
