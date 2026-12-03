@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-02T17:12:50+00:00",
+  "generated_at": "2026-12-03T21:18:19+00:00",
   "mode": "daily",
-  "for_date": "2026-12-02",
-  "headline": "S&P 500 Stalls as AI Rebound Fades; Micron Ramps Up 2027 Capex",
-  "summary": "S&P 500 stalled as rate-hike bets remain elevated on strong US jobs data and rising Treasury yields. Micron drove memory sector optimism with 2027 capex projections reaching $550 billion while equipment suppliers locked in 2028 POs.",
+  "for_date": "2026-12-03",
+  "headline": "Nasdaq Slips 1.2% As Senate Grills Jensen Huang And Bitcoin Plunges",
+  "summary": "US indices traded mixed with NASDAQ down 1.2% as regulatory pressure on Nvidia and encryption panic hit risk assets. Treasury yields stabilized at high levels while oil retreated.",
   "sections": [
     {
-      "label": "Fed / Rates / Macro",
+      "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "Treasury and Eurozone bond yields rose on equity gains.",
+          "lead": "Senators grilled Nvidia CEO Jensen Huang over chip smuggling and ties.",
           "segments": [
             {
-              "text": "Treasury and Eurozone bond yields rose as equity gains and interest-rate hike prospects kept rate-hike bets high following strong US jobs data.",
+              "text": "Bipartisan lawmakers questioned Jensen Huang regarding China export controls and personal matters during a contentious hearing.",
               "sources": [
                 {
-                  "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High",
-                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9KbVRoOThXYkJuMW13bDdfOWJ0TFAtNDNld2Y2bnFLSzJya3lWaVVmSHNaTWdDUVhkUG9HMzZDT243a25sN1ExU1dMT2ZmVUh6Q0RuaWZWV3ZtWlMtOUI5T2pnXzltLWs1MlhQVE1sS2RPMk51bl9YajVKS2hZUGQ5TThEOHZIcnlGOVJiM2JiVy16RXliUE1FcEVWdTVHMmRnX0RRYV9WM1BYemFrendXdFBqZw?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                  "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
+                  "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+                  "source": "The Guardian Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
                 },
                 {
-                  "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
-                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                  "title": "Nvidia CEO said he was not ’in love’ with Alice Huang during affair",
+                  "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-said-he-did-not-disclose-sexual-relationship-with-alice-huang-5065203",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
                 },
                 {
-                  "title": "S&P 500 stalls as AI rebound loses steam, Fed in focus",
-                  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5",
+                  "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+                  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
                   "source": "Reuters Business (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
@@ -38,16 +38,16 @@
           ]
         },
         {
-          "lead": "The dollar value rebounded six percent this year.",
+          "lead": "Nvidia policy overhang shifts shape after congressional testimony.",
           "segments": [
             {
-              "text": "The dollar value rebounded six percent this year as the ongoing AI investment frenzy altered the foreign exchange market landscape.",
+              "text": "The Senate Banking Committee scrutinized regulatory compliance and stock disclosures, creating potential 10-Q filing complications.",
               "sources": [
                 {
-                  "title": "달러 가치 올해 6% 반등…AI 투자 열풍이 외환시장 판도 바꿨다.",
-                  "link": "https://www.jemin.com/news/articleView.html?idxno=849480",
-                  "source": "Naver 뉴스 · 반도체",
-                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                  "title": "Analyst warns Nvidia could face 10-Q filing complications after Senate hearing",
+                  "link": "https://www.investing.com/news/stock-market-news/analyst-warns-nvidia-could-face-10q-filing-complications-after-senate-hearing-5065356",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -57,25 +57,25 @@
       ]
     },
     {
-      "label": "US Semis / AI Chips",
+      "label": "China / Tariffs / Geopolitics",
       "bullets": [
         {
-          "lead": "Nvidia desktop chips became a China fallback for AI training.",
+          "lead": "Jensen Huang reverses longtime stance on China chip smuggling.",
           "segments": [
             {
-              "text": "Nvidia desktop chips became a China fallback for AI training while Jensen Huang asserted that selling AI chips to China keeps the US more competitive.",
+              "text": "Industry executives and lawmakers clashed over policy loopholes as export restrictions face increased bipartisan scrutiny.",
               "sources": [
                 {
-                  "title": "Nvidia’s Desktop Chips Become China’s Fallback for AI Training",
-                  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbm1PSF9DT0Y0Ym1wQWVvOVhJWHQ5MGstdEVwYnVrY3hZWmxCYlJUbUhNRVFDdFl2S3BvWVlvWXJQT05DUHFjUlZPZ2twM1EwYUhTcWFiWmVhXzQ4VFdzLUtrY2U2cWwwOHVfYjRXZnp4OTVxWTZQRlFBNnVoNVh0enY2dzhoY3BGcDRMLWhxSy1hVm1DRjNvdUdIZWk?oc=5",
-                  "source": "The Information",
-                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                  "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
+                  "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
                 },
                 {
-                  "title": "젠슨 황 “中에 AI 칩 팔아야 美 유리”…앤스로픽은 정면 반박",
-                  "link": "https://www.g-enews.com/view.php?ud=2026120221091631139a1f309431_1",
-                  "source": "Naver 뉴스 · 반도체",
-                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                  "title": "Nvidia’s Jensen Reverses Longtime Stance On Chip Smuggling To China",
+                  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU0gyb0dDVDZyUTV5bGFXOC1udVVYWnZzSDJWNXRDeDJvM01uZ19TbEZRdW5GanhfWGxjdG5OcnJKVzEyTUJlVjRnQjN6MmNkdWtadERtMlZLYVd1YVhVOGFWYVVXckt4dzVTUmFsQnJOdWkwaDVfUFNFYW1qSTB2OE5UdU5EaDI3bm9XTUQ4WHBNT21sd25paER4ZmJLb3laZWZMVHBVLUw0MmxWY3ZUTnI0WGFJbUllb1VWckJzcjhkYVEtOGlvaVdHRDJlN3JUeFJ3?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -83,48 +83,67 @@
           ]
         },
         {
-          "lead": "Semiconductor equipment suppliers are finalizing 2028 supply contracts.",
+          "lead": "Senator Warren targets Trump ownership of Nvidia stock.",
           "segments": [
             {
-              "text": "Leading semiconductor equipment suppliers including AMAT, ASML, LRCX, TEL, and KLA are finalizing 2028 supply contracts and discussing 2029 POs amid high demand.",
-              "sources": [],
-              "x_mentions": [
+              "text": "Political pressure escalated around technology holdings and market influence following recent congressional sessions.",
+              "sources": [
                 {
-                  "handle": "@jukan05",
-                  "url": "https://x.com/jukan05/status/2117796874392609013"
+                  "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal'",
+                  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkRkZGp5SkcwR193c0RhZ0lROFVWMWJuZGdGQUFfQXJ5aWlTUDFiN1BSSEltSlg2emQwS1hnRFl4TkRJWnNNWTMtOVdKR2ljRzc5bWtadlAzUWxUcWxQR2txNDJRUlFnSFNsckU0ZjB5dl9odEJLcEtGaVZaTzNPNGNRUGM4d2hwWTFSWEFkdWk3Y2dzNWMtZmpUVG40cXFaTU5oN3RLQlNTeUVvVjlNOUlTbmhrNExHT3c?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
-              ]
+              ],
+              "x_mentions": []
             }
           ]
         }
       ]
     },
     {
-      "label": "Memory (DRAM/HBM/NAND)",
+      "label": "Crypto",
       "bullets": [
         {
-          "lead": "Micron accelerates production facility expansion for data center SSDs.",
+          "lead": "Bitcoin plunges to two-year low on encryption panic.",
           "segments": [
             {
-              "text": "Micron accelerated production facility expansion as Wall Street analysts project total investments to hit $550 billion by 2027.",
+              "text": "Fears regarding potential AI and quantum attacks on foundational encryption rattled digital asset markets.",
               "sources": [
                 {
-                  "title": "마이크론, 생산기지 확충에 승부수…월가 2027년 투자액 550억 달러 전망",
-                  "link": "https://www.jemin.com/news/articleView.html?idxno=849481",
-                  "source": "Naver 뉴스 · 반도체",
-                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                  "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+                  "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                },
+                {
+                  "title": "Bitcoin Hits Two-Year Low as AI, Quantum Concerns Rattle Crypto",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTNKZnNHcVlvSjRhQkNPSWpQSzRlQTlkNlQ2enpJRW5mcXNXRnNjdVBoaHA1ME9mMG8wcVVmd05abXlPeEoyRnFBN0VfNjNMZ3hVTzhabFAtdXF4T1Z4T2xUWXZsUnlScm5EXzVyRjZrSHpRWXljZGtHd2tDMTJFNXRNX0tkaTNubWppUGZjN3AzaENqLWtFakJfaXZ0ZmxidnlDZ1k5NGQwdUZtaFc2RA?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
               ],
               "x_mentions": []
-            },
+            }
+          ]
+        },
+        {
+          "lead": "Gold jumps nearly 3% as crypto products face liquidations.",
+          "segments": [
             {
-              "text": "Micron stated it is largely out of mobile NAND as it shifts its strategic bet entirely toward high-margin data center SSDs.",
+              "text": "Investors rotated out of sliding bitcoin into safe-haven assets amid mounting structural security concerns.",
               "sources": [
                 {
-                  "title": "Micron says it is largely out of mobile NAND as it bets on data center SSDs",
-                  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdDNqeVRxNm1tVVNKYnUxcHNMOGZGQ3BvREFOQkNYb1NrX3RDMHRJdmc5NEUzbXFodmp3OHZCdHAwOUlXWkRBaTJ6NGw4OHNTdm1ORTFmbFNIY1lrOUlmYmhNZnFvbVNJOElzZEFPOHpvUlFhVUtLY09fN2hpOV80bUhCLUw?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                  "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+                  "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+                  "source": "CNBC Finance",
+                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+                },
+                {
+                  "title": "Strategy’s Plunge Rocks Wall Street’s Crypto Product Machine",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDlrLXVVaE5mZDlWZUh0NU1JZVdDS3lTZ09FU0NNeFljSGk0UEtMdmxORUlYYm5LYm5lUm9pSW5Ob3BYN0V1NVJqWWdfeFkyWGlUSnlKTXFmZDlvSWhaZHgxaUJ3OWxVanpEdFN0SldpWG1BSjk0MXBaRVB4WE94ZmlwT0ZEZ3Fucm1yRFZkTlFiZWFHZHhYQ1A4MlVpcjRmVzBjSVhZdnNSSmJ0cE5wbQ?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -137,22 +156,39 @@
       "label": "Software / Internet / Platforms",
       "bullets": [
         {
-          "lead": "Google former top scientist raises 1.2 billion for AI start-up.",
+          "lead": "Anthropic stock hits all-time high approaching Meta market cap.",
           "segments": [
             {
-              "text": "Google former top scientist successfully raised $1.2 billion for a new AI start-up while AWS expanded its partnership with OpenAI to deploy cybersecurity models.",
+              "text": "Enterprise adoption momentum propelled valuations higher across leading foundational model providers.",
               "sources": [
                 {
-                  "title": "Google’s former top scientist raises $1.2bn for AI start-up",
-                  "link": "https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?syn-25a6b1a6=1",
-                  "source": "Financial Times",
-                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+                  "title": "Anthropic Stock Hits All Time High—Approaches Meta’s Market Cap",
+                  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbVlSZm5ZU05oN3pBaWdiQWdaakk5THRmU3lWYkxJLUxBYzhuZzdnQjZzLWVPdzFzeW01bjkxNlVmSms5Q1Bvbng5Sm05b0t0ekh3Y2ZKTXN5U3dOMlBZZG9IT29kaU1iNG9wUnlPT1BDSnFFWmRBa3NVSFh3UDF1NWtaa1VCSkVSVndoRW50eUs?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "EU accuses Meta of failing to protect users from scam ads.",
+          "segments": [
+            {
+              "text": "Regulators ordered platforms to immediately implement stricter controls against AI-generated scams on social media.",
+              "sources": [
+                {
+                  "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+                  "link": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
                 },
                 {
-                  "title": "AWS and OpenAI expand partnership, deploying cybersecurity models and engineers for enterprise adoption",
-                  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSlNUMWRwZTRQbEt3d1B3dm1jcTNwZmd4U0pQWXlSUTFSbTdUVFhMMElub1JoUi03WlZteklBUnE1UU5sdGhWeTZNSFJxVHlSeXBncUlRdF9DNW1NajUtS0VmZkEwRlhuUWRqUldVeXEwNjV3dFpTTWZaaW1nWWQ4V1BWM3F5RTV4b0tXT3hMLVFwanF2UDMtR0ZnU3A?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                  "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
+                  "link": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+                  "source": "The Guardian Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -162,43 +198,25 @@
       ]
     },
     {
-      "label": "Autos / EVs",
+      "label": "Fed / Rates / Macro",
       "bullets": [
         {
-          "lead": "Tesla November China-made EV sales fall 1.1 percent.",
+          "lead": "Treasury yields stabilize at high levels after employment data.",
           "segments": [
             {
-              "text": "Tesla November China-made EV sales fell 1.1 percent year on year amid intensifying regional competition.",
+              "text": "Labor market resilience and immigration shifts continue to reshape macroeconomic wage and inflation pressures.",
               "sources": [
                 {
-                  "title": "Tesla's November China-made EV sales fall 1.1% year on year",
-                  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUpGckFlcUVGZFhCUG9qSGRWX0JNZUZkcGZXN0NyeDRHbWpiNXkxTEJ2LW5zVXpFS1JDWmthU1VaS0wzVTY0bWEwcVBmMTZPQ3RIYXRVQmVDYmpRNEEyeEFKMWgySzNUWVFPa3RJUHJpWW1NSFJ0S1h0ckpFcDhVam00QUJnckRYek1POWhSOU1MSXNSV0dLaXBHTUg5UmtyRFdNY1NPVDN5UHRCa1lyd0xUR19CLUhEM3Vv?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "Ford recalled over 700,000 SUVs over exhaust leaks following two carbon monoxide poisoning deaths.",
-              "sources": [
-                {
-                  "title": "Ford recalls 800,000 Bronco Sport, Escape SUVs after deaths linked to exhaust part leaks",
-                  "link": "https://www.investing.com/news/stock-market-news/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-inside-cabin-5060608",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-                },
-                {
-                  "title": "Ford Recalls 704,000 SUVs Over Exhaust Leaks After Two Deaths",
-                  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2NCWTNjTXRVWDlLOEt4SkJpYkl6YXVQYTRMNlJXZ1k3LUNZTDdUdnd4aW4zMWtIeVh4N1R1cmtPR25HVG1jMm93eXU2MEtpWFFDenJJaHdKWHZweDV4bDNKSVpuWEFhYXZ5MkxvMUNQeWItNmlpQXlWU3pOM3g2YUIzWTRaRUx1M1JDNTZTUUVHWDVHekVxaFp6ZjZJcjBkUVozUnQtZ19teDd3ZE4tbG9B?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                },
-                {
-                  "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
-                  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUHZ2amNPOVF3RS1jWUIwU01ndFgwVVFpNWdjMDdTeTNKM2p6ZzZZd1lIZWYxMkFQZDNSWjVTUF8zSWNLR0d4cHdORmI4ZDEtaHhNQUJyeURFOWpXdE4tbUs4eXJ4VFJqbnNkdTRkbE1HaGNXN0RMeS1jdEY4NXc2M09tNzVQc0RX?oc=5",
+                  "title": "Treasury Yields Stabilize at High Levels",
+                  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNy1oWHBhYjF5aHlBVzJtODNuaWRuRXpENHFkaG5fTjFFa01ja0dZZlo4R0tyaUdYNU15NV9NU2xJUFZFNnVSdHRRdkdOY1B3emRDNG8yZTlIQmlFTEdZOE9TRVdneEZEREltQVBQRUIzclJnV3FKZGRLLWJhbjUtd2VVVVREVTFQVTgwYkdFaTFFMENtVlFTdko2c0FZTmhrVmtobDU4bDVKYVE2a0Q3M3dwTGxOaER3eDdJ?oc=5",
                   "source": "WSJ Markets",
                   "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+                  "link": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -211,51 +229,57 @@
   "watchlist": [
     {
       "name": "Nvidia",
-      "note": "Watch for congressional testimony by top lawyer Tim Teter regarding export controls.",
+      "note": "Watch regulatory fallout from Senate testimony and potential 10-Q filing impacts.",
       "sources": [
         {
-          "title": "Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors",
-          "link": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
-          "source": "NYT Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
-      "name": "Micron",
-      "note": "Monitor data center SSD orders and mobile NAND phase-out progress.",
-      "sources": [
-        {
-          "title": "마이크론, 생산기지 확충에 승부수…월가 2027년 투자액 550억 달러 전망",
-          "link": "https://www.jemin.com/news/articleView.html?idxno=849481",
-          "source": "Naver 뉴스 · 반도체",
-          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+          "title": "Analyst warns Nvidia could face 10-Q filing complications after Senate hearing",
+          "link": "https://www.investing.com/news/stock-market-news/analyst-warns-nvidia-could-face-10q-filing-complications-after-senate-hearing-5065356",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
         },
         {
-          "title": "Micron says it is largely out of mobile NAND as it bets on data center SSDs",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdDNqeVRxNm1tVVNKYnUxcHNMOGZGQ3BvREFOQkNYb1NrX3RDMHRJdmc5NEUzbXFodmp3OHZCdHAwOUlXWkRBaTJ6NGw4OHNTdm1ORTFmbFNIY1lrOUlmYmhNZnFvbVNJOElzZEFPOHpvUlFhVUtLY09fN2hpOV80bUhCLUw?oc=5",
-          "source": "DigiTimes",
-          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
-      "name": "Fed",
-      "note": "Track rate-hike probabilities and Treasury yield reactions to employment data.",
-      "sources": [
-        {
-          "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9KbVRoOThXYkJuMW13bDdfOWJ0TFAtNDNld2Y2bnFLSzJya3lWaVVmSHNaTWdDUVhkUG9HMzZDT243a25sN1ExU1dMT2ZmVUh6Q0RuaWZWV3ZtWlMtOUI5T2pnXzltLWs1MlhQVE1sS2RPMk51bl9YajVKS2hZUGQ5TThEOHZIcnlGOVJiM2JiVy16RXliUE1FcEVWdTVHMmRnX0RRYV9WM1BYemFrendXdFBqZw?oc=5",
-          "source": "Bloomberg (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-        },
-        {
-          "title": "Fed to raise interest rates this month and again early next year",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
+          "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
           "source": "Reuters Business (via Google News)",
           "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Bitcoin",
+      "note": "Monitor encryption vulnerability concerns and institutional liquidation levels.",
+      "sources": [
+        {
+          "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+          "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+        },
+        {
+          "title": "Strategy’s Plunge Rocks Wall Street’s Crypto Product Machine",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDlrLXVVaE5mZDlWZUh0NU1JZVdDS3lTZ09FU0NNeFljSGk0UEtMdmxORUlYYm5LYm5lUm9pSW5Ob3BYN0V1NVJqWWdfeFkyWGlUSnlKTXFmZDlvSWhaZHgxaUJ3OWxVanpEdFN0SldpWG1BSjk0MXBaRVB4WE94ZmlwT0ZEZ3Fucm1yRFZkTlFiZWFHZHhYQ1A4MlVpcjRmVzBjSVhZdnNSSmJ0cE5wbQ?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Anthropic",
+      "note": "Track valuation milestones and private deployment scale against competitors.",
+      "sources": [
+        {
+          "title": "Anthropic Stock Hits All Time High—Approaches Meta’s Market Cap",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbVlSZm5ZU05oN3pBaWdiQWdaakk5THRmU3lWYkxJLUxBYzhuZzdnQjZzLWVPdzFzeW01bjkxNlVmSms5Q1Bvbng5Sm05b0t0ekh3Y2ZKTXN5U3dOMlBZZG9IT29kaU1iNG9wUnlPT1BDSnFFWmRBa3NVSFh3UDF1NWtaa1VCSkVSVndoRW50eUs?oc=5",
+          "source": "Forbes Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+        },
+        {
+          "title": "AWS Helps OpenAI and Anthropic Models Run in Private Data Centers",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUxlSDdFMGVqUTk5bVptUnNiRU5LT2JlTFNKaDZwWG5uMEMwcmRjcFpDMVotZVUzS201TWdhQjR0eWZTOGR5YzRRRTdDdE5TTXRHYmJ6Tk1SWDNtdl85NFhIRHpvWHRUUEdqZHktSWxQNmNvV2lsUGZ2aWhNeTVveWU1WTFrOEd1c0dCdk4zQThZVEdYMEVPdGcwd251dDVX?oc=5",
+          "source": "The Information",
+          "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
         }
       ],
       "x_mentions": []
@@ -330,67 +354,67 @@
       "name": "S&P 500",
       "symbol": "^GSPC",
       "group": "US",
-      "price": 7402.62,
-      "change": -2.73,
-      "change_pct": -0.04
+      "price": 7405.98,
+      "change": 3.47,
+      "change_pct": 0.05
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
       "group": "US",
-      "price": 24648.98,
-      "change": -149.37,
-      "change_pct": -0.6
+      "price": 24773.02,
+      "change": 81.48,
+      "change_pct": 0.33
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
       "group": "US",
-      "price": 51291.07,
-      "change": 344.1,
-      "change_pct": 0.68
+      "price": 51156.87,
+      "change": -109.45,
+      "change_pct": -0.21
     },
     {
       "name": "Russell 2000",
       "symbol": "^RUT",
       "group": "US",
-      "price": 2781.98,
-      "change": 15.92,
-      "change_pct": 0.58
+      "price": 2778.71,
+      "change": -2.38,
+      "change_pct": -0.09
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
       "group": "Asia",
-      "price": 60632.73,
-      "change": 278.9,
-      "change_pct": 0.46
+      "price": 61609.9,
+      "change": 978.89,
+      "change_pct": 1.61
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
       "group": "Asia",
-      "price": 22663.35,
-      "change": -137.54,
-      "change_pct": -0.6
+      "price": 22536.62,
+      "change": -126.73,
+      "change_pct": -0.56
     },
     {
       "name": "KOSPI",
       "symbol": "^KS11",
       "group": "Asia",
-      "price": 5348.86,
-      "change": 38.19,
-      "change_pct": 0.72
+      "price": 5518.27,
+      "change": 184.11,
+      "change_pct": 3.45
     },
     {
       "name": "TAIEX",
       "symbol": "^TWII",
       "group": "Asia",
-      "price": 41252.01,
-      "change": -357.14,
-      "change_pct": -0.86
+      "price": 42043.09,
+      "change": 981.52,
+      "change_pct": 2.39
     }
   ],
-  "story_count": 64,
+  "story_count": 65,
   "bucket_count": 12
 }
