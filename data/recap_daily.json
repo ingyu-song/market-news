@@ -1,96 +1,34 @@
 {
-  "generated_at": "2026-12-03T21:18:19+00:00",
+  "generated_at": "2026-12-04T10:55:04+00:00",
   "mode": "daily",
-  "for_date": "2026-12-03",
-  "headline": "Nasdaq Slips 1.2% As Senate Grills Jensen Huang And Bitcoin Plunges",
-  "summary": "US indices traded mixed with NASDAQ down 1.2% as regulatory pressure on Nvidia and encryption panic hit risk assets. Treasury yields stabilized at high levels while oil retreated.",
+  "for_date": "2026-12-04",
+  "headline": "Markets Slip on AI Revenue Concerns as Tech Sells Off",
+  "summary": "Major indices retreated amid mounting AI revenue scrutiny and encryption security fears. Gold and oil pulled back while bond yields fell on rate path speculation.",
   "sections": [
     {
-      "label": "US Semis / AI Chips",
+      "label": "Earnings / Guidance",
       "bullets": [
         {
-          "lead": "Senators grilled Nvidia CEO Jensen Huang over chip smuggling and ties.",
+          "lead": "OpenAI misses internal fourth-quarter revenue targets.",
           "segments": [
             {
-              "text": "Bipartisan lawmakers questioned Jensen Huang regarding China export controls and personal matters during a contentious hearing.",
+              "text": "Stalling revenue metrics have sparked a broader tech sell-off across software and AI platform names.",
               "sources": [
                 {
-                  "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
-                  "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+                  "title": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap",
+                  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+                  "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
                   "source": "The Guardian Business",
                   "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
                 },
                 {
-                  "title": "Nvidia CEO said he was not ’in love’ with Alice Huang during affair",
-                  "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-said-he-did-not-disclose-sexual-relationship-with-alice-huang-5065203",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-                },
-                {
-                  "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
-                  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Nvidia policy overhang shifts shape after congressional testimony.",
-          "segments": [
-            {
-              "text": "The Senate Banking Committee scrutinized regulatory compliance and stock disclosures, creating potential 10-Q filing complications.",
-              "sources": [
-                {
-                  "title": "Analyst warns Nvidia could face 10-Q filing complications after Senate hearing",
-                  "link": "https://www.investing.com/news/stock-market-news/analyst-warns-nvidia-could-face-10q-filing-complications-after-senate-hearing-5065356",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "China / Tariffs / Geopolitics",
-      "bullets": [
-        {
-          "lead": "Jensen Huang reverses longtime stance on China chip smuggling.",
-          "segments": [
-            {
-              "text": "Industry executives and lawmakers clashed over policy loopholes as export restrictions face increased bipartisan scrutiny.",
-              "sources": [
-                {
-                  "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
-                  "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
-                  "source": "NYT Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
-                },
-                {
-                  "title": "Nvidia’s Jensen Reverses Longtime Stance On Chip Smuggling To China",
-                  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU0gyb0dDVDZyUTV5bGFXOC1udVVYWnZzSDJWNXRDeDJvM01uZ19TbEZRdW5GanhfWGxjdG5OcnJKVzEyTUJlVjRnQjN6MmNkdWtadERtMlZLYVd1YVhVOGFWYVVXckt4dzVTUmFsQnJOdWkwaDVfUFNFYW1qSTB2OE5UdU5EaDI3bm9XTUQ4WHBNT21sd25paER4ZmJLb3laZWZMVHBVLUw0MmxWY3ZUTnI0WGFJbUllb1VWckJzcjhkYVEtOGlvaVdHRDJlN3JUeFJ3?oc=5",
-                  "source": "Forbes Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Senator Warren targets Trump ownership of Nvidia stock.",
-          "segments": [
-            {
-              "text": "Political pressure escalated around technology holdings and market influence following recent congressional sessions.",
-              "sources": [
-                {
-                  "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal'",
-                  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkRkZGp5SkcwR193c0RhZ0lROFVWMWJuZGdGQUFfQXJ5aWlTUDFiN1BSSEltSlg2emQwS1hnRFl4TkRJWnNNWTMtOVdKR2ljRzc5bWtadlAzUWxUcWxQR2txNDJRUlFnSFNsckU0ZjB5dl9odEJLcEtGaVZaTzNPNGNRUGM4d2hwWTFSWEFkdWk3Y2dzNWMtZmpUVG40cXFaTU5oN3RLQlNTeUVvVjlNOUlTbmhrNExHT3c?oc=5",
+                  "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+                  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
                   "source": "Reuters Business (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
@@ -108,42 +46,25 @@
           "lead": "Bitcoin plunges to two-year low on encryption panic.",
           "segments": [
             {
-              "text": "Fears regarding potential AI and quantum attacks on foundational encryption rattled digital asset markets.",
+              "text": "Growing anxiety surrounding quantum attacks and foundation security risks triggered massive liquidations across digital assets.",
               "sources": [
+                {
+                  "title": "Bitcoin hits two-year low over AI encryption fears",
+                  "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+                  "source": "BBC Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+                },
+                {
+                  "title": "Bitcoin Hovers Around Two-Year Low After AI, Quantum Panic",
+                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdVFuMldXd0xaMWRrdzdScHN4ZDk3NldldWZMN2dQdlFHUUtmODJpazJCejhKcWd0T29DT012bEVpaUdYTlB6WVlRaGlLT3hZdC1kdEdoUFAwejJiTjAybW5JS29Id0pvSlczTHVrM2lLdGRSQUdiQUZQZjJZdHpBN0lEcV9aV3VCMzBXeUY2WkpaNDZHaTBvZzVkNlFJODB6ZkFpeVRvM2E1WTNC?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
                 {
                   "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
                   "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
                   "source": "NYT Business",
                   "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
-                },
-                {
-                  "title": "Bitcoin Hits Two-Year Low as AI, Quantum Concerns Rattle Crypto",
-                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTNKZnNHcVlvSjRhQkNPSWpQSzRlQTlkNlQ2enpJRW5mcXNXRnNjdVBoaHA1ME9mMG8wcVVmd05abXlPeEoyRnFBN0VfNjNMZ3hVTzhabFAtdXF4T1Z4T2xUWXZsUnlScm5EXzVyRjZrSHpRWXljZGtHd2tDMTJFNXRNX0tkaTNubWppUGZjN3AzaENqLWtFakJfaXZ0ZmxidnlDZ1k5NGQwdUZtaFc2RA?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Gold jumps nearly 3% as crypto products face liquidations.",
-          "segments": [
-            {
-              "text": "Investors rotated out of sliding bitcoin into safe-haven assets amid mounting structural security concerns.",
-              "sources": [
-                {
-                  "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-                  "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-                  "source": "CNBC Finance",
-                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-                },
-                {
-                  "title": "Strategy’s Plunge Rocks Wall Street’s Crypto Product Machine",
-                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDlrLXVVaE5mZDlWZUh0NU1JZVdDS3lTZ09FU0NNeFljSGk0UEtMdmxORUlYYm5LYm5lUm9pSW5Ob3BYN0V1NVJqWWdfeFkyWGlUSnlKTXFmZDlvSWhaZHgxaUJ3OWxVanpEdFN0SldpWG1BSjk0MXBaRVB4WE94ZmlwT0ZEZ3Fucm1yRFZkTlFiZWFHZHhYQ1A4MlVpcjRmVzBjSVhZdnNSSmJ0cE5wbQ?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -153,19 +74,25 @@
       ]
     },
     {
-      "label": "Software / Internet / Platforms",
+      "label": "Energy / Commodities",
       "bullets": [
         {
-          "lead": "Anthropic stock hits all-time high approaching Meta market cap.",
+          "lead": "Oil extends losses as supply glut concerns mount.",
           "segments": [
             {
-              "text": "Enterprise adoption momentum propelled valuations higher across leading foundational model providers.",
+              "text": "Rising U.S. supply heavily offset ongoing Middle East disruptions, driving crude futures lower as banks project 2027 surpluses.",
               "sources": [
                 {
-                  "title": "Anthropic Stock Hits All Time High—Approaches Meta’s Market Cap",
-                  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbVlSZm5ZU05oN3pBaWdiQWdaakk5THRmU3lWYkxJLUxBYzhuZzdnQjZzLWVPdzFzeW01bjkxNlVmSms5Q1Bvbng5Sm05b0t0ekh3Y2ZKTXN5U3dOMlBZZG9IT29kaU1iNG9wUnlPT1BDSnFFWmRBa3NVSFh3UDF1NWtaa1VCSkVSVndoRW50eUs?oc=5",
-                  "source": "Forbes Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                  "title": "Oil extends decline as rising US supply offsets Middle East disruptions",
+                  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Oil Extends Decline as Glut Concerns Outweigh Mideast Attacks",
+                  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1pVeHJOdF91ZHNxYmNtNTkxbm1TckozNndGTVBuSWtsOTNiYWowLXJ5cE9OMlJRV0JTNEJHQWJ6a0c1eWhpaHZtUzZsYlAzU3d4MGtoN3FleFQ0aU9QbWZpdHFiUHpWZHJiOHhuR0hEcm96SGFZV3FRZ29QOW5JSWZFWm13U0ZaQWRYNkpJT0IyQUFHUjBTdHM4R0Q?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -173,22 +100,16 @@
           ]
         },
         {
-          "lead": "EU accuses Meta of failing to protect users from scam ads.",
+          "lead": "Gold futures drop on stronger dollar pressure.",
           "segments": [
             {
-              "text": "Regulators ordered platforms to immediately implement stricter controls against AI-generated scams on social media.",
+              "text": "Precious metals retreated as traders braced for critical U.S. employment data releases.",
               "sources": [
                 {
-                  "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
-                  "link": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
-                  "source": "NYT Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
-                },
-                {
-                  "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
-                  "link": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
-                  "source": "The Guardian Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
+                  "title": "Gold Futures Drop on Stronger Dollar, With Focus on U.S. Jobs Data",
+                  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3hzTFUtb2JCeGtKM05nWVd6WmxReTRfM2o3MTMycE9GX3JfYWdLekhJa0FnMjJnOEc2dElnc1QxYmlkVVNMbGFiOE5Eb3BodER6MjRwSS1wb2tkUFdISVNKMC1Gb0dDLUVfbXowTDFkTVdFXzBFdGRCUTJHSjZLd1A0V29Ia05qYXA4Q2VoOGg2ZG8xeE4taVpVMmc?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -201,22 +122,44 @@
       "label": "Fed / Rates / Macro",
       "bullets": [
         {
-          "lead": "Treasury yields stabilize at high levels after employment data.",
+          "lead": "Global bond yields fall ahead of U.S. jobs report.",
           "segments": [
             {
-              "text": "Labor market resilience and immigration shifts continue to reshape macroeconomic wage and inflation pressures.",
+              "text": "Traders are closely monitoring incoming labor market indicators to gauge the Federal Reserve's next policy pivot.",
               "sources": [
                 {
-                  "title": "Treasury Yields Stabilize at High Levels",
-                  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNy1oWHBhYjF5aHlBVzJtODNuaWRuRXpENHFkaG5fTjFFa01ja0dZZlo4R0tyaUdYNU15NV9NU2xJUFZFNnVSdHRRdkdOY1B3emRDNG8yZTlIQmlFTEdZOE9TRVdneEZEREltQVBQRUIzclJnV3FKZGRLLWJhbjUtd2VVVVREVTFQVTgwYkdFaTFFMENtVlFTdko2c0FZTmhrVmtobDU4bDVKYVE2a0Q3M3dwTGxOaER3eDdJ?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                  "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
+                  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdi1mZ1VNZmpwVWJwc1dvbjJEZmJfX0U5bHJReFByNUZDMVdQb2VhMUZpcEtoVVJJRnNVWW0wVk1LVS16eU1BVERpUHppNlFIM0xFMHNVYnNMeDh4VjJ6WGE0dlEtM3R2NXh2OUJqNlA2V0RBQkxoVnZZb3p2UFlpUkN1Tm96aHhlYzNhX01LTHlrLXVkWkxjX2pZcFpObEtXU1dtdHBtNDVLTmhweXdvWW1kcw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 },
                 {
-                  "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
-                  "link": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
-                  "source": "NYT Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                  "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report",
+                  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Memory (DRAM/HBM/NAND)",
+      "bullets": [
+        {
+          "lead": "AWS in active talks with Samsung and SK Hynix.",
+          "segments": [
+            {
+              "text": "Hyperscalers are securing next-generation High Bandwidth Memory capacity to support booming AI infrastructure workloads.",
+              "sources": [
+                {
+                  "title": "AWS in talks with Samsung, SK Hynix for next-gen HBM",
+                  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWGRtWjRlejJHUEFFcGZfSk1CMzlMS01ITUhjdFh4OXRYY0hRTnlvdnMyaDdyNW83V2lPaTdPSS11bDJzNGZuYjBUWkRDTXYza2VIZUdnMV9uaVJ4WDlSU0tlNG9kVTdKVFBMdDhub2JOQ0FlbTBPVEtwOWJiNDNyMkFFaF9iV2dlUlE?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -229,17 +172,48 @@
   "watchlist": [
     {
       "name": "Nvidia",
-      "note": "Watch regulatory fallout from Senate testimony and potential 10-Q filing impacts.",
+      "note": "Monitor regulatory fallout and ongoing congressional scrutiny regarding executive stock ownership.",
       "sources": [
         {
-          "title": "Analyst warns Nvidia could face 10-Q filing complications after Senate hearing",
-          "link": "https://www.investing.com/news/stock-market-news/analyst-warns-nvidia-could-face-10q-filing-complications-after-senate-hearing-5065356",
-          "source": "Investing.com",
-          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+          "title": "Trump's Nvidia defense has his GOP allies privately fearing impeachment",
+          "link": "https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang",
+          "source": "Axios",
+          "favicon": "https://www.google.com/s2/favicons?domain=axios.com&sz=64"
         },
         {
-          "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
+          "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal'",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkRkZGp5SkcwR193c0RhZ0lROFVWMWJuZGdGQUFfQXJ5aWlTUDFiN1BSSEltSlg2emQwS1hnRFl4TkRJWnNNWTMtOVdKR2ljRzc5bWtadlAzUWxUcWxQR2txNDJRUlFnSFNsckU0ZjB5dl9odEJLcEtGaVZaTzNPNGNRUGM4d2hwWTFSWEFkdWk3Y2dzNWMtZmpUVG40cXFaTU5oN3RLQlNTeUVvVjlNOUlTbmhrNExHT3c?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "Sen. Warren Says Nvidia CEO ‘Demonstrably Lied’ to Congress, Seeks Criminal Referral",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUJ3SWl4VC1xVWxaMVJmSS1MT0NJMUlaNDF3Z2Q2alpjYmRRbk8xMk1Zb2RKdWV2VWdjYWRmaTNpYWpZbndWZnZiSVFQZm9fUjZMM3RUVTYtNDJRM1NtLTg5cURtbHc3eWcxMk9tYVVUZHVRakViY0l2VmlSWFNJejFRUGViSXBCWU9ZMGdZQlh5LU8zXzhieWM0Y21WMW1Ld0Z3dDJrc0sxTFh6NGxMRjRBM0lwY3J4NUE?oc=5",
+          "source": "The Information",
+          "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+        },
+        {
+          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+          "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "OpenAI",
+      "note": "Watch revenue targets and competitive pressures impacting near-term valuation.",
+      "sources": [
+        {
+          "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "source": "The Guardian Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
+        },
+        {
+          "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
           "source": "Reuters Business (via Google News)",
           "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
         }
@@ -248,8 +222,20 @@
     },
     {
       "name": "Bitcoin",
-      "note": "Monitor encryption vulnerability concerns and institutional liquidation levels.",
+      "note": "Track encryption vulnerability sentiment following severe multi-year lows.",
       "sources": [
+        {
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+        },
+        {
+          "title": "Bitcoin Hovers Around Two-Year Low After AI, Quantum Panic",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdVFuMldXd0xaMWRrdzdScHN4ZDk3NldldWZMN2dQdlFHUUtmODJpazJCejhKcWd0T29DT012bEVpaUdYTlB6WVlRaGlLT3hZdC1kdEdoUFAwejJiTjAybW5JS29Id0pvSlczTHVrM2lLdGRSQUdiQUZQZjJZdHpBN0lEcV9aV3VCMzBXeUY2WkpaNDZHaTBvZzVkNlFJODB6ZkFpeVRvM2E1WTNC?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+        },
         {
           "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
           "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
@@ -257,29 +243,23 @@
           "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
         },
         {
-          "title": "Strategy’s Plunge Rocks Wall Street’s Crypto Product Machine",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDlrLXVVaE5mZDlWZUh0NU1JZVdDS3lTZ09FU0NNeFljSGk0UEtMdmxORUlYYm5LYm5lUm9pSW5Ob3BYN0V1NVJqWWdfeFkyWGlUSnlKTXFmZDlvSWhaZHgxaUJ3OWxVanpEdFN0SldpWG1BSjk0MXBaRVB4WE94ZmlwT0ZEZ3Fucm1yRFZkTlFiZWFHZHhYQ1A4MlVpcjRmVzBjSVhZdnNSSmJ0cE5wbQ?oc=5",
-          "source": "Bloomberg (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+          "title": "Bitcoin Falls Further on Mounting Encryption Security Concerns",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "Anthropic",
-      "note": "Track valuation milestones and private deployment scale against competitors.",
+      "name": "Micron",
+      "note": "Observe memory crunch longevity through 2028 amid robust hyperscaler demand.",
       "sources": [
         {
-          "title": "Anthropic Stock Hits All Time High—Approaches Meta’s Market Cap",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbVlSZm5ZU05oN3pBaWdiQWdaakk5THRmU3lWYkxJLUxBYzhuZzdnQjZzLWVPdzFzeW01bjkxNlVmSms5Q1Bvbng5Sm05b0t0ekh3Y2ZKTXN5U3dOMlBZZG9IT29kaU1iNG9wUnlPT1BDSnFFWmRBa3NVSFh3UDF1NWtaa1VCSkVSVndoRW50eUs?oc=5",
-          "source": "Forbes Markets",
-          "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
-        },
-        {
-          "title": "AWS Helps OpenAI and Anthropic Models Run in Private Data Centers",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUxlSDdFMGVqUTk5bVptUnNiRU5LT2JlTFNKaDZwWG5uMEMwcmRjcFpDMVotZVUzS201TWdhQjR0eWZTOGR5YzRRRTdDdE5TTXRHYmJ6Tk1SWDNtdl85NFhIRHpvWHRUUEdqZHktSWxQNmNvV2lsUGZ2aWhNeTVveWU1WTFrOEd1c0dCdk4zQThZVEdYMEVPdGcwd251dDVX?oc=5",
-          "source": "The Information",
-          "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+          "title": "Micron CEO Still Sees Memory Crunch Lasting Through 2028",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaFJxNkVKNTZPWUpoSmlsam9jTDFrX184M3lsQTlJZGNmck9aYXZ1MkVwVTYzRXN4R010b1I5amRTdUlmaGRVa19xaU9oVEtPYmJDNng5ZDc1MEE3MlN2b3ZhMEJ2LU5pVTY0VXB6dk15RkZRc1BRUjRnWlFPTnQyZ25OOW0wZGViMHRsZERUN0dyZjhF?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
         }
       ],
       "x_mentions": []
@@ -378,43 +358,43 @@
       "name": "Russell 2000",
       "symbol": "^RUT",
       "group": "US",
-      "price": 2778.71,
-      "change": -2.38,
+      "price": 2778.7,
+      "change": -2.39,
       "change_pct": -0.09
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
       "group": "Asia",
-      "price": 61609.9,
-      "change": 978.89,
-      "change_pct": 1.61
+      "price": 59944.73,
+      "change": -1684.6,
+      "change_pct": -2.73
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
       "group": "Asia",
-      "price": 22536.62,
-      "change": -126.73,
-      "change_pct": -0.56
+      "price": 22272.52,
+      "change": -264.1,
+      "change_pct": -1.17
     },
     {
       "name": "KOSPI",
       "symbol": "^KS11",
       "group": "Asia",
-      "price": 5518.27,
-      "change": 184.11,
-      "change_pct": 3.45
+      "price": 5241.55,
+      "change": -250.51,
+      "change_pct": -4.56
     },
     {
       "name": "TAIEX",
       "symbol": "^TWII",
       "group": "Asia",
-      "price": 42043.09,
-      "change": 981.52,
-      "change_pct": 2.39
+      "price": 40963.46,
+      "change": -1157.58,
+      "change_pct": -2.75
     }
   ],
-  "story_count": 65,
+  "story_count": 67,
   "bucket_count": 12
 }
