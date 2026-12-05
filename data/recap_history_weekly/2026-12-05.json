@@ -1,0 +1,140 @@
+{
+  "generated_at": "2026-12-05T03:16:59+00:00",
+  "mode": "weekly",
+  "for_week_start": "2026-11-29",
+  "for_week_ending": "2026-12-05",
+  "days_covered": 7,
+  "headline": "Tech Sell-Off Deepens as Shock Jobs Report and AI Revenue Fears Hit Risk Assets",
+  "summary": "Major equity indices tumbled this week, driven by a shocking drop of 6,000 in November non-farm payrolls and rising rate-hike bets. The Nasdaq slipped 1.2% as crypto markets crashed below $2 trillion and regulatory pressure mounted on chipmakers. Meanwhile, memory sector optimism held firm with aggressive capex projections reaching $550 billion, contrasting sharply with severe tech valuation and earnings scrutiny.",
+  "themes": [
+    {
+      "label": "Fed / Rates / Macro",
+      "narrative": "Treasury yields stabilized at high levels while rate-hike bets remained elevated following strong US jobs data and a shocking non-farm payrolls print. Markets adjusted to an aggressive rate path as economic indicators pressured high-growth equities.",
+      "movers": [
+        "Treasury Yields",
+        "Non-Farm Payrolls",
+        "S&P 500"
+      ],
+      "sources": []
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "narrative": "Regulatory and political pressure intensified as Jensen Huang faced intense Senate grilling. High-growth AI equities suffered heavy downward pressure amid Nvidia filing delays and rising encryption security panic.",
+      "movers": [
+        "Nvidia",
+        "Nasdaq",
+        "Jensen Huang"
+      ],
+      "sources": []
+    },
+    {
+      "label": "Earnings / Guidance",
+      "narrative": "Market sentiment turned defensive under mounting AI revenue scrutiny and OpenAI growth target concerns. High-growth tech valuations faced severe downward pressure as investors questioned monetization timelines.",
+      "movers": [
+        "OpenAI",
+        "Micron",
+        "Nvidia"
+      ],
+      "sources": []
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "narrative": "Encryption security fears and regulatory crackdowns triggered broad-based risk aversion across software and platform providers. Crypto markets experienced a severe crash, plunging below the $2 trillion valuation threshold.",
+      "movers": [
+        "Crypto",
+        "Bitcoin",
+        "Software Sector"
+      ],
+      "sources": []
+    },
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "narrative": "Geopolitical and regulatory scrutiny persisted across critical technology supply chains. Semiconductor equipment suppliers secured long-term 2028-2029 purchase orders despite broader macroeconomic headwinds.",
+      "movers": [
+        "SMIC",
+        "Equipment Suppliers"
+      ],
+      "sources": []
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "note": "Monitor filing delay updates and regulatory fallout following Senate hearings."
+    },
+    {
+      "name": "OpenAI",
+      "note": "Watch for revenue target clarifications and monetization developments."
+    },
+    {
+      "name": "Micron",
+      "note": "Track memory sector demand and execution on 2027 capex projections."
+    },
+    {
+      "name": "Bitcoin",
+      "note": "Assess recovery potential after plunging below the $2 trillion crypto market threshold."
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ]
+}
