@@ -1,36 +1,24 @@
 {
-  "generated_at": "2026-12-05T03:16:44+00:00",
+  "generated_at": "2026-12-06T02:55:52+00:00",
   "mode": "daily",
-  "for_date": "2026-12-05",
-  "headline": "Tech Sell-Off Deepens as OpenAI Revenue Fears and Shock Jobs Report Hit Markets",
-  "summary": "Major tech indices tumbled alongside a crypto market crash below 2 trillion dollars following a shocking 6,000 drop in November non-farm payrolls. OpenAI revenue target concerns and Nvidia filing delays added severe downward pressure across high-growth AI equities.",
+  "for_date": "2026-12-06",
+  "headline": "Markets Face Pressure as Nvidia Compliance Scrutiny Mounts and Macro Risks Rise",
+  "summary": "Equities slide under the weight of growing semiconductor export compliance probes, shifting fund manager allocations away from tech, and tightening macroeconomic uncertainty. Policy shifts in Washington continue to disrupt cross-border chip supply chains and tech valuations.",
   "sections": [
     {
-      "label": "Fed / Rates / Macro",
+      "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "U.S. employment growth hit a severe roadblock.",
+          "lead": "Nvidia expands compliance programs amid regulatory pressure.",
           "segments": [
             {
-              "text": "The jobs market hit the brakes with a shocking 6,000 drop in November, clouding the outlook for the Federal Reserve ahead of upcoming rate decisions.",
+              "text": "The company is actively updating internal controls and compliance procedures to address national security export restrictions.",
               "sources": [
                 {
-                  "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-                  "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-                  "source": "CNBC Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "Major tech stocks tumbled amid the poor jobs report and ongoing uncertainty over future monetary easing paths.",
-              "sources": [
-                {
-                  "title": "Major Tech Stocks Tumble Amid Nvidia Filing Delay And Poor Jobs Report",
-                  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1BSQnFCdF9ESHpUTExwdkxlRHZUNWhBZ3FGTmtRVnRwRE9KVzI3WjZPMU4xWWU3Q2RudjR0Yk42VEY5SFhEdFRDNVl3cTFQVmFhcWJ4aXdHbm1vZFVONFN3OGZPTG5vSmtjZkZ3UGVOdUhRekZHMWNDdmRqdHRGRUl5ZEhjQjYtRWtmeTVGZGVhMTg4SEpBV1R3RXVQSThLekNNaUtld0dnX04xQnE3Y1doUVRFUGs3WnoydXVIbDNMTnU2bEww?oc=5",
-                  "source": "Forbes Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                  "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
+                  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -38,22 +26,93 @@
           ]
         },
         {
-          "lead": "Treasury yield curves continue to shift.",
+          "lead": "Filing delay reveals internal control weaknesses.",
           "segments": [
             {
-              "text": "The Treasury yield curve narrowed through November as Wall Street prepared for the upcoming Fed interest rate outlook to test fragile equity rebounds.",
+              "text": "Nvidia delayed its quarterly financial filing while auditors investigate material weaknesses in its internal accounting controls.",
               "sources": [
                 {
-                  "title": "Treasury Yield Curve Narrows in November",
-                  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXVVVkR3US1fVkVGWlBLVzVFVE4zXy11ODBlU1RyWTVGcWRQY2hERl92SHlveDBqXzdxVmgzdWljQmdKSk5acDJTMWpUZEUxa1YycGU5b2U0T3l4UGZfcEFMbVNIU0M1RnVzWTd5aVo5c1BWcFhXcjZPMVNrZHBUcW5laGNLOHAxdFNTeHNWRGowSWFKemVjb3RVTHk?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                  "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
+                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFBaTEF3UGVIckJKMmQwZFQ1ajdJVnFPakJ4Z1RIV1hNZnBHZVluS281RGdZOGRISENzQnk0VzdHMXRjS0JOLW5DWEwxNU51akowRDlqYVFGUnZLMEk1aGlEdGxJMWlOMUJ2SGFCRUpNT19NdV9hd2xCb0t6X3ZRVDRMdVl6VDlqNHg4Ty1kUzNhbXlVOHFEUjFuR3A2cWstOWNfZjhBR1lISU9DT0owRlczWEtMQQ?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Equipment supply contracts extend through 2029.",
+          "segments": [
+            {
+              "text": "Leading semiconductor equipment suppliers are finalizing delivery contracts and purchase orders driven by persistent fab demand.",
+              "sources": [],
+              "x_mentions": [
+                {
+                  "handle": "@jukan05",
+                  "url": "https://x.com/jukan05/status/2117796874392609013"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "Fund managers execute strategic rotation away from AI.",
+          "segments": [
+            {
+              "text": "Top Chinese fund managers are actively diversifying portfolios outside of pure AI plays following sharp recent tech sector selloffs.",
+              "sources": [
+                {
+                  "title": "China’s leading fund managers diversify beyond AI after sharp tech selloff",
+                  "link": "https://www.investing.com/news/stock-market-news/chinas-leading-fund-managers-diversify-beyond-ai-after-sharp-tech-selloff-5069377",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
                 },
                 {
-                  "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
-                  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                  "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+                  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLXRuOVNlVzdPNGE5N3VCUmtmeUt6ZldRTWF5WjVQT0xrTE9TS1c2cVJ3dDcxWFJ3aEVFTy1KTE8wSl9IcnR1N0U3NmJiSkRNYnREXzIyTXlrbkIxSnRNUGdoNGFDSEFNT25fMDlZM2Nrb3BJZzdaQTEyU3NSVllac0NMbW9ibVRqV3FQMTlmOVJnVzVNWks4d1g3Tkp2MkVJVG9EV2VLWmVXTWpPOHJpUVdtaHNmRkI1VUhfb2pCZ1NVWk1NV18tX0ZOaFFVUUVIclE?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "New tariff threats target regional manufacturing hubs.",
+          "segments": [
+            {
+              "text": "Washington has signaled upcoming tariff rates of 35% on Vietnam and 18% on Thailand, threatening major electronics export hubs.",
+              "sources": [
+                {
+                  "title": "미국 관세, 베트남 35%·태국 18% 예고…삼성 휴대폰·LG 가전 수출 거점...",
+                  "link": "https://www.g-enews.com/view.php?ud=202612061147334346fbbec65dfb_1",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "China evaluates domestic Ascend chip scalability.",
+          "segments": [
+            {
+              "text": "Domestic Chinese advancements show Huawei's Ascend chips are operational, placing pressure on local manufacturers to build sufficient fabrication volume.",
+              "sources": [
+                {
+                  "title": "DeepSeek, MiniMax prove Huawei's Ascend works; China now has to build enough of them",
+                  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMV9yaTE5Z01NajVkZGFJdlhjUERUOWpWZU03YXByV2dSemRmSlpnYWFkVV9RRHByRWw0STZ2TFllSEZjcWdENjF0ZndFbU0yVEZWaXIweUJOVHdKTzBweThJTEI3eGM4TXRROHBnVW14UFpmbGN5VXBtR3puMWpRbEEwMWhYSnAyRGNZWE1tMEQ?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -63,37 +122,19 @@
       ]
     },
     {
-      "label": "US Semis / AI Chips",
+      "label": "Trump 2.0 / US Policy",
       "bullets": [
         {
-          "lead": "Nvidia faces intense scrutiny in Washington.",
+          "lead": "Small retailers struggle under tariff cost pressures.",
           "segments": [
             {
-              "text": "Jensen Huang left many questions unanswered when lawmakers queried the Nvidia CEO during his recent U.S. House testimony.",
+              "text": "Independent retailers report severe margin compression as holiday supply chain expenses absorb the impact of new trade levies.",
               "sources": [
                 {
-                  "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-                  "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-                },
-                {
-                  "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-                  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "A recent filing delay raised new questions for the chip group while political allies voiced private fears regarding the ongoing congressional grilling.",
-              "sources": [
-                {
-                  "title": "Nvidia filing delay raises new questions for chip group",
-                  "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
-                  "source": "Financial Times",
-                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+                  "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+                  "link": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+                  "source": "The Guardian Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -101,16 +142,55 @@
           ]
         },
         {
-          "lead": "TSMC expands domestic manufacturing footprint.",
+          "lead": "OPEC oil strategies risk domestic production headwinds.",
           "segments": [
             {
-              "text": "TSMC announced it will boost U.S. investment by 100 billion dollars as President Trump breaks ground on the Arizona expansion.",
+              "text": "Recent administration oil policy shifts threaten to undercut pricing stability for domestic American energy producers.",
               "sources": [
                 {
-                  "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
-                  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                  "title": "Trump’s OPEC Gamble Could Backfire On American Oil Producers",
+                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc1R1UkcxcEl1QVg5MGtxOU10Y0ctaTVmOFN2bTlJdV9IU3Z1TDVNMGp2RHI0TVBIUDFYbEJuNW5PSTBxN25HR1IxTHlleU1pYUh0N05xLTVPZVB3N1FjRHhpSElkVVFDbjVLdjlIbVkwbDRFZ2dEWjlyYUI5S0duQ05hVWZnVkg2VUIyWjBxbENKZERZaEljRUZ3eDNWN1BrWmRhX25vb043MVZJ?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fed / Rates / Macro",
+      "bullets": [
+        {
+          "lead": "Central banks prepare for year-end rate adjustments.",
+          "segments": [
+            {
+              "text": "The Federal Reserve and the Bank of Canada are poised to initiate a final round of monetary tightening cycles before year-end.",
+              "sources": [
+                {
+                  "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+                  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2V5ZHdiV1YyUmNjdzllZ1l0LXExMEc5djlWQ0EzRmVtTTlVQno3NzBTdkpMX05Nd0NGWGU3TUVRVTF5MTlmNWdidkxvTk5HYnQ0b1RJeWVienRPYWVnOThRSkItZzJURS1EcjRST0ZURVhBMERVdi1mbWZ0UVVTQzFuNXp2WkN6aXpwTl80TVRBRjNzSVZlQmUyMVQ4UW02OWNUUVBYVlktSEM5SW5QYkFfQldWRTBLTUVPd3dENmRDSDAwWHdTcGxTalZNZw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Macroeconomic headwinds threaten equity valuations.",
+          "segments": [
+            {
+              "text": "Persistent inflation metrics and shifting rate expectations threaten to derail an otherwise resilient year for benchmark stock indexes.",
+              "sources": [
+                {
+                  "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
+                  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzBtZXJ5TlQ3b0JYZlpTcDc4eE5zMHJNOGQ0S2xFSENkQkdnUFFUaGFtZTVoOEdLSWFvNE8yaEpUY2xtcjdiYk5URnFvRndKN1NDVGx1WXlCWjhIdldNZHlUQl84Nm1OeXRxRmYycEdESVNTNHR6S0FuQjU4c19jdzRpY0xPOFVfamFpU01EWUhrR1FJcXNHZXh2YUFKNkZoTGVN?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -123,96 +203,16 @@
       "label": "Earnings / Guidance",
       "bullets": [
         {
-          "lead": "OpenAI revenue worries trigger tech sell-off.",
+          "lead": "Cost efficiency friction impacts AI infrastructure buildout.",
           "segments": [
             {
-              "text": "Futures slipped on OpenAI revenue worries and a looming U.S. jobs report as investors rotated out of high-valuation growth names.",
+              "text": "Industry forums highlight the widening gap between surging AI infrastructure capital expenditures and realizable near-term enterprise revenue.",
               "sources": [
                 {
-                  "title": "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report",
-                  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXRPczY5SjJQZTRMdGRqMUdMWWxKeXd1eUNxMUdZN3Zic3hVdGVXN1dyaWYyX182WnRDdU1xVVVMdWpJREd0YUFLejRTemk2c0lZczRJWjU2YmhrZU9IX1F6djF6V0c3Q3ppaElMbTFzUmJubkJzT3doQkdQaDFmX1ZVaXNOQXdPLS1xTGV3Z2x0ZC01NFM2ckZ5RE9xazJjaC1UNllKYlFPbTFTOTJ4ZHh3?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                },
-                {
-                  "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-                  "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-                  "source": "The Guardian Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Crypto",
-      "bullets": [
-        {
-          "lead": "Cryptocurrency market tumbles below 2 trillion dollars.",
-          "segments": [
-            {
-              "text": "Bitcoin plunged below 50,000 dollars and eventually under 42,000 dollars on cybersecurity fears that advanced AI could crack its core encryption.",
-              "sources": [
-                {
-                  "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
-                  "link": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-                },
-                {
-                  "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk40TUFRb1lQNTF6LXJjalh5QU9ETmxsM082am92SkdXd2Fmcm1idWpVTlZnbHFMd1JHSW82UWtZeWVQTWxlSFVvZmFuc2duYTdnNkpZSUV6cVlKRV9nSno2ZlBsSXZLR0oxeGhDSG0yNmtUUnNBVnRrNHgxVGFqS2JNWmZLNXhoN3FsUWE3eWJFS2ppTVR4QXpBVTFHRndBM3NvOW9YeUhBS093?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                },
-                {
-                  "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
-                  "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-                  "source": "Financial Times",
-                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
-                },
-                {
-                  "title": "Bitcoin Fell Below $50,000 on Cybersecurity Fears",
-                  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeEhRamxNTzd0QVRudTJrM1g0em5Bd0prYVZyUFgtcDB5cUtEdG5nUXlUSnJWNEVUaTBsTVFiXzVmekRYWmlFNGF2ZktHQ0VfbmVVLS1SOVNQb1FCcWZtS1VDZlE1aEtqUEZpRGUyaEtQT3hPMjgwVWNHTkljSS1qVnZHLWpIbnM?oc=5",
-                  "source": "The Information",
-                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "The sudden free fall triggered massive margin calls and put a spotlight on Trump Media's 200 million dollar loan backed by digital asset holdings.",
-              "sources": [
-                {
-                  "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
-                  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUmE2SFRPU2lXLTRJX3Q3Q3dJSFh3dTZtUkExb1FMOV91RjRPelhzem9TYVJjRzBzaS1yLTg0X3JFZXZWemJYa1ZVQWNMRGhyeWpTc1VwMTktWjJHeTRPdXRid3lGN0ljejAxdnRrLWN5R0loMDE1OXVIdHMwUkM5LV9Ebzg1U1ZmeXctRGNMRUVTaFVZR2hyMkVCSDlXUTBfekRRdW5pLWFjNHBlWklJ?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "China / Tariffs / Geopolitics",
-      "bullets": [
-        {
-          "lead": "Economic headwinds weigh heavily on Chinese markets.",
-          "segments": [
-            {
-              "text": "Xi Jinping’s tightening grip immobilized China’s government machinery amid a persistent domestic economic slump.",
-              "sources": [
-                {
-                  "title": "Xi Jinping’s Tightening Grip Immobilizes China’s Government Amid Economic Slump | The 10-Point for November 30",
-                  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2NmaWxMa3loUk9oUjFaeFZoSlU1dDBhM0ZoWFVieFEtUlVudEZxRjlOQnc3Q3VFa3MtWVUwT0cxQk1VSWZWTU5hdWhoT3JzRVB0bXpMR1hETk42eEZLQWJHUHpqbk1qWHBzXzhINHJaMGtYdXNMd29VcTlENXhQRzhtUllzUm1wNGdmR042T1FFUVFJeVJCaGNRUQ?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                  "title": "Tech Forum 2027: AI industry's inconvenient truth — one company's revenue is another's cost",
+                  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbkcxcV9KSEhjd3c4YjktSHFFcFJFR3NKRXN5ZnpKYjNsTzBhNEFDUTNSSkhMcndqRkl6cFoxaGk0em1aVjJ6Q2hxOEJvUWVSUVVHT0NNY1lIa21namRXNFdEUkdaR1VoUjUwTG5FREdOWnBDSTFPdTVRY2ZES2NrcE1ZVlFuMFU?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -225,85 +225,52 @@
   "watchlist": [
     {
       "name": "Nvidia",
-      "note": "Monitor regulatory fallout from CEO Capitol Hill testimony and delayed financial filings.",
+      "note": "Monitor ongoing regulatory disclosures and internal control filings.",
       "sources": [
         {
-          "title": "Nvidia filing delay raises new questions for chip group",
-          "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
-          "source": "Financial Times",
-          "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+          "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
         },
         {
-          "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-          "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
-          "source": "Investing.com",
-          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-        },
-        {
-          "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5",
-          "source": "Reuters Business (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+          "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFBaTEF3UGVIckJKMmQwZFQ1ajdJVnFPakJ4Z1RIV1hNZnBHZVluS281RGdZOGRISENzQnk0VzdHMXRjS0JOLW5DWEwxNU51akowRDlqYVFGUnZLMEk1aGlEdGxJMWlOMUJ2SGFCRUpNT19NdV9hd2xCb0t6X3ZRVDRMdVl6VDlqNHg4Ty1kUzNhbXlVOHFEUjFuR3A2cWstOWNfZjhBR1lISU9DT0owRlczWEtMQQ?oc=5",
+          "source": "The Information",
+          "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
       "name": "Fed",
-      "note": "Watch for incoming rate cut signals following the unexpected contraction in November non-farm payrolls.",
+      "note": "Track upcoming rate trajectory commentary and terminal rate pricing.",
       "sources": [
         {
-          "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
-          "source": "Reuters Business (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+          "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzBtZXJ5TlQ3b0JYZlpTcDc4eE5zMHJNOGQ0S2xFSENkQkdnUFFUaGFtZTVoOEdLSWFvNE8yaEpUY2xtcjdiYk5URnFvRndKN1NDVGx1WXlCWjhIdldNZHlUQl84Nm1OeXRxRmYycEdESVNTNHR6S0FuQjU4c19jdzRpY0xPOFVfamFpU01EWUhrR1FJcXNHZXh2YUFKNkZoTGVN?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
         },
         {
-          "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-          "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-          "source": "CNBC Markets",
-          "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
-      "name": "Bitcoin",
-      "note": "Track potential forced liquidation cascades and crypto lender margin calls following the drop below 42,000 dollars.",
-      "sources": [
-        {
-          "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUmE2SFRPU2lXLTRJX3Q3Q3dJSFh3dTZtUkExb1FMOV91RjRPelhzem9TYVJjRzBzaS1yLTg0X3JFZXZWemJYa1ZVQWNMRGhyeWpTc1VwMTktWjJHeTRPdXRid3lGN0ljejAxdnRrLWN5R0loMDE1OXVIdHMwUkM5LV9Ebzg1U1ZmeXctRGNMRUVTaFVZR2hyMkVCSDlXUTBfekRRdW5pLWFjNHBlWklJ?oc=5",
+          "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2V5ZHdiV1YyUmNjdzllZ1l0LXExMEc5djlWQ0EzRmVtTTlVQno3NzBTdkpMX05Nd0NGWGU3TUVRVTF5MTlmNWdidkxvTk5HYnQ0b1RJeWVienRPYWVnOThRSkItZzJURS1EcjRST0ZURVhBMERVdi1mbWZ0UVVTQzFuNXp2WkN6aXpwTl80TVRBRjNzSVZlQmUyMVQ4UW02OWNUUVBYVlktSEM5SW5QYkFfQldWRTBLTUVPd3dENmRDSDAwWHdTcGxTalZNZw?oc=5",
           "source": "Bloomberg (via Google News)",
           "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-        },
-        {
-          "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
-          "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-          "source": "Financial Times",
-          "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "TSMC",
-      "note": "Evaluate execution timelines on the newly announced 100 billion dollar Arizona expansion project.",
-      "sources": [
+      "name": "AMAT",
+      "note": "Watch equipment supply order velocity and 2028-2029 fab backlog updates.",
+      "sources": [],
+      "x_mentions": [
         {
-          "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-          "source": "Reuters Business (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-        },
-        {
-          "title": "TSMC says it has not increased investment in Arizona factory",
-          "link": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464",
-          "source": "Investing.com",
-          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
         }
-      ],
-      "x_mentions": []
+      ]
     }
   ],
   "x_themes": [
@@ -399,8 +366,8 @@
       "name": "Russell 2000",
       "symbol": "^RUT",
       "group": "US",
-      "price": 2772.9,
-      "change": -6.0,
+      "price": 2772.91,
+      "change": -5.99,
       "change_pct": -0.22
     },
     {
@@ -436,6 +403,6 @@
       "change_pct": -2.75
     }
   ],
-  "story_count": 70,
-  "bucket_count": 13
+  "story_count": 46,
+  "bucket_count": 11
 }
