@@ -1,36 +1,25 @@
 {
-  "generated_at": "2026-12-06T02:55:52+00:00",
+  "generated_at": "2026-12-06T03:39:59+00:00",
   "mode": "daily",
   "for_date": "2026-12-06",
-  "headline": "Markets Face Pressure as Nvidia Compliance Scrutiny Mounts and Macro Risks Rise",
-  "summary": "Equities slide under the weight of growing semiconductor export compliance probes, shifting fund manager allocations away from tech, and tightening macroeconomic uncertainty. Policy shifts in Washington continue to disrupt cross-border chip supply chains and tech valuations.",
+  "headline": "S&P 500 slides as tech selling deepens; Nvidia internal control weaknesses surface",
+  "summary": "Major indexes retreated as technology shares faced sharp selling pressure amid compliance scrutiny and export controls. Meanwhile, chip equipment suppliers are already locking down 2028 and 2029 purchase orders.",
   "sections": [
     {
       "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "Nvidia expands compliance programs amid regulatory pressure.",
+          "lead": "Nvidia delays quarterly filing over internal control weaknesses.",
           "segments": [
             {
-              "text": "The company is actively updating internal controls and compliance procedures to address national security export restrictions.",
+              "text": "The company cited material weaknesses in its internal financial controls while expanding compliance programs for national security and export controls.",
               "sources": [
                 {
                   "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
                   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5",
                   "source": "WSJ Markets",
                   "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Filing delay reveals internal control weaknesses.",
-          "segments": [
-            {
-              "text": "Nvidia delayed its quarterly financial filing while auditors investigate material weaknesses in its internal accounting controls.",
-              "sources": [
+                },
                 {
                   "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
                   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFBaTEF3UGVIckJKMmQwZFQ1ajdJVnFPakJ4Z1RIV1hNZnBHZVluS281RGdZOGRISENzQnk0VzdHMXRjS0JOLW5DWEwxNU51akowRDlqYVFGUnZLMEk1aGlEdGxJMWlOMUJ2SGFCRUpNT19NdV9hd2xCb0t6X3ZRVDRMdVl6VDlqNHg4Ty1kUzNhbXlVOHFEUjFuR3A2cWstOWNfZjhBR1lISU9DT0owRlczWEtMQQ?oc=5",
@@ -43,10 +32,10 @@
           ]
         },
         {
-          "lead": "Equipment supply contracts extend through 2029.",
+          "lead": "Semiconductor equipment makers secure 2028 and 2029 orders.",
           "segments": [
             {
-              "text": "Leading semiconductor equipment suppliers are finalizing delivery contracts and purchase orders driven by persistent fab demand.",
+              "text": "Leading equipment suppliers are actively finalizing supply contracts for 2028 and discussing 2029 purchase orders driven by persistent fab capacity concerns.",
               "sources": [],
               "x_mentions": [
                 {
@@ -56,6 +45,23 @@
               ]
             }
           ]
+        },
+        {
+          "lead": "Jensen Huang addresses US export and regional tracking controls.",
+          "segments": [
+            {
+              "text": "Huang noted that GPU tracking focuses primarily on small cloud providers in Southeast Asia rather than major US hyperscalers.",
+              "sources": [
+                {
+                  "title": "Nvidia tracks GPUs only at Southeast Asia's small clouds, not US giants, Huang says",
+                  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2x6ZmN4akZ1c2RXcnY1V3VlNVNnSEhtUUJUSG1sZGlCQ2FyUk1PRnhvVkVHckRuTUZYdmxCdTdsWXJQOXk5SjZHZ2s0LXREM29zTjBOSWRNTUVTRzQ3MUk1SV9qeTk4V0pPalZ0SnVaQTRUTS0zWXdKUmxZaFdnZl91YkZldktWN3c?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
         }
       ]
     },
@@ -63,10 +69,10 @@
       "label": "China / Tariffs / Geopolitics",
       "bullets": [
         {
-          "lead": "Fund managers execute strategic rotation away from AI.",
+          "lead": "Chinese top fund managers pivot away from AI holdings.",
           "segments": [
             {
-              "text": "Top Chinese fund managers are actively diversifying portfolios outside of pure AI plays following sharp recent tech sector selloffs.",
+              "text": "Leading managers in China are diversifying portfolios beyond artificial intelligence following a sharp valuation selloff.",
               "sources": [
                 {
                   "title": "China’s leading fund managers diversify beyond AI after sharp tech selloff",
@@ -76,7 +82,7 @@
                 },
                 {
                   "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
-                  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLXRuOVNlVzdPNGE5N3VCUmtmeUt6ZldRTWF5WjVQT0xrTE9TS1c2cVJ3dDcxWFJ3aEVFTy1KTE8wSl9IcnR1N0U3NmJiSkRNYnREXzIyTXlrbkIxSnRNUGdoNGFDSEFNT25fMDlZM2Nrb3BJZzdaQTEyU3NSVllac0NMbW9ibVRqV3FQMTlmOVJnVzVNWks4d1g3Tkp2MkVJVG9EV2VLWmVXTWpPOHJpUVdtaHNmRkI1VUhfb2pCZ1NVWk1NV18tX0ZOaFFVUUVIclE?oc=5",
+                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzd1TGdqUlNvSVN3ZlRHay1ZUE5IbWNnX25SUTlPWmxSUUdmUVJ5bWVYMG9ZczBHQVNlV2lReVVFbDAtMlhmcHpZRjFnb2d0QmVHWWxCVEtKSFpOQlgxcV9vcGtMS3NIZ29NXzJQVkNRRHM1VHJJTGx2T3M2TlV0dGtra0VXaDF0aHBfS1lVMm44SXVrZGpteklJcDYyS3NhWW4wS0pxWmhUMHN1NHdpOHh1WUdoZw?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
@@ -86,27 +92,10 @@
           ]
         },
         {
-          "lead": "New tariff threats target regional manufacturing hubs.",
+          "lead": "Huawei Ascend processors gain traction amidst import limits.",
           "segments": [
             {
-              "text": "Washington has signaled upcoming tariff rates of 35% on Vietnam and 18% on Thailand, threatening major electronics export hubs.",
-              "sources": [
-                {
-                  "title": "미국 관세, 베트남 35%·태국 18% 예고…삼성 휴대폰·LG 가전 수출 거점...",
-                  "link": "https://www.g-enews.com/view.php?ud=202612061147334346fbbec65dfb_1",
-                  "source": "Naver 뉴스 · 반도체",
-                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "China evaluates domestic Ascend chip scalability.",
-          "segments": [
-            {
-              "text": "Domestic Chinese advancements show Huawei's Ascend chips are operational, placing pressure on local manufacturers to build sufficient fabrication volume.",
+              "text": "Domestic alternatives like DeepSeek and MiniMax confirm that Huawei's Ascend hardware is operational, though scaling domestic production remains the primary bottleneck.",
               "sources": [
                 {
                   "title": "DeepSeek, MiniMax prove Huawei's Ascend works; China now has to build enough of them",
@@ -125,10 +114,10 @@
       "label": "Trump 2.0 / US Policy",
       "bullets": [
         {
-          "lead": "Small retailers struggle under tariff cost pressures.",
+          "lead": "Small retailers reel under incoming tariff burdens.",
           "segments": [
             {
-              "text": "Independent retailers report severe margin compression as holiday supply chain expenses absorb the impact of new trade levies.",
+              "text": "As the holiday shopping season accelerates, small-scale retailers report severe margin compression driven by tariff implementations.",
               "sources": [
                 {
                   "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
@@ -142,16 +131,16 @@
           ]
         },
         {
-          "lead": "OPEC oil strategies risk domestic production headwinds.",
+          "lead": "Lutnick's Nvidia briefing plan sparks legislative friction.",
           "segments": [
             {
-              "text": "Recent administration oil policy shifts threaten to undercut pricing stability for domestic American energy producers.",
+              "text": "Proposed administration briefing frameworks regarding chip sales have drawn sharp pushback from lawmakers and market observers.",
               "sources": [
                 {
-                  "title": "Trump’s OPEC Gamble Could Backfire On American Oil Producers",
-                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc1R1UkcxcEl1QVg5MGtxOU10Y0ctaTVmOFN2bTlJdV9IU3Z1TDVNMGp2RHI0TVBIUDFYbEJuNW5PSTBxN25HR1IxTHlleU1pYUh0N05xLTVPZVB3N1FjRHhpSElkVVFDbjVLdjlIbVkwbDRFZ2dEWjlyYUI5S0duQ05hVWZnVkg2VUIyWjBxbENKZERZaEljRUZ3eDNWN1BrWmRhX25vb043MVZJ?oc=5",
-                  "source": "Forbes Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                  "title": "Lutnick’s Nvidia Briefing Plan Draws Fire | What’s News for Dec. 2",
+                  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcmVwSFRDZ3BydjMxcFRaUm1aRDk4ai1iWnh5Nk5Kd3RRdUVtT2tJdjV1YlF5T1d1dng1cndoU21qTU5OeEhjeGZkRGJhVk9oQWVWQ2dDUG0zWGRyVlQ0N3dLUXZCUjdCUjhvUF9RY0VQUDZ5QkpPN0dzeHg5MmFJTmdmYnAzOWhucTRxZnBR?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -164,16 +153,22 @@
       "label": "Fed / Rates / Macro",
       "bullets": [
         {
-          "lead": "Central banks prepare for year-end rate adjustments.",
+          "lead": "Markets adjust expectations ahead of key FOMC decisions.",
           "segments": [
             {
-              "text": "The Federal Reserve and the Bank of Canada are poised to initiate a final round of monetary tightening cycles before year-end.",
+              "text": "Investors are scaling back santa rally expectations as upcoming central bank meetings and inflation prints loom as major catalysts.",
               "sources": [
                 {
-                  "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
-                  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2V5ZHdiV1YyUmNjdzllZ1l0LXExMEc5djlWQ0EzRmVtTTlVQno3NzBTdkpMX05Nd0NGWGU3TUVRVTF5MTlmNWdidkxvTk5HYnQ0b1RJeWVienRPYWVnOThRSkItZzJURS1EcjRST0ZURVhBMERVdi1mbWZ0UVVTQzFuNXp2WkN6aXpwTl80TVRBRjNzSVZlQmUyMVQ4UW02OWNUUVBYVlktSEM5SW5QYkFfQldWRTBLTUVPd3dENmRDSDAwWHdTcGxTalZNZw?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                  "title": "산타 랠리 기대 접고 숨 고르기…FOMC·물가가 시험대[주간 증시 전망]",
+                  "link": "https://n.news.naver.com/mnews/article/014/0005614800?sid=101",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                },
+                {
+                  "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
+                  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzBtZXJ5TlQ3b0JYZlpTcDc4eE5zMHJNOGQ0S2xFSENkQkdnUFFUaGFtZTVoOEdLSWFvNE8yaEpUY2xtcjdiYk5URnFvRndKN1NDVGx1WXlCWjhIdldNZHlUQl84Nm1OeXRxRmYycEdESVNTNHR6S0FuQjU4c19jdzRpY0xPOFVfamFpU01EWUhrR1FJcXNHZXh2YUFKNkZoTGVN?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -181,16 +176,16 @@
           ]
         },
         {
-          "lead": "Macroeconomic headwinds threaten equity valuations.",
+          "lead": "Foreign exchange pressures mount as dollar hits multi-year lows.",
           "segments": [
             {
-              "text": "Persistent inflation metrics and shifting rate expectations threaten to derail an otherwise resilient year for benchmark stock indexes.",
+              "text": "The Korean won and broader currency metrics drift toward psychological thresholds against a weakening greenback.",
               "sources": [
                 {
-                  "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
-                  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzBtZXJ5TlQ3b0JYZlpTcDc4eE5zMHJNOGQ0S2xFSENkQkdnUFFUaGFtZTVoOEdLSWFvNE8yaEpUY2xtcjdiYk5URnFvRndKN1NDVGx1WXlCWjhIdldNZHlUQl84Nm1OeXRxRmYycEdESVNTNHR6S0FuQjU4c19jdzRpY0xPOFVfamFpU01EWUhrR1FJcXNHZXh2YUFKNkZoTGVN?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                  "title": "[이번주 환율] 강달러 뚫고 2년여 만에 최저치…1300원선 향해 가나",
+                  "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147977",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -203,10 +198,10 @@
       "label": "Earnings / Guidance",
       "bullets": [
         {
-          "lead": "Cost efficiency friction impacts AI infrastructure buildout.",
+          "lead": "AI infrastructure buildout highlights rising revenue-versus-cost imbalances.",
           "segments": [
             {
-              "text": "Industry forums highlight the widening gap between surging AI infrastructure capital expenditures and realizable near-term enterprise revenue.",
+              "text": "Industry forums emphasize that one corporation's heavy infrastructure revenue directly translates into another enterprise's crushing operating cost.",
               "sources": [
                 {
                   "title": "Tech Forum 2027: AI industry's inconvenient truth — one company's revenue is another's cost",
@@ -225,7 +220,7 @@
   "watchlist": [
     {
       "name": "Nvidia",
-      "note": "Monitor ongoing regulatory disclosures and internal control filings.",
+      "note": "Watch for further updates regarding delayed regulatory filings and internal control evaluations.",
       "sources": [
         {
           "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
@@ -244,26 +239,26 @@
     },
     {
       "name": "Fed",
-      "note": "Track upcoming rate trajectory commentary and terminal rate pricing.",
+      "note": "Monitor upcoming rate path commentary and incoming consumer price data.",
       "sources": [
+        {
+          "title": "산타 랠리 기대 접고 숨 고르기…FOMC·물가가 시험대[주간 증시 전망]",
+          "link": "https://n.news.naver.com/mnews/article/014/0005614800?sid=101",
+          "source": "Naver 뉴스 · 반도체",
+          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+        },
         {
           "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzBtZXJ5TlQ3b0JYZlpTcDc4eE5zMHJNOGQ0S2xFSENkQkdnUFFUaGFtZTVoOEdLSWFvNE8yaEpUY2xtcjdiYk5URnFvRndKN1NDVGx1WXlCWjhIdldNZHlUQl84Nm1OeXRxRmYycEdESVNTNHR6S0FuQjU4c19jdzRpY0xPOFVfamFpU01EWUhrR1FJcXNHZXh2YUFKNkZoTGVN?oc=5",
           "source": "WSJ Markets",
           "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
-        },
-        {
-          "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2V5ZHdiV1YyUmNjdzllZ1l0LXExMEc5djlWQ0EzRmVtTTlVQno3NzBTdkpMX05Nd0NGWGU3TUVRVTF5MTlmNWdidkxvTk5HYnQ0b1RJeWVienRPYWVnOThRSkItZzJURS1EcjRST0ZURVhBMERVdi1mbWZ0UVVTQzFuNXp2WkN6aXpwTl80TVRBRjNzSVZlQmUyMVQ4UW02OWNUUVBYVlktSEM5SW5QYkFfQldWRTBLTUVPd3dENmRDSDAwWHdTcGxTalZNZw?oc=5",
-          "source": "Bloomberg (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "AMAT",
-      "note": "Watch equipment supply order velocity and 2028-2029 fab backlog updates.",
+      "name": "Equipment Suppliers",
+      "note": "Track 2028-2029 purchase order momentum across major semiconductor tool makers.",
       "sources": [],
       "x_mentions": [
         {
@@ -403,6 +398,6 @@
       "change_pct": -2.75
     }
   ],
-  "story_count": 46,
-  "bucket_count": 11
+  "story_count": 40,
+  "bucket_count": 10
 }
