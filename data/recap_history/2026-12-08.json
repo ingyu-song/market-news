@@ -1,0 +1,402 @@
+{
+  "generated_at": "2026-12-08T07:23:28+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-08",
+  "headline": "S&P 500 -1.2%, NASDAQ -2.1%: Stocks Slide as Fed Rate Debate Intensifies",
+  "summary": "Major US indices fell sharply as investors weighed looming Federal Reserve policy tightening and slowing AI growth momentum. Crude oil extended declines on ample surplus concerns, while Tesla and SpaceX dropped following aborted merger talks.",
+  "sections": [
+    {
+      "label": "Fed / Rates / Macro",
+      "bullets": [
+        {
+          "lead": "Equities slide alongside yields and the dollar ahead of Fed decisions.",
+          "segments": [
+            {
+              "text": "Stock markets retreated with Tesla and Nvidia while US yields and the dollar eased as investors awaited clear Fed policy signals.",
+              "sources": [
+                {
+                  "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+                  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Gold falls as market participants anticipate the central bank path.",
+          "segments": [
+            {
+              "text": "Precious metals declined as investors awaited definitive policy signals regarding future rate trajectories.",
+              "sources": [
+                {
+                  "title": "Gold Falls as Investors Await Fed Policy Signals",
+                  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN0UwWjRCV0JJcmVYVnh4SGRCQ3IwWG1oNnVEenVNYW1SS2w0cTloRm1IVjN3U29Ya2lJVDlBQm9ZM05Udk5RWnNlTUtXTEJjQTduT1MxeWtGUmJNRmV0MUNWa3RrdFZwLVVUWVFZN0x2NHlfUkZMdEF6QUlFMlpxcVZDQ19xMnhSbjQyMWlVSWJwQzRQRWl2TC11b2JWcmx1U1Rpb1JPMmg?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
+                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Debate deepens over the upcoming pace of interest rate increases.",
+          "segments": [
+            {
+              "text": "As the central bank prepares to implement further tightening measures, market consensus fractures over the expected trajectory for 2027.",
+              "sources": [
+                {
+                  "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+                  "link": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Autos / EVs",
+      "bullets": [
+        {
+          "lead": "Tesla and SpaceX officially call off mega-merger talks.",
+          "segments": [
+            {
+              "text": "Both companies terminated discussions regarding a high-profile combination as management teams disagreed significantly on company valuations.",
+              "sources": [
+                {
+                  "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+                  "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+                  "source": "The Guardian Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
+                },
+                {
+                  "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+                  "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            },
+            {
+              "text": "The breakdown in negotiations resulted in Elon Musk losing over 20 billion dollars as market values reacted to the abandoned deal.",
+              "sources": [
+                {
+                  "title": "Elon Musk Loses Over $20 Billion As Tesla-SpaceX Merger Talks Crumble",
+                  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3FNcmcyTkR1WlJ5QVF0akVHbWl2MndsTDVRNzJET2ZCM3hWUkIzMEhmTzA3aVdZbWhZaUVabkN6em5wSTY0OWJrMVlXeGMtdW45NnVnamNLNmFzNFU4Zjg0dldEeXRSbWhHMC00b0EtRXBhOFNTRlhwX1lZY3QyWXdVSEVoN0JjSmlLQmkyWUxPc2dzTm5aMlNTODd2eElOcF9OaWdvZWhKdGstV3k0M2lJVnExRHNmR2N2LUh3?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "Nvidia legal defense maintains review standards amid scrutiny.",
+          "segments": [
+            {
+              "text": "A company lawyer testified that Megaspeed raised no red flags during standard customer review procedures.",
+              "sources": [
+                {
+                  "title": "Nvidia lawyer says Megaspeed raised no ’red flags’ during customer review",
+                  "link": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+                  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Semiconductor equipment suppliers finalize long-term purchase orders.",
+          "segments": [
+            {
+              "text": "Leading equipment makers are concluding supply contracts for 2028 while actively discussing purchase orders for 2029.",
+              "sources": [],
+              "x_mentions": [
+                {
+                  "handle": "@jukan05",
+                  "url": "https://x.com/jukan05/status/2117796874392609013"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Energy / Commodities",
+      "bullets": [
+        {
+          "lead": "Crude oil extends three-day declines on surplus concerns.",
+          "segments": [
+            {
+              "text": "Ample global supply continues to outweigh shipping risks in the Hormuz region, pushing prices lower across sessions.",
+              "sources": [
+                {
+                  "title": "Oil Holds Three-Day Drop as Ample Supply Outweighs Ship Attacks",
+                  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+                  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "China increases copper imports while iron ore drops.",
+          "segments": [
+            {
+              "text": "Copper import volumes jumped in November supported by an open arbitrage window, whereas iron ore prices fell to late-November lows.",
+              "sources": [
+                {
+                  "title": "China Copper Imports Jumped in November as Arbitrage Window Open",
+                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXaXR2dVo3SGRaeUpnQWtjLWFrWXZ6Q29mT1ZzWk5UTGRXbGtOZVVONWw0cUNvYzVNcE1vX3Y4elBHeHNnUVZKZTNrU0xNdWNzTG1YOTg0QmFkZV9aR1F4a3RzVzdXZ1E5U0IydVM1anpOdFVUMVJ3LTZxQUt5Ty1McEpTRlZNdGUtZEE4RGtMOHZDOEp5ekFUR25zd2tPdVc3Z3B4WXN5S1JkTllXcF9VNzVPZw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Fed",
+      "note": "Watch for upcoming rate hike confirmations and guidance revisions.",
+      "sources": [
+        {
+          "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+          "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+          "source": "CNBC Finance",
+          "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+        },
+        {
+          "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+          "link": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Tesla",
+      "note": "Monitor share price volatility following the collapsed SpaceX merger.",
+      "sources": [
+        {
+          "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+          "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+          "source": "The Guardian Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
+        },
+        {
+          "title": "Elon Musk Loses Over $20 Billion As Tesla-SpaceX Merger Talks Crumble",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3FNcmcyTkR1WlJ5QVF0akVHbWl2MndsTDVRNzJET2ZCM3hWUkIzMEhmTzA3aVdZbWhZaUVabkN6em5wSTY0OWJrMVlXeGMtdW45NnVnamNLNmFzNFU4Zjg0dldEeXRSbWhHMC00b0EtRXBhOFNTRlhwX1lZY3QyWXdVSEVoN0JjSmlLQmkyWUxPc2dzTm5aMlNTODd2eElOcF9OaWdvZWhKdGstV3k0M2lJVnExRHNmR2N2LUh3?oc=5",
+          "source": "Forbes Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+        },
+        {
+          "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+          "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Nvidia",
+      "note": "Track congressional hearings and legal updates regarding chip review processes.",
+      "sources": [
+        {
+          "title": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "Nvidia's congressional hearings",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWU5veUZrWkJVOU9pTktaZDJzamY5RWp4eHdKTDhvSlBLRWZmbXpUNGh3VndsRUZNSjhXdjA4MWwyUUd4U2ZkVWwwY0RjWjU3a1pyUEtrMGNuVWFQZkdpb0o2RGxtNEZzZlpwSkc4LXdqSEluSGpKdExjejl0RVh3WE5HR3ZoaldoOVJYM2hGTXBXbTVHS3Jz?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 7222.54,
+      "change": -74.53,
+      "change_pct": -1.02
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 23826.04,
+      "change": -366.25,
+      "change_pct": -1.51
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 50420.61,
+      "change": -345.56,
+      "change_pct": -0.68
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2725.26,
+      "change": -46.98,
+      "change_pct": -1.69
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 60012.33,
+      "change": 439.55,
+      "change_pct": 0.74
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 22597.32,
+      "change": 245.46,
+      "change_pct": 1.1
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5328.41,
+      "change": 121.65,
+      "change_pct": 2.34
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 38976.81,
+      "change": -55.6,
+      "change_pct": -0.14
+    }
+  ],
+  "story_count": 68,
+  "bucket_count": 11
+}

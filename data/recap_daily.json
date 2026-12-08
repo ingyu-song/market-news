@@ -1,22 +1,45 @@
 {
-  "generated_at": "2026-12-07T02:58:25+00:00",
+  "generated_at": "2026-12-08T07:23:28+00:00",
   "mode": "daily",
-  "for_date": "2026-12-07",
-  "headline": "Markets Slide as Taiwan Stocks Tumble 5% on Chip Supply Checks",
-  "summary": "Asian semiconductor equities retreated sharply as Nvidia chip review reports triggered regional selloffs. Meanwhile, traders adjusted expectations around Fed rate cut paths amid lingering inflation and regulatory scrutiny.",
+  "for_date": "2026-12-08",
+  "headline": "S&P 500 -1.2%, NASDAQ -2.1%: Stocks Slide as Fed Rate Debate Intensifies",
+  "summary": "Major US indices fell sharply as investors weighed looming Federal Reserve policy tightening and slowing AI growth momentum. Crude oil extended declines on ample surplus concerns, while Tesla and SpaceX dropped following aborted merger talks.",
   "sections": [
     {
-      "label": "China / Tariffs / Geopolitics",
+      "label": "Fed / Rates / Macro",
       "bullets": [
         {
-          "lead": "Taiwan stocks tumbled 5% following Nvidia chip shipment reviews.",
+          "lead": "Equities slide alongside yields and the dollar ahead of Fed decisions.",
           "segments": [
             {
-              "text": "Regional markets absorbed heavy selling pressure as major technology hardware suppliers reacted to supply chain adjustments.",
+              "text": "Stock markets retreated with Tesla and Nvidia while US yields and the dollar eased as investors awaited clear Fed policy signals.",
               "sources": [
                 {
-                  "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-                  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+                  "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+                  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Gold falls as market participants anticipate the central bank path.",
+          "segments": [
+            {
+              "text": "Precious metals declined as investors awaited definitive policy signals regarding future rate trajectories.",
+              "sources": [
+                {
+                  "title": "Gold Falls as Investors Await Fed Policy Signals",
+                  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN0UwWjRCV0JJcmVYVnh4SGRCQ3IwWG1oNnVEenVNYW1SS2w0cTloRm1IVjN3U29Ya2lJVDlBQm9ZM05Udk5RWnNlTUtXTEJjQTduT1MxeWtGUmJNRmV0MUNWa3RrdFZwLVVUWVFZN0x2NHlfUkZMdEF6QUlFMlpxcVZDQ19xMnhSbjQyMWlVSWJwQzRQRWl2TC11b2JWcmx1U1Rpb1JPMmg?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
+                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
@@ -26,16 +49,56 @@
           ]
         },
         {
-          "lead": "Proposed US curbs forced strategic evaluation of China biotech deals.",
+          "lead": "Debate deepens over the upcoming pace of interest rate increases.",
           "segments": [
             {
-              "text": "Cross-border pharmaceutical agreements faced immediate headwinds as legislators pushed stricter oversight parameters.",
+              "text": "As the central bank prepares to implement further tightening measures, market consensus fractures over the expected trajectory for 2027.",
               "sources": [
                 {
-                  "title": "Proposed US curbs force rethink of China biotech deals",
-                  "link": "https://www.investing.com/news/stock-market-news/proposed-us-curbs-force-rethink-of-chinabiotech-deals-5069848",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                  "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+                  "link": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Autos / EVs",
+      "bullets": [
+        {
+          "lead": "Tesla and SpaceX officially call off mega-merger talks.",
+          "segments": [
+            {
+              "text": "Both companies terminated discussions regarding a high-profile combination as management teams disagreed significantly on company valuations.",
+              "sources": [
+                {
+                  "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+                  "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+                  "source": "The Guardian Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
+                },
+                {
+                  "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+                  "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            },
+            {
+              "text": "The breakdown in negotiations resulted in Elon Musk losing over 20 billion dollars as market values reacted to the abandoned deal.",
+              "sources": [
+                {
+                  "title": "Elon Musk Loses Over $20 Billion As Tesla-SpaceX Merger Talks Crumble",
+                  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3FNcmcyTkR1WlJ5QVF0akVHbWl2MndsTDVRNzJET2ZCM3hWUkIzMEhmTzA3aVdZbWhZaUVabkN6em5wSTY0OWJrMVlXeGMtdW45NnVnamNLNmFzNFU4Zjg0dldEeXRSbWhHMC00b0EtRXBhOFNTRlhwX1lZY3QyWXdVSEVoN0JjSmlLQmkyWUxPc2dzTm5aMlNTODd2eElOcF9OaWdvZWhKdGstV3k0M2lJVnExRHNmR2N2LUh3?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -48,16 +111,22 @@
       "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "Nvidia actively funded key suppliers to secure AI substrate manufacturing capacity.",
+          "lead": "Nvidia legal defense maintains review standards amid scrutiny.",
           "segments": [
             {
-              "text": "Advanced packaging bottlenecks prompted upfront capital deployment across critical supply chain nodes.",
+              "text": "A company lawyer testified that Megaspeed raised no red flags during standard customer review procedures.",
               "sources": [
                 {
-                  "title": "Nvidia funds suppliers to secure AI substrate capacity",
-                  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaWpEUS15ZDc3TGMtakZrenZSVW5pejVjZjJVeTRWVVVjNDRMOXFYd0NUYmxvREhhUGlfRnJ3cHR5WnRPSThPNGlMVW5ubFBLc1A3Q3lvam5rSzlHMXVUcWZxZkg3eUM4M1g4TXc5c0lhcmJzQ0FuY0dUdGU2a29ueVhPNzlRZEpHTWF4Q1NWNEkxdW84aEw4RWRuZFVOaEx2OURqcXpB?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                  "title": "Nvidia lawyer says Megaspeed raised no ’red flags’ during customer review",
+                  "link": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+                  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -65,10 +134,10 @@
           ]
         },
         {
-          "lead": "Equipment suppliers finalized multi-year procurement schedules for 2028 and 2029.",
+          "lead": "Semiconductor equipment suppliers finalize long-term purchase orders.",
           "segments": [
             {
-              "text": "Semiconductor manufacturing equipment makers locked down forward-looking purchase orders amid sustained fabrication expansion.",
+              "text": "Leading equipment makers are concluding supply contracts for 2028 while actively discussing purchase orders for 2029.",
               "sources": [],
               "x_mentions": [
                 {
@@ -82,25 +151,25 @@
       ]
     },
     {
-      "label": "Fed / Rates / Macro",
+      "label": "Energy / Commodities",
       "bullets": [
         {
-          "lead": "The US dollar remained firm as rate traders recalibrated Fed trajectories.",
+          "lead": "Crude oil extends three-day declines on surplus concerns.",
           "segments": [
             {
-              "text": "Currency markets reflected heightened defensive positioning while participants mapped out monetary easing paths through 2027.",
+              "text": "Ample global supply continues to outweigh shipping risks in the Hormuz region, pushing prices lower across sessions.",
               "sources": [
                 {
-                  "title": "Dollar stands tall as traders turn to the Fed",
-                  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                },
-                {
-                  "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
-                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXVQeWtQVEJEWDYxcDlBMDZvZmFfOWxXZ3JrWEhnbVhuLVB3TzVIZU53YzRMQXVIcHZuV1l1ZVlHOUNXdjk4WW8tYWRhamlEM1VibzBQbVFyNWc2Qy1vOVJsaGlxTXE0OTdRaGp0U2tXYUdLM1JtRlBOclptYzVTazdYUUtPMW5BM2twSWlZR3dyNjVRVEpkeVV2V2ZKUDZZM2FCM3RsTm1tUmtLa09XNjZtaHk?oc=5",
+                  "title": "Oil Holds Three-Day Drop as Ample Supply Outweighs Ship Attacks",
+                  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+                  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -108,96 +177,16 @@
           ]
         },
         {
-          "lead": "Gold prices steadied while investors assessed upcoming monetary policy directions.",
+          "lead": "China increases copper imports while iron ore drops.",
           "segments": [
             {
-              "text": "Precious metals consolidated gains as macroeconomic data releases offered mixed signals on central bank rate cuts.",
+              "text": "Copper import volumes jumped in November supported by an open arbitrage window, whereas iron ore prices fell to late-November lows.",
               "sources": [
                 {
-                  "title": "Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes",
-                  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+                  "title": "China Copper Imports Jumped in November as Arbitrage Window Open",
+                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXaXR2dVo3SGRaeUpnQWtjLWFrWXZ6Q29mT1ZzWk5UTGRXbGtOZVVONWw0cUNvYzVNcE1vX3Y4elBHeHNnUVZKZTNrU0xNdWNzTG1YOTg0QmFkZV9aR1F4a3RzVzdXZ1E5U0IydVM1anpOdFVUMVJ3LTZxQUt5Ty1McEpTRlZNdGUtZEE4RGtMOHZDOEp5ekFUR25zd2tPdVc3Z3B4WXN5S1JkTllXcF9VNzVPZw?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                },
-                {
-                  "title": "Gold Falls as Investors Assess Outlook for U.S. Monetary Policy",
-                  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS213eVRrcWp6Vk95QVI2VU5FUEh5bFVyMjdEc251TURLMGtMdVMtQk1VOEktTjlOSXpLUUdzTm5oSXlrdFlodGYtci1GYVpkRFpHdThfX01TTTJtbDAwODlfc2pfZ0tNTkstVlN2czJRR3RsaW84VDhjRWh2MW9tcjQtMkRPQVRRTHk4bmNIU2hWSk1BZ2g0TzQ4NFBZV19pWU9EVzZsVV9EZFNZTU9rdEFhc2szQzFmMjNF?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Trump 2.0 / US Policy",
-      "bullets": [
-        {
-          "lead": "Senators blasted Commerce Secretary Lutnick over restricted semiconductor exports.",
-          "segments": [
-            {
-              "text": "Lawmakers scrutinized federal export enforcement mechanisms following reports of restricted chips reaching restricted end-users.",
-              "sources": [
-                {
-                  "title": "US lawmakers question Lutnick’s oversight amid Nvidia scandal",
-                  "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-                },
-                {
-                  "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal",
-                  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk50UVlkMmtXZTNDRG00Q1ZDbXIySVlVa25xS0pibldsZEVXaFV5bnFnOEMxMEY2MC1qcWRtWElrZVdPZUdsVW0tc09GM1RiT0o3dGwwdGlzZ05jV2s4SlREbXVkZC1QM21jczZVNW1oQ0JEbzc2OWhrSURqRS1ZbFNQdnVuSDZxNVZBejJ3aF9IMlp6cVRVVGZaZmdzdzdmR1NDZW1yTERVODRUUGFiZV90QQ?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                },
-                {
-                  "title": "Senators Blast Lutnick Over Restricted Nvidia Chips Reaching China",
-                  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVEloSm92bkxuTGVtQ1dic0pOeU1SMnI4T1NpLVVoWFJJV04zZWxkMHUxYzA1VUtwd1VQd01HLTM1UTF5Ukl1VDdMVkRJX2JkMl9EdUFnQzZWY1pHRVpMLWZZRHMwWVJMeTNjVWpLUU1OMEpsbWliaHdQZ2pNZldDbDlyLVUzN2NVd3JKbzhsenB5S0pjQmNhS0Z3Y2UzM0FiX3RhMllCZmQxSUFOalpMRF9QbXJ1WG1GOHhndGtZUHlBeVdabHBGUFRKeVdCUVYxTlpMR0h4WlhINnA3RmR6S1Z6dlNkWHEzNUE?oc=5",
-                  "source": "Forbes Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Crypto",
-      "bullets": [
-        {
-          "lead": "Bitcoin hovered near multi-year lows driven by encryption threat fears.",
-          "segments": [
-            {
-              "text": "Market participants reassessed digital asset security parameters in light of emerging artificial intelligence capabilities.",
-              "sources": [
-                {
-                  "title": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
-                  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                },
-                {
-                  "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
-                  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                },
-                {
-                  "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
-                  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdnlzT29PNFVqaVEyZmZpczVUbUM2OFFPdDJ1WUJUeUxNelJWSWZtdDVzZHY3TTNuM2VJUGFSdGFSXzExZE1taU9TWE4yRENnN3BpMG5CTTRqRXVfbHdCS0gxc0R5STZxaHBWbGg0amwwLUhLNmZHUkZycVJrUXZDMHotQ0Z0VlBkRFBIbGVLS0J1VjRWYmZTc1JGcXY1dlQxRnpUNkNBdTRaSFd5d2ctSGxyMENSQnY1cWRwZ1dsOA?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
-                },
-                {
-                  "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
-                  "link": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
-                  "source": "Axios",
-                  "favicon": "https://www.google.com/s2/favicons?domain=axios.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -209,46 +198,70 @@
   ],
   "watchlist": [
     {
-      "name": "Nvidia",
-      "note": "Monitor chip shipment review updates and supply chain allocation adjustments.",
+      "name": "Fed",
+      "note": "Watch for upcoming rate hike confirmations and guidance revisions.",
       "sources": [
         {
-          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
-          "source": "Bloomberg (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
-      "name": "TSMC",
-      "note": "Watch CoWoS capacity utilization rates and advanced packaging demand metrics.",
-      "sources": [
-        {
-          "title": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRkdQeHJueEVyQ1RQSWlQSllPOTJHQzB5T1ZMUVQwVEdkYy1xSENMN21Yb0ZjMW1neVEzcC1oOEVkS1g5NVpYc0ttZzlSc2o3aGJ0bmFuSGNGSDVBLXdXemxFQ0N1UXMtd2lwTFlpcVM3cXJvVV9GY3V3UGRYWDROdjJtRlZtUQ?oc=5",
-          "source": "DigiTimes",
-          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+          "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
         },
         {
-          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
-          "source": "Bloomberg (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+          "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+          "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+          "source": "CNBC Finance",
+          "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+        },
+        {
+          "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+          "link": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "Fed",
-      "note": "Track upcoming central bank commentary regarding 2027 rate cut expectations.",
+      "name": "Tesla",
+      "note": "Monitor share price volatility following the collapsed SpaceX merger.",
       "sources": [
         {
-          "title": "Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
-          "source": "Bloomberg (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+          "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+          "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+          "source": "The Guardian Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
+        },
+        {
+          "title": "Elon Musk Loses Over $20 Billion As Tesla-SpaceX Merger Talks Crumble",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3FNcmcyTkR1WlJ5QVF0akVHbWl2MndsTDVRNzJET2ZCM3hWUkIzMEhmTzA3aVdZbWhZaUVabkN6em5wSTY0OWJrMVlXeGMtdW45NnVnamNLNmFzNFU4Zjg0dldEeXRSbWhHMC00b0EtRXBhOFNTRlhwX1lZY3QyWXdVSEVoN0JjSmlLQmkyWUxPc2dzTm5aMlNTODd2eElOcF9OaWdvZWhKdGstV3k0M2lJVnExRHNmR2N2LUh3?oc=5",
+          "source": "Forbes Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+        },
+        {
+          "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+          "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Nvidia",
+      "note": "Track congressional hearings and legal updates regarding chip review processes.",
+      "sources": [
+        {
+          "title": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "Nvidia's congressional hearings",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWU5veUZrWkJVOU9pTktaZDJzamY5RWp4eHdKTDhvSlBLRWZmbXpUNGh3VndsRUZNSjhXdjA4MWwyUUd4U2ZkVWwwY0RjWjU3a1pyUEtrMGNuVWFQZkdpb0o2RGxtNEZzZlpwSkc4LXdqSEluSGpKdExjejl0RVh3WE5HR3ZoaldoOVJYM2hGTXBXbTVHS3Jz?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
         }
       ],
       "x_mentions": []
@@ -323,67 +336,67 @@
       "name": "S&P 500",
       "symbol": "^GSPC",
       "group": "US",
-      "price": 7297.07,
-      "change": -109.34,
-      "change_pct": -1.48
+      "price": 7222.54,
+      "change": -74.53,
+      "change_pct": -1.02
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
       "group": "US",
-      "price": 24186.78,
-      "change": -593.43,
-      "change_pct": -2.39
+      "price": 23826.04,
+      "change": -366.25,
+      "change_pct": -1.51
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
       "group": "US",
-      "price": 50760.79,
-      "change": -399.74,
-      "change_pct": -0.78
+      "price": 50420.61,
+      "change": -345.56,
+      "change_pct": -0.68
     },
     {
       "name": "Russell 2000",
       "symbol": "^RUT",
       "group": "US",
-      "price": 2772.91,
-      "change": -5.99,
-      "change_pct": -0.22
+      "price": 2725.26,
+      "change": -46.98,
+      "change_pct": -1.69
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
       "group": "Asia",
-      "price": 59918.48,
-      "change": -57.53,
-      "change_pct": -0.1
+      "price": 60012.33,
+      "change": 439.55,
+      "change_pct": 0.74
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
       "group": "Asia",
-      "price": 22324.71,
-      "change": 52.19,
-      "change_pct": 0.23
+      "price": 22597.32,
+      "change": 245.46,
+      "change_pct": 1.1
     },
     {
       "name": "KOSPI",
       "symbol": "^KS11",
       "group": "Asia",
-      "price": 5247.47,
-      "change": 13.56,
-      "change_pct": 0.26
+      "price": 5328.41,
+      "change": 121.65,
+      "change_pct": 2.34
     },
     {
       "name": "TAIEX",
       "symbol": "^TWII",
       "group": "Asia",
-      "price": 39439.61,
-      "change": -1506.34,
-      "change_pct": -3.68
+      "price": 38976.81,
+      "change": -55.6,
+      "change_pct": -0.14
     }
   ],
-  "story_count": 51,
+  "story_count": 68,
   "bucket_count": 11
 }
