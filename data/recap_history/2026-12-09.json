@@ -1,0 +1,404 @@
+{
+  "generated_at": "2026-12-09T06:21:33+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-09",
+  "headline": "US Indicts Executive Over Nvidia Diversion; Fed Nears Rate Decision",
+  "summary": "U.S. authorities charged an executive with routing billions in Nvidia chips to China via Megaspeed, while markets braced for the Federal Reserve rate decision. Meanwhile, TMTG's 2.5 billion dollar bitcoin bet unraveled as crypto prices plummeted.",
+  "sections": [
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "Executive indicted for diverting Nvidia chips to China.",
+          "segments": [
+            {
+              "text": "Federal prosecutors charged an executive with conspiring alongside a Chinese CEO to divert billions of dollars worth of Nvidia technology to China through Megaspeed.",
+              "sources": [
+                {
+                  "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+                  "link": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+                  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+                  "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                },
+                {
+                  "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+                  "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+                  "source": "BBC Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+                },
+                {
+                  "title": "Executive Working On Behalf Of Megaspeed Indicted For Diverting Nvidia Chips To China",
+                  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYzhNVDlUU0JObzlvOVdFamJORXJzbkQ0dU56SDNZc3l6TFdvU0ZmakhLc0JvMXhPakJGTXNpVXNxdm1EVlJ4ck55aXNDd3VLWE5odGZmdkx6QUVVamlHY2pxWXE2UUluTDNfUThWTkVPcm5TZUtJN3BIbDl6X3Y5OERfLTJYbVRHSjQydDVyU0NwTVVTbktNWndfOFZqd2R2S3hHOGs3Rm9WQTlKNUgyY0lvM1UwNDh6U0trd0J2Rkp3YTVibVNlcWZrZjZJV293?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "U.S. trade deficit spikes in October.",
+          "segments": [
+            {
+              "text": "The latest trade deficit numbers widened sharply, defying initial Trump administration goals for trade rebalancing.",
+              "sources": [
+                {
+                  "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+                  "link": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fed / Rates / Macro",
+      "bullets": [
+        {
+          "lead": "Markets await Fed rate decision as dollar gains stall.",
+          "segments": [
+            {
+              "text": "Asian stocks traded lower and gold prices fell as investors positioned themselves ahead of the upcoming Federal Reserve rate announcement.",
+              "sources": [
+                {
+                  "title": "Dollar Gains Appear Limited Ahead of Fed",
+                  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeks5RXRBbWNpbEZJd2Y1U0R4X3F3SHdYbmtGeEJGMG9IenQwTVRJdTJULVpuVUE1VWpiSjQwdHIwd011VWY4dXZaU19DX2JDOXlSSmU1cEFfTFdjVjNmajEwYnc1dDlfR0xtaXpsLTIwMGJFVmFfYzl1LUNEVlp3SGQ1UUcwT2FGdndQN1BueW53Zw?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "White House pressure mounts on the Federal Reserve.",
+          "segments": [
+            {
+              "text": "Reports surfaced that a Trump aide and presidential emails directly demanded immediate interest rate cuts from Federal Reserve board members.",
+              "sources": [
+                {
+                  "title": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say",
+                  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzdrYnFVcG51eGxzRzNjenR5MGl1WTlfd0p0cDVib1AyRE4xaGVwUVR2d1g2S3huSkplYmk4WEtuQUVOd2FRSkpKX3h1SklIT25DUkRyaEhOT1YwZDBhZkFXZWRSYVlVMjdvVE9IWFRYQnJMZWVwbDZtYm5PMl8yU01mM1FkMU1oeWk4c2xCS0ZyN0Q2SzNuRW1KX25POWdIdDJZMWVwcXNDRTVXMUZCTWVBaWdYUHVhS2xKRy1HZmY3LXJIMnN4UktmdFRzY3Zxa1VQdDB3ejI?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                },
+                {
+                  "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+                  "link": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+                  "source": "Financial Times",
+                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "Nvidia investigations continue into supply chain leaks.",
+          "segments": [
+            {
+              "text": "Legal probes intensified around the mechanisms that allowed advanced semiconductor technology to slip past export controls into foreign hands.",
+              "sources": [
+                {
+                  "title": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
+                  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "The Nvidia Investigations: A Complete Guide",
+                  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdkpOcmx2aW8yTUhzbVVjSHlkSXEwMkQwQkJWc0xxWGNMMEFtQU1Wak1VLVFyZkN4bXhpOFdxeEctaWF0ejcyUWRpaU13ZlJEV2NMZjB4eFk5WjlfVmNBWXFibEdTX2JzYjlFd0kzTVZPQzRucUstM3RETUdmLUpQRWtR?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                },
+                {
+                  "title": "Nvidia's secret deal with China",
+                  "link": "https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen",
+                  "source": "Axios",
+                  "favicon": "https://www.google.com/s2/favicons?domain=axios.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "AI Infrastructure / Hyperscaler Capex",
+      "bullets": [
+        {
+          "lead": "Samsung announces massive data center cooling acquisition.",
+          "segments": [
+            {
+              "text": "Samsung agreed to purchase Modexus for 14.5 billion dollars in its largest strategic bet yet on scaling data center infrastructure.",
+              "sources": [
+                {
+                  "title": "Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling",
+                  "link": "https://www.investing.com/news/stock-market-news/samsung-electronics-to-buy-modexus-solutions-for-145-billion-in-its-biggest-acquisition-5075049",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling",
+                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push",
+                  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOG1rOWo5ZGR2c3BDbDJnYnV2X1kteVFOamlzMUxLWUhMUm1FTm5sajlqZzZRWWpnODhYYmg0MWRVOTFnVzNqREhXeVdBRUlfRkFRMzdCWmFiNlFWVnctejQ1M1pkQTJuZTU5MGp3Sk5ZNGxRRGwwMUtMcXViU0xIOC02aVowREZ6clVOd0FFM0xNT3VzSjUzdzNyVVNRcFVSblZNbjJfRllZTHF4RWp3?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Crypto",
+      "bullets": [
+        {
+          "lead": "TMTG bitcoin bet unravels amid crypto market selloff.",
+          "segments": [
+            {
+              "text": "Trump Media and Technology Group saw its 2.5 billion dollar bitcoin treasury strategy collapse as broader cryptocurrency prices plummeted.",
+              "sources": [
+                {
+                  "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+                  "link": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+                  "source": "Financial Times",
+                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Fed",
+      "note": "Awaiting final rate decision and dot-plot signals amid direct executive branch pressure.",
+      "sources": [
+        {
+          "title": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzdrYnFVcG51eGxzRzNjenR5MGl1WTlfd0p0cDVib1AyRE4xaGVwUVR2d1g2S3huSkplYmk4WEtuQUVOd2FRSkpKX3h1SklIT25DUkRyaEhOT1YwZDBhZkFXZWRSYVlVMjdvVE9IWFRYQnJMZWVwbDZtYm5PMl8yU01mM1FkMU1oeWk4c2xCS0ZyN0Q2SzNuRW1KX25POWdIdDJZMWVwcXNDRTVXMUZCTWVBaWdYUHVhS2xKRy1HZmY3LXJIMnN4UktmdFRzY3Zxa1VQdDB3ejI?oc=5",
+          "source": "Forbes Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+        },
+        {
+          "title": "Dollar Gains Appear Limited Ahead of Fed",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeks5RXRBbWNpbEZJd2Y1U0R4X3F3SHdYbmtGeEJGMG9IenQwTVRJdTJULVpuVUE1VWpiSjQwdHIwd011VWY4dXZaU19DX2JDOXlSSmU1cEFfTFdjVjNmajEwYnc1dDlfR0xtaXpsLTIwMGJFVmFfYzl1LUNEVlp3SGQ1UUcwT2FGdndQN1BueW53Zw?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Nvidia",
+      "note": "Monitoring regulatory fallout and export control investigations after the Megaspeed indictment.",
+      "sources": [
+        {
+          "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+          "link": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+        },
+        {
+          "title": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        },
+        {
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Samsung",
+      "note": "Tracking execution and integration risks following the 14.5 billion dollar Modexus cooling buyout.",
+      "sources": [
+        {
+          "title": "Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling",
+          "link": "https://www.investing.com/news/stock-market-news/samsung-electronics-to-buy-modexus-solutions-for-145-billion-in-its-biggest-acquisition-5075049",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+        },
+        {
+          "title": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOG1rOWo5ZGR2c3BDbDJnYnV2X1kteVFOamlzMUxLWUhMUm1FTm5sajlqZzZRWWpnODhYYmg0MWRVOTFnVzNqREhXeVdBRUlfRkFRMzdCWmFiNlFWVnctejQ1M1pkQTJuZTU5MGp3Sk5ZNGxRRGwwMUtMcXViU0xIOC02aVowREZ6clVOd0FFM0xNT3VzSjUzdzNyVVNRcFVSblZNbjJfRllZTHF4RWp3?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 7257.08,
+      "change": 34.51,
+      "change_pct": 0.48
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 24026.11,
+      "change": 199.38,
+      "change_pct": 0.84
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 50738.8,
+      "change": 314.57,
+      "change_pct": 0.62
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2716.49,
+      "change": -9.26,
+      "change_pct": -0.34
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 59339.98,
+      "change": -657.7,
+      "change_pct": -1.1
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 22402.83,
+      "change": -149.95,
+      "change_pct": -0.66
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5256.88,
+      "change": -43.86,
+      "change_pct": -0.83
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 38633.29,
+      "change": -390.53,
+      "change_pct": -1.0
+    }
+  ],
+  "story_count": 61,
+  "bucket_count": 13
+}
