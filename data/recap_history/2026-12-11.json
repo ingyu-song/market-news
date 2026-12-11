@@ -1,0 +1,474 @@
+{
+  "generated_at": "2026-12-11T11:21:59+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-11",
+  "headline": "Tech selloff deepens as inflation fears and AI slowdown concerns mount",
+  "summary": "Asian tech stocks led a sharp regional rout alongside falling global bond yields and rising inflation concerns. Meanwhile, tighter regulatory oversight and supply constraints weighed heavily on chip and platform sectors.",
+  "sections": [
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "Taiwan and Korea lead an Asian tech rout.",
+          "segments": [
+            {
+              "text": "Taiwan and Korea stocks led regional losses as AI jitters deepened and market participants weighed supply pressures.",
+              "sources": [
+                {
+                  "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNGVMRlctOGVFQzFMYjVjWllGSEJzRmQwRmN5bGtLcXRPZ3l6WEMwck1JR3VLNTF6dkotaEo4WG5rbWFZbHJrU0JBZkwxMDVhRE5lbVhHNWxGR25EMWlCOEtMeXUwdnZmTWVkN2MxYXpPZ0NYNGh2S1F3UHBKZUtSNjdNOHpielRkU1J5ZFZteVBoY25FRWZCSzhMc0pmT042NWd2TDlBbjVTX1p3Y0FndzhGSnY?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "China issues strong warnings to the US.",
+          "segments": [
+            {
+              "text": "Chinese authorities warned the United States against advancing legislative bills that restrict domestic chip and remote compute access.",
+              "sources": [
+                {
+                  "title": "China warns US against bills restricting chip and remote compute access",
+                  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0lfX3BBYkRraUo1R1lORzVUaUNmTWlvc254cnhISzJLM0pOOU8wazNsNkd4bWJxR19wSEtrbVBsRUsydUtpUGMwRU5tU1RCWUZSaEhXOWRyVFRRYjFCOFdscDN1SkJKREZIUDNpRGNybVluN0t5OGF5S1I4cFhxTHFwdGRSWDdV?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Executive charged in Nvidia chip diversion case.",
+          "segments": [
+            {
+              "text": "U.S. prosecutors charged an executive with actively helping Megaspeed divert restricted Nvidia semiconductor chips into mainland China.",
+              "sources": [
+                {
+                  "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+                  "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fed / Rates / Macro",
+      "bullets": [
+        {
+          "lead": "Global bond yields fall amid equity selloffs.",
+          "segments": [
+            {
+              "text": "Treasury and Eurozone bond yields dropped to multiweek lows as broader equity selloffs triggered safe-haven flows.",
+              "sources": [
+                {
+                  "title": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff",
+                  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFdFMEtCcXJTVGxWNFhTdVlRSGJpMzRRZGYwVVYzNVdUaFN5dzVQYVY3cWliZW53VTQ1VVFiYW5mQUJOSjFkMXE1NW9fVVJVUkNBQWRfc25SNmlaYkNpOUtXcTBHTndkTHBlREk0VVdFLTQxcWR3eTVoLXNkUHFfY2JJNXQ1R1FwN3Bubw?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Gold holds its ground despite inflation prints.",
+          "segments": [
+            {
+              "text": "Gold held its recent decline while stubborn U.S. inflation data continued to fuel market bets on further Fed rate hikes.",
+              "sources": [
+                {
+                  "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
+                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE9EalBwZmJGdDZmaUs4dWFYcWFqM2pQLTJXaXVrV3JYSTNHb01ULTZoRTA3MmwyU282cUR6YnRrVzNjQ05EbWZvcnZJcHBlMTVkUXV0bWJvSmN1ekdNZ3FVSnR2WFpPOFJ1aEoxeVV4UkhBTTFnUTQtSWxhcEI5eFJXYkl6QzBFcGhsU2RwMjRhVzk1dEh0V3FjN3FyOVNmOWR4Mzh5TlNlYWdkVGhOT2xWckFzZw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Divided Fed finalizes capital rules for banks.",
+          "segments": [
+            {
+              "text": "The Federal Reserve finalized a set of looser capital rules for major financial institutions despite ongoing internal divisions.",
+              "sources": [
+                {
+                  "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
+                  "link": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "Nvidia stock erases post-Huang return gains.",
+          "segments": [
+            {
+              "text": "Nvidia shares erased all gains achieved since Jensen Huang's return as lawmakers and investors scrutinized sales strategies.",
+              "sources": [
+                {
+                  "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+                  "link": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Lawmakers blast Nvidia over chip smuggling controls.",
+          "segments": [
+            {
+              "text": "U.S. lawmakers blasted Nvidia executives during congressional testimony despite new company initiatives designed to fight chip smuggling.",
+              "sources": [
+                {
+                  "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+                  "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+                  "source": "BBC Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+                },
+                {
+                  "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
+                  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Equipment suppliers lock in long-term orders.",
+          "segments": [
+            {
+              "text": "Leading semiconductor equipment suppliers are finalizing vital equipment supply contracts for 2028 and discussing 2029 POs amid strong demand.",
+              "sources": [],
+              "x_mentions": [
+                {
+                  "handle": "@jukan05",
+                  "url": "https://x.com/jukan05/status/2117796874392609013"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "Adobe reports higher profit under new CEO.",
+          "segments": [
+            {
+              "text": "Adobe posted higher profits in its first quarterly earnings release under the direction of its new chief executive.",
+              "sources": [
+                {
+                  "title": "Adobe Reports Higher Profit in First Release Under New CEO",
+                  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR1FJVWJKZnEtQU5LSE5TSC1OWXpfVGtIcUZZY0RpWHNscC0yTFNvQkJuSGJ0LTNCcWwzZnlOU1NxVW9OZHF4TjQyWlRkTGVGRG9SUkNyM0Z4b0NodklzcFRoWmU0X3BEcWozNHdZNkUyOUoyRTZxOVZXOEpKa3ZUN3BIRV9xYlBTNEhNSmM5ZG5YWUlkNi1KTlBPYjdmZjZNYzJGZEFQcUs?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Microsoft issues emergency flaw fix.",
+          "segments": [
+            {
+              "text": "Microsoft issued an emergency software patch to resolve a critical security flaw that was actively being exploited under active attack.",
+              "sources": [
+                {
+                  "title": "Microsoft issues emergency fix for critical flaw under active attack",
+                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Palantir NHS data contract costs triple.",
+          "segments": [
+            {
+              "text": "The total financial cost associated with Palantir's controversial UK NHS data contract tripled to 570 million pounds.",
+              "sources": [
+                {
+                  "title": "Cost of Palantir’s NHS data contract triples to £570m",
+                  "link": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+                  "source": "The Guardian Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Earnings / Guidance",
+      "bullets": [
+        {
+          "lead": "Investors seek earnings balm after rough week.",
+          "segments": [
+            {
+              "text": "Wall Street investors are looking toward upcoming tech sector earnings reports to provide relief following a volatile and rocky trading week.",
+              "sources": [
+                {
+                  "title": "Wall St Week Ahead Investors seek balm in tech earnings after rocky week",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWE9yZUZMTXhTYVVnY2lrZ01lNlNGY2RmeXpKWm15aFE1TEdaT0dPLVdfTzRKQlJOTE5OTTV5dVlFRGRuNmRPTGg4SlVUcVUxYjc0Uk5OYUpzZUE2Um1NcjZWZDVxYV9RR01OWDBWY3RzeTZfLVhxeWg4dHYxWTFlcmZOa2djUnFyZUs5S3hsWEQ5WS1WWHN6YUoycm9jNDFmd3pseDV6VEVaRDFlOEFJelhWZ1g?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Pegatron November revenue drops sharply.",
+          "segments": [
+            {
+              "text": "Pegatron reported a 28.7% month-over-month decline in November revenue as component shipments cooled off.",
+              "sources": [
+                {
+                  "title": "Pegatron November revenue falls 28.7% MoM as shipments cool",
+                  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUZ5bHVMSWxNLUQ0TW91bVJBV1FhVm5wTGlWZUtfVWw0UG5QcmFjeHhYTV8wZExKLXkwTGlIY2xQZ2xrTm95d2xLUzZZakJjOTZQX0taQk9jYnNMdk92SU5uMXkzTG1ndlNtVmtwSWZlZWtMQ196LWltMVlfeUxlellpbU9XS1RwOGFSMENNalhzcjRtTVE?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "note": "Monitor regulatory scrutiny and congressional follow-ups following recent congressional testimonies.",
+      "sources": [
+        {
+          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+          "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+        },
+        {
+          "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Fed",
+      "note": "Watch for incoming speeches regarding persistent inflation indicators and upcoming rate hike probabilities.",
+      "sources": [
+        {
+          "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE9EalBwZmJGdDZmaUs4dWFYcWFqM2pQLTJXaXVrV3JYSTNHb01ULTZoRTA3MmwyU282cUR6YnRrVzNjQ05EbWZvcnZJcHBlMTVkUXV0bWJvSmN1ekdNZ3FVSnR2WFpPOFJ1aEoxeVV4UkhBTTFnUTQtSWxhcEI5eFJXYkl6QzBFcGhsU2RwMjRhVzk1dEh0V3FjN3FyOVNmOWR4Mzh5TlNlYWdkVGhOT2xWckFzZw?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+        },
+        {
+          "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates",
+          "link": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Adobe",
+      "note": "Assess follow-through buying after solid profit guidance under new leadership.",
+      "sources": [
+        {
+          "title": "Adobe Reports Higher Profit in First Release Under New CEO",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR1FJVWJKZnEtQU5LSE5TSC1OWXpfVGtIcUZZY0RpWHNscC0yTFNvQkJuSGJ0LTNCcWwzZnlOU1NxVW9OZHF4TjQyWlRkTGVGRG9SUkNyM0Z4b0NodklzcFRoWmU0X3BEcWozNHdZNkUyOUoyRTZxOVZXOEpKa3ZUN3BIRV9xYlBTNEhNSmM5ZG5YWUlkNi1KTlBPYjdmZjZNYzJGZEFQcUs?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Palantir",
+      "note": "Track public sector revenue visibility following NHS contract expansions.",
+      "sources": [
+        {
+          "title": "Cost of Palantir’s NHS data contract triples to £570m",
+          "link": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+          "source": "The Guardian Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 7046.57,
+      "change": -210.88,
+      "change_pct": -2.91
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 23334.34,
+      "change": -729.24,
+      "change_pct": -3.03
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 49148.59,
+      "change": -1586.43,
+      "change_pct": -3.13
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2653.03,
+      "change": -82.55,
+      "change_pct": -3.02
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 57564.61,
+      "change": -2265.58,
+      "change_pct": -3.79
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 22227.41,
+      "change": -197.02,
+      "change_pct": -0.88
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5064.32,
+      "change": -306.35,
+      "change_pct": -5.7
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 36814.39,
+      "change": -2191.66,
+      "change_pct": -5.62
+    }
+  ],
+  "story_count": 62,
+  "bucket_count": 13
+}
