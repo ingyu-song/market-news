@@ -1,58 +1,60 @@
 {
-  "generated_at": "2026-12-05T03:16:59+00:00",
+  "generated_at": "2026-12-12T11:41:27+00:00",
   "mode": "weekly",
-  "for_week_start": "2026-11-29",
-  "for_week_ending": "2026-12-05",
+  "for_week_start": "2026-12-06",
+  "for_week_ending": "2026-12-12",
   "days_covered": 7,
-  "headline": "Tech Sell-Off Deepens as Shock Jobs Report and AI Revenue Fears Hit Risk Assets",
-  "summary": "Major equity indices tumbled this week, driven by a shocking drop of 6,000 in November non-farm payrolls and rising rate-hike bets. The Nasdaq slipped 1.2% as crypto markets crashed below $2 trillion and regulatory pressure mounted on chipmakers. Meanwhile, memory sector optimism held firm with aggressive capex projections reaching $550 billion, contrasting sharply with severe tech valuation and earnings scrutiny.",
+  "headline": "Markets Slide on Unexpected Fed Rate Hike and Tech Compliance Scrutiny",
+  "summary": "Major US and Asian indexes retreated sharply over the past seven days as an unexpected Federal Reserve rate hike collided with intensifying regulatory and export control probes targeting top-tier AI chip suppliers. Nvidia and Broadcom faced heavy selling pressure amid internal control weaknesses and shifting server purchasing dynamics, while supply constraints and inflation fears weighed on global sentiment. Despite TSMC posting surging November revenues from relentless AI demand, broad tech valuations contracted significantly.",
   "themes": [
     {
       "label": "Fed / Rates / Macro",
-      "narrative": "Treasury yields stabilized at high levels while rate-hike bets remained elevated following strong US jobs data and a shocking non-farm payrolls print. Markets adjusted to an aggressive rate path as economic indicators pressured high-growth equities.",
+      "narrative": "Global bond yields and equity futures shifted dramatically following an unexpected Federal Reserve rate hike. Markets recalibrated policy expectations as central bank officials voiced renewed inflation concerns and macroeconomic headwinds intensified.",
       "movers": [
-        "Treasury Yields",
-        "Non-Farm Payrolls",
-        "S&P 500"
+        "Federal Reserve",
+        "US Treasuries",
+        "S&P 500",
+        "Nasdaq"
       ],
       "sources": []
     },
     {
       "label": "US Semis / AI Chips",
-      "narrative": "Regulatory and political pressure intensified as Jensen Huang faced intense Senate grilling. High-growth AI equities suffered heavy downward pressure amid Nvidia filing delays and rising encryption security panic.",
+      "narrative": "Semiconductor equities tumbled on regulatory investigations, chip diversion indictments, and tightening compliance scrutiny. Even as TSMC reported massive November revenue gains driven by persistent AI demand, Nvidia and Broadcom faced severe downward pressure.",
       "movers": [
         "Nvidia",
-        "Nasdaq",
-        "Jensen Huang"
-      ],
-      "sources": []
-    },
-    {
-      "label": "Earnings / Guidance",
-      "narrative": "Market sentiment turned defensive under mounting AI revenue scrutiny and OpenAI growth target concerns. High-growth tech valuations faced severe downward pressure as investors questioned monetization timelines.",
-      "movers": [
-        "OpenAI",
-        "Micron",
-        "Nvidia"
-      ],
-      "sources": []
-    },
-    {
-      "label": "Software / Internet / Platforms",
-      "narrative": "Encryption security fears and regulatory crackdowns triggered broad-based risk aversion across software and platform providers. Crypto markets experienced a severe crash, plunging below the $2 trillion valuation threshold.",
-      "movers": [
-        "Crypto",
-        "Bitcoin",
-        "Software Sector"
+        "Broadcom",
+        "TSMC",
+        "Megaspeed"
       ],
       "sources": []
     },
     {
       "label": "China / Tariffs / Geopolitics",
-      "narrative": "Geopolitical and regulatory scrutiny persisted across critical technology supply chains. Semiconductor equipment suppliers secured long-term 2028-2029 purchase orders despite broader macroeconomic headwinds.",
+      "narrative": "U.S. authorities escalated enforcement actions by indicting an executive over routing billions in restricted AI chips to China. Tighter export controls and compliance checks continued to disrupt regional supply chains and tech flows.",
       "movers": [
         "SMIC",
-        "Equipment Suppliers"
+        "U.S. Department of Justice",
+        "Megaspeed"
+      ],
+      "sources": []
+    },
+    {
+      "label": "Earnings / Guidance",
+      "narrative": "Corporate earnings reports delivered massive revenue gains for leading AI hardware providers, though these figures were overshadowed by macro tightening and valuation compression. Supply chain participants highlighted extended visibility as equipment suppliers locked down forward orders.",
+      "movers": [
+        "Nvidia",
+        "Broadcom",
+        "TSMC"
+      ],
+      "sources": []
+    },
+    {
+      "label": "Crypto",
+      "narrative": "Digital asset markets suffered steep declines as broader risk-off sentiment took hold. High-profile corporate crypto bets unraveled rapidly as underlying coin prices plummeted across exchanges.",
+      "movers": [
+        "TMTG",
+        "Bitcoin"
       ],
       "sources": []
     }
@@ -60,19 +62,19 @@
   "watchlist": [
     {
       "name": "Nvidia",
-      "note": "Monitor filing delay updates and regulatory fallout following Senate hearings."
+      "note": "Monitor ongoing regulatory probes and internal control compliance updates."
     },
     {
-      "name": "OpenAI",
-      "note": "Watch for revenue target clarifications and monetization developments."
+      "name": "Federal Reserve",
+      "note": "Track upcoming policy commentary for further signals on rate trajectory."
     },
     {
-      "name": "Micron",
-      "note": "Track memory sector demand and execution on 2027 capex projections."
+      "name": "TSMC",
+      "note": "Observe advanced node capacity utilization and forward order booking trends."
     },
     {
-      "name": "Bitcoin",
-      "note": "Assess recovery potential after plunging below the $2 trillion crypto market threshold."
+      "name": "Broadcom",
+      "note": "Evaluate hyperscaler server purchase shifts and custom chip revenue visibility."
     }
   ],
   "x_themes": [
