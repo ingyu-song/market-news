@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-13T09:24:29+00:00",
+  "generated_at": "2026-12-13T09:53:14+00:00",
   "mode": "daily",
   "for_date": "2026-12-13",
-  "headline": "S&P 500 holds firm as trade deals and G20 diplomacy drive macro focus",
-  "summary": "Markets consolidate near recent highs as global trade agreements advance and G20 diplomatic pushes take center stage. Treasury yields hold steady amid heavy corporate and institutional allocation strategies.",
+  "headline": "Markets Slip on Geopolitics and Trade Talks as Semiconductor Equipment POs Advance",
+  "summary": "Equities traded defensively as trade agreements and judicial blocks weighed on sentiment. Meanwhile, leading equipment suppliers locked down 2028 and 2029 purchase orders.",
   "sections": [
     {
       "label": "China / Tariffs / Geopolitics",
       "bullets": [
         {
-          "lead": "Canada and India finalize key trade concessions.",
+          "lead": "Canada and India finalized a major trade deal.",
           "segments": [
             {
-              "text": "Both nations have successfully clinched comprehensive trade agreements featuring significant farm tariff concessions and mutual investment pledges [0].",
+              "text": "The agreement includes farm tariff concessions and significant investment pledges between the two nations.",
               "sources": [
                 {
                   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
@@ -26,10 +26,10 @@
           ]
         },
         {
-          "lead": "G20 diplomacy centers on Eastern European peace frameworks.",
+          "lead": "Trump urged diplomatic action ahead of the G20.",
           "segments": [
             {
-              "text": "Ahead of the upcoming G20 summit, diplomatic pressure mounts as leaders urge formal agreement on ongoing territorial peace initiatives [2].",
+              "text": "The administration pushed Zelenskiy to agree to a peace deal on the eve of the summit.",
               "sources": [
                 {
                   "title": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal",
@@ -45,53 +45,56 @@
       ]
     },
     {
-      "label": "Fed / Rates / Macro",
+      "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "Treasury rates hover near key technical levels.",
+          "lead": "Semiconductor equipment suppliers are finalizing long-term contracts.",
           "segments": [
             {
-              "text": "Benchmark yields remain range-bound as fixed-income traders price in upcoming Federal Reserve rate trajectory adjustments [6].",
-              "sources": [
+              "text": "Firms like AMAT, ASML, LRCX, TEL, and KLA are locking in equipment supply contracts for 2028 while discussing 2029 purchase orders.",
+              "sources": [],
+              "x_mentions": [
                 {
-                  "title": "Treasury Rates Today: December 11, 2026",
-                  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-                  "source": "Forbes Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                  "handle": "@jukan05",
+                  "url": "https://x.com/jukan05/status/2117796874392609013"
                 }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "Broader market indices show resilient upside momentum ahead of the rate decision [7].",
-              "sources": [
-                {
-                  "title": "U.S. Stocks Up Ahead of Fed Decision",
-                  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
-                }
-              ],
-              "x_mentions": []
+              ]
             }
           ]
         }
       ]
     },
     {
-      "label": "Trump 2.0 / US Policy",
+      "label": "Memory (DRAM/HBM/NAND)",
       "bullets": [
         {
-          "lead": "Legal setbacks hit infrastructure projects.",
+          "lead": "Samsung is actively expanding its domestic AI footprint.",
           "segments": [
             {
-              "text": "A federal judge delivers a procedural blow impacting administrative initiatives tied to Washington real estate development plans [1].",
+              "text": "The tech giant is reviewing a 200 million dollar investment into local AI semiconductor firm Rebellions to accelerate domestic capabilities.",
               "sources": [
                 {
-                  "title": "Judge deals blow to Trump's Washington golf course project",
-                  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkZ3YkRfRXVFNkczYkV6dklFQzc1NEJUN2t3a0VOLWo2c2Nkc3haQnl5QU4tdEYtSnhCRjVLLTdUWWctNXU5UFJndjBoZ1Q5ZnppSlhJRHQ1VWVuTnpBeDZDdkN0VlJ1WDR1czN4NVYtTzdkcGxZYkpKYzl3cUlheVlIZWFaTk5Gc2RLMmxmSGRlZWZhRUFVTXNhaDh2QWtwZHc4MkFic2FLbms?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                  "title": "[기획] 삼성, 리벨리온에 2억달러… 토종 AI칩 키운다",
+                  "link": "https://n.news.naver.com/mnews/article/029/0003064264?sid=101",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Micron advanced physical AI with new automotive samples.",
+          "segments": [
+            {
+              "text": "The company has begun shipping automotive LPDDR6 samples to push deeper into physical AI applications.",
+              "sources": [
+                {
+                  "title": "Micron ships automotive LPDDR6 samples, advancing physical AI",
+                  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ21lTXJQckZqYllDMmEtaUs2NDgtV2JUVVZYY29hQ0FLZUJvQmpldy16dlhRNE9ENG1RaGRxaE9aUGRQaS02VGxHWVNuYVpTUFljSy1XTHloaFBnSWREX0pTUXh4Q093blRGUWZpaFZrV2tVTFBaSkVPM1BYVEx5ZDQtSFlUNmFsTExibW9TQ1k4RU1WdWdtU2h6UU81bmhTdzBN?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -104,10 +107,10 @@
       "label": "Earnings / Guidance",
       "bullets": [
         {
-          "lead": "Driver IC firms post November revenue growth.",
+          "lead": "Driver display IC firms posted November revenue growth.",
           "segments": [
             {
-              "text": "Display driver IC manufacturers report sequential revenue expansion driven by base effects, though overall forward visibility remains constrained [14].",
+              "text": "Companies registered base effect gains in November 2026 even as the broader outlook remains challenging.",
               "sources": [
                 {
                   "title": "DDI firms post November 2026 revenue growth on base effects as outlook remains tough",
@@ -123,19 +126,19 @@
       ]
     },
     {
-      "label": "Memory (DRAM/HBM/NAND)",
+      "label": "Biotech / Pharma",
       "bullets": [
         {
-          "lead": "Micron advances automotive LPDDR6 deployment.",
+          "lead": "AstraZeneca nears a massive rare disease acquisition.",
           "segments": [
             {
-              "text": "Micron has commenced shipping automotive-grade LPDDR6 samples, accelerating physical AI integration across next-generation vehicle architectures [20].",
+              "text": "The pharmaceutical giant is closing in on a nearly 10 billion dollar deal to buy rare disease biotech firm Rhythm.",
               "sources": [
                 {
-                  "title": "Micron ships automotive LPDDR6 samples, advancing physical AI",
-                  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ21lTXJQckZqYllDMmEtaUs2NDgtV2JUVVZYY29hQ0FLZUJvQmpldy16dlhRNE9ENG1RaGRxaE9aUGRQaS02VGxHWVNuYVpTUFljSy1XTHloaFBnSWREX0pTUXh4Q093blRGUWZpaFZrV2tVTFBaSkVPM1BYVEx5ZDQtSFlUNmFsTExibW9TQ1k4RU1WdWdtU2h6UU81bmhTdzBN?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                  "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
+                  "link": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
+                  "source": "Financial Times",
+                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -147,34 +150,22 @@
   ],
   "watchlist": [
     {
-      "name": "Fed",
-      "note": "Monitor upcoming rate decisions and yield curve positioning.",
+      "name": "Samsung",
+      "note": "Monitor domestic AI chip investments and foundry developments.",
       "sources": [
         {
-          "title": "Treasury Rates Today: December 11, 2026",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-          "source": "Forbes Markets",
-          "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
-        },
-        {
-          "title": "U.S. Stocks Up Ahead of Fed Decision",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
-          "source": "WSJ Markets",
-          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+          "title": "[기획] 삼성, 리벨리온에 2억달러… 토종 AI칩 키운다",
+          "link": "https://n.news.naver.com/mnews/article/029/0003064264?sid=101",
+          "source": "Naver 뉴스 · 반도체",
+          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
       "name": "Micron",
-      "note": "Track automotive LPDDR6 adoption rates and enterprise memory demand.",
+      "note": "Track automotive LPDDR6 customer reception and physical AI push.",
       "sources": [
-        {
-          "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
-          "link": "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5083619",
-          "source": "Investing.com",
-          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-        },
         {
           "title": "Micron ships automotive LPDDR6 samples, advancing physical AI",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ21lTXJQckZqYllDMmEtaUs2NDgtV2JUVVZYY29hQ0FLZUJvQmpldy16dlhRNE9ENG1RaGRxaE9aUGRQaS02VGxHWVNuYVpTUFljSy1XTHloaFBnSWREX0pTUXh4Q093blRGUWZpaFZrV2tVTFBaSkVPM1BYVEx5ZDQtSFlUNmFsTExibW9TQ1k4RU1WdWdtU2h6UU81bmhTdzBN?oc=5",
@@ -185,17 +176,28 @@
       "x_mentions": []
     },
     {
-      "name": "Samsung",
-      "note": "Watch DX division AI product rollouts and component guidance.",
+      "name": "AstraZeneca",
+      "note": "Watch for final terms on the Rhythm rare disease acquisition.",
       "sources": [
         {
-          "title": "삼성전자 DX, 내년 ‘AI 신제품’으로 실적 반등 꾀한다",
-          "link": "https://n.news.naver.com/mnews/article/011/0004692358?sid=101",
-          "source": "Naver 뉴스 · 반도체",
-          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+          "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
+          "link": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
         }
       ],
       "x_mentions": []
+    },
+    {
+      "name": "ASML",
+      "note": "Observe 2028 and 2029 equipment order intake flow.",
+      "sources": [],
+      "x_mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
     }
   ],
   "x_themes": [
@@ -329,5 +331,5 @@
     }
   ],
   "story_count": 27,
-  "bucket_count": 12
+  "bucket_count": 11
 }
