@@ -1,36 +1,24 @@
 {
-  "generated_at": "2026-12-12T11:41:24+00:00",
+  "generated_at": "2026-12-13T09:24:29+00:00",
   "mode": "daily",
-  "for_date": "2026-12-12",
-  "headline": "Markets Pull Back as Tech Rally Fades and Energy Drops",
-  "summary": "Nasdaq and S&P 500 trimmed earlier gains with energy prices falling sharply and tech selling pausing. Nvidia shares faced pressure amid tightening regulatory scrutiny over chip sales models. Meanwhile, macro headwinds intensified as Fed officials voiced renewed inflation concerns.",
+  "for_date": "2026-12-13",
+  "headline": "S&P 500 holds firm as trade deals and G20 diplomacy drive macro focus",
+  "summary": "Markets consolidate near recent highs as global trade agreements advance and G20 diplomatic pushes take center stage. Treasury yields hold steady amid heavy corporate and institutional allocation strategies.",
   "sections": [
     {
-      "label": "US Semis / AI Chips",
+      "label": "China / Tariffs / Geopolitics",
       "bullets": [
         {
-          "lead": "Nvidia rally fades amid mounting market headwinds.",
+          "lead": "Canada and India finalize key trade concessions.",
           "segments": [
             {
-              "text": "Nvidia's massive $952 billion rally faced heavy profit-taking as broader market sentiment turned cautious.",
+              "text": "Both nations have successfully clinched comprehensive trade agreements featuring significant farm tariff concessions and mutual investment pledges [0].",
               "sources": [
                 {
-                  "title": "Nvidia’s $952 Billion Rally Fades as Markets Turn",
-                  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUk4M3N3YXFrRS01VHBkYUNlUnFHblNKM2lzWS03RHVEcWMxWU1hbm5zTE5GV1NrNXllOEFYdWUwdTdXZjEwSVBrQjZtMmVYaU94RGhuLUNOeXdWYlJleDNld3o0ME1TMk1KMk5CNUJTUXVBa0RjS3pWMm53U1doaXlrSTlWRDYyX0VCaDZDUnZneThGTmdBYnFYbEI4cW5KVXRsbA?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "CEO Jensen Huang faced intense questioning from US lawmakers over AI chip distribution and security controls.",
-              "sources": [
-                {
-                  "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-                  "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-                  "source": "BBC Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+                  "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+                  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -38,54 +26,14 @@
           ]
         },
         {
-          "lead": "Taiwanese supply chain navigates shifting sales models.",
+          "lead": "G20 diplomacy centers on Eastern European peace frameworks.",
           "segments": [
             {
-              "text": "Taiwanese packaging and testing firms are capturing dual revenue streams as Nvidia adjusts its cloud chip sales structures.",
+              "text": "Ahead of the upcoming G20 summit, diplomatic pressure mounts as leaders urge formal agreement on ongoing territorial peace initiatives [2].",
               "sources": [
                 {
-                  "title": "輝達調整雲端商晶片銷售模式！台灣4大封測廠左右逢源GPU、ASIC商機兩頭賺- 日報",
-                  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wYWpVNHc3aXlWamVHb0NDem93dDRxaW1UVHBfQlFWX0RQbFRhUjNETlVfVXBwbTB2UGhsWWpvT3h1ZElVelpiSFI0OTl4QzhERS1aYWRNVHk2NkdPX3pJ?oc=5",
-                  "source": "Commercial Times 工商時報",
-                  "favicon": "https://www.google.com/s2/favicons?domain=ctee.com.tw&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Energy / Commodities",
-      "bullets": [
-        {
-          "lead": "Crude oil prices slide to multi-month lows.",
-          "segments": [
-            {
-              "text": "Oil futures settled lower following EIA inventory reports and peace hope developments surrounding the US-Iran conflict.",
-              "sources": [
-                {
-                  "title": "Crude Oil Settles Lower Following EIA Report",
-                  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQblYtcXZwRlRsUDBILXRzVC1DcUZIU0pqRUxadl9wYTZMTXJRTVV0eWJ6MElldDFPNXV2aFJJME9YTFMyWUZlWGp0ajJmVGdfN0xGZlZORm04UXRVZVk5WTc4cXdSWk1uLW5tWVBrYTEwckppa3FtNHlYUkIxYmZDRDk2enIxdUE3LUdFbHlXRlh5NXVSRnEwV3FOcXdJdms?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
-                },
-                {
-                  "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-                  "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-                  "source": "BBC Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "US indexes ultimately closed higher as the tech sell-off paused and energy costs declined.",
-              "sources": [
-                {
-                  "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-                  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+                  "title": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal",
+                  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
                   "source": "Reuters Business (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
@@ -100,84 +48,94 @@
       "label": "Fed / Rates / Macro",
       "bullets": [
         {
-          "lead": "Fed officials signal persistent inflation risks.",
+          "lead": "Treasury rates hover near key technical levels.",
           "segments": [
             {
-              "text": "Fed's Goolsbee voiced concerns that inflation is getting worse while Waller pressed the case for additional rate hikes.",
+              "text": "Benchmark yields remain range-bound as fixed-income traders price in upcoming Federal Reserve rate trajectory adjustments [6].",
               "sources": [
                 {
-                  "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-                  "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-                  "source": "CNBC Finance",
-                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Software / Internet / Platforms",
-      "bullets": [
-        {
-          "lead": "Google faces increased regulatory scrutiny.",
-          "segments": [
-            {
-              "text": "Senators urged inquiries into Google regarding potential school technology monopolies.",
-              "sources": [
-                {
-                  "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
-                  "link": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
-                  "source": "NYT Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "Google also temporarily paused work with AI data labeler Mercor.",
-              "sources": [
-                {
-                  "title": "Google Pauses Work With AI Data Labeler Mercor",
-                  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmluMGFKc2RwX21IbVJETDBPTjRQZUpDeDI5VW5PVlFBZ29LeGxiZ0NZN0NvYmtYcTFKTG50ZlpKMFN2MnhlamJnZXhPYXliREQwUlhfR0N2MHloS3RaU0dQeVRYbkNsWWdVRW0xQlppcnlpOXlvTm1YU2FVUUVXdGUwSWJiMDQ4WmxLUHV6ZTlUUmdxUElYTGZHbnR6TFM5NktaRTBkZw?oc=5",
+                  "title": "Treasury Rates Today: December 11, 2026",
+                  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
                   "source": "Forbes Markets",
                   "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
                 }
               ],
               "x_mentions": []
+            },
+            {
+              "text": "Broader market indices show resilient upside momentum ahead of the rate decision [7].",
+              "sources": [
+                {
+                  "title": "U.S. Stocks Up Ahead of Fed Decision",
+                  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
             }
           ]
         }
       ]
     },
     {
-      "label": "China / Tariffs / Geopolitics",
+      "label": "Trump 2.0 / US Policy",
       "bullets": [
         {
-          "lead": "US opens fresh tariff probes into energy storage.",
+          "lead": "Legal setbacks hit infrastructure projects.",
           "segments": [
             {
-              "text": "The United States initiated formal tariff probes into imported batteries and storage systems.",
+              "text": "A federal judge delivers a procedural blow impacting administrative initiatives tied to Washington real estate development plans [1].",
               "sources": [
                 {
-                  "title": "US opens tariff probes into imported batteries, storage systems",
-                  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRUJWRE5kYThhdzY2YmpwY09pTVZrdzAxejN3V20xVHl3NkdvdW5NcjE5Z09uUVR1UkJCaUMxUkZQMlNVTU5Va2N4QldEYWI4bzhGVHBrbnNuWnQzQjJ0ZHJPMXJOdHF2d2h0cDIyZXdRamxWblpyNkotUW5RZF9wNXNLNndUMUpGUFZrbGFmNndYV3hrRmc0NTBqaU92ZjFTM0pDZW96UGpYZlE?oc=5",
+                  "title": "Judge deals blow to Trump's Washington golf course project",
+                  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkZ3YkRfRXVFNkczYkV6dklFQzc1NEJUN2t3a0VOLWo2c2Nkc3haQnl5QU4tdEYtSnhCRjVLLTdUWWctNXU5UFJndjBoZ1Q5ZnppSlhJRHQ1VWVuTnpBeDZDdkN0VlJ1WDR1czN4NVYtTzdkcGxZYkpKYzl3cUlheVlIZWFaTk5Gc2RLMmxmSGRlZWZhRUFVTXNhaDh2QWtwZHc4MkFic2FLbms?oc=5",
                   "source": "Reuters Business (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Earnings / Guidance",
+      "bullets": [
+        {
+          "lead": "Driver IC firms post November revenue growth.",
+          "segments": [
             {
-              "text": "OpenAI established its first mainland China subsidiary to expand its regional footprint.",
+              "text": "Display driver IC manufacturers report sequential revenue expansion driven by base effects, though overall forward visibility remains constrained [14].",
               "sources": [
                 {
-                  "title": "OpenAI sets up first mainland China subsidiary",
-                  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                  "title": "DDI firms post November 2026 revenue growth on base effects as outlook remains tough",
+                  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTWxQMS1pREhncjlvWFZFaFRyd194TU42MFcxYjRLbXIwZTRCcGdxVXVZNjBpQ1pYWk9ma20xZWF3Qm9BOTJWX0ZjR0c4eDI0U2NDN040bVlubzg4MmdLaGFpcHo4dmdwMnBYcGJQTmJtdTQzY0ZGVXpPZHlsVFRHZ2tuY1lyN1RZNkdQQg?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Memory (DRAM/HBM/NAND)",
+      "bullets": [
+        {
+          "lead": "Micron advances automotive LPDDR6 deployment.",
+          "segments": [
+            {
+              "text": "Micron has commenced shipping automotive-grade LPDDR6 samples, accelerating physical AI integration across next-generation vehicle architectures [20].",
+              "sources": [
+                {
+                  "title": "Micron ships automotive LPDDR6 samples, advancing physical AI",
+                  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ21lTXJQckZqYllDMmEtaUs2NDgtV2JUVVZYY29hQ0FLZUJvQmpldy16dlhRNE9ENG1RaGRxaE9aUGRQaS02VGxHWVNuYVpTUFljSy1XTHloaFBnSWREX0pTUXh4Q093blRGUWZpaFZrV2tVTFBaSkVPM1BYVEx5ZDQtSFlUNmFsTExibW9TQ1k4RU1WdWdtU2h6UU81bmhTdzBN?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -189,65 +147,52 @@
   ],
   "watchlist": [
     {
-      "name": "Nvidia",
-      "note": "Watch for regulatory fallout following congressional testimony and sales model adjustments.",
-      "sources": [
-        {
-          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-          "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
       "name": "Fed",
-      "note": "Monitor upcoming speeches for confirmation of further rate hikes amid sticky inflation.",
+      "note": "Monitor upcoming rate decisions and yield curve positioning.",
       "sources": [
         {
-          "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-          "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-          "source": "CNBC Finance",
-          "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
-      "name": "Crude Oil",
-      "note": "Track inventory levels and Middle East developments following multi-month price lows.",
-      "sources": [
-        {
-          "title": "Crude Oil Settles Lower Following EIA Report",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQblYtcXZwRlRsUDBILXRzVC1DcUZIU0pqRUxadl9wYTZMTXJRTVV0eWJ6MElldDFPNXV2aFJJME9YTFMyWUZlWGp0ajJmVGdfN0xGZlZORm04UXRVZVk5WTc4cXdSWk1uLW5tWVBrYTEwckppa3FtNHlYUkIxYmZDRDk2enIxdUE3LUdFbHlXRlh5NXVSRnEwV3FOcXdJdms?oc=5",
-          "source": "WSJ Markets",
-          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
-        },
-        {
-          "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-          "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
-      "name": "Google",
-      "note": "Keep an eye on unfolding antitrust probes and educational technology inquiries.",
-      "sources": [
-        {
-          "title": "Google Pauses Work With AI Data Labeler Mercor",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmluMGFKc2RwX21IbVJETDBPTjRQZUpDeDI5VW5PVlFBZ29LeGxiZ0NZN0NvYmtYcTFKTG50ZlpKMFN2MnhlamJnZXhPYXliREQwUlhfR0N2MHloS3RaU0dQeVRYbkNsWWdVRW0xQlppcnlpOXlvTm1YU2FVUUVXdGUwSWJiMDQ4WmxLUHV6ZTlUUmdxUElYTGZHbnR6TFM5NktaRTBkZw?oc=5",
+          "title": "Treasury Rates Today: December 11, 2026",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
           "source": "Forbes Markets",
           "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
         },
         {
-          "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
-          "link": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
-          "source": "NYT Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+          "title": "U.S. Stocks Up Ahead of Fed Decision",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Micron",
+      "note": "Track automotive LPDDR6 adoption rates and enterprise memory demand.",
+      "sources": [
+        {
+          "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+          "link": "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5083619",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+        },
+        {
+          "title": "Micron ships automotive LPDDR6 samples, advancing physical AI",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ21lTXJQckZqYllDMmEtaUs2NDgtV2JUVVZYY29hQ0FLZUJvQmpldy16dlhRNE9ENG1RaGRxaE9aUGRQaS02VGxHWVNuYVpTUFljSy1XTHloaFBnSWREX0pTUXh4Q093blRGUWZpaFZrV2tVTFBaSkVPM1BYVEx5ZDQtSFlUNmFsTExibW9TQ1k4RU1WdWdtU2h6UU81bmhTdzBN?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Samsung",
+      "note": "Watch DX division AI product rollouts and component guidance.",
+      "sources": [
+        {
+          "title": "삼성전자 DX, 내년 ‘AI 신제품’으로 실적 반등 꾀한다",
+          "link": "https://n.news.naver.com/mnews/article/011/0004692358?sid=101",
+          "source": "Naver 뉴스 · 반도체",
+          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
         }
       ],
       "x_mentions": []
@@ -383,6 +328,6 @@
       "change_pct": -5.62
     }
   ],
-  "story_count": 53,
-  "bucket_count": 13
+  "story_count": 27,
+  "bucket_count": 12
 }
