@@ -1,0 +1,512 @@
+{
+  "generated_at": "2026-12-14T09:48:37+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-14",
+  "headline": "Markets Slide on Tech Outages and Oil-Driven Rate Hike Fears",
+  "summary": "Major indexes pulled back as rising oil prices reignited rate hike anxieties and global software outages disrupted transport and platform services. Meanwhile, semiconductor supply chains face renewed scrutiny over capacity constraints and yield improvements.",
+  "sections": [
+    {
+      "label": "Fed / Rates / Macro",
+      "bullets": [
+        {
+          "lead": "Gold slips as rising oil prices stoke inflation concerns.",
+          "segments": [
+            {
+              "text": "Gold prices fell alongside European bond yields as energy market pressures amplified expectations of persistent monetary tightening.",
+              "sources": [
+                {
+                  "title": "Gold falls as rising oil prices stoke rate hike fears",
+                  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Eurozone Bond Yields Little Changed in Directionless Trade",
+                  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vYnRzd2xUcThXak9sbmRTdFYtTlJSM0ZrRWtXZTlNZm5RN1VpRHFWQmstdFdTM2J6Z0E5ZVNUc21TU3lDMzRfU1E0Z2plZzgxY05KUmptQTdFbG9FYWVYOG5yTHlmN3ZxYi05ZFJtV3g4ZERjZnZEWVdrZWZwTXM?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Global central banks navigate divergence in rate trajectories.",
+          "segments": [
+            {
+              "text": "The ECB and BOE are expected to match the Fed's pace of tightening while diverging on forward guidance amid inflationary headwinds.",
+              "sources": [
+                {
+                  "title": "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance",
+                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzNNdWI5ZlVZYTFHLVFkeXF2TUJETkxtWjkwdUdaTEZRX3ozbGZYUHk5aHQ0UlVWdFNEUDNIdnFxQ0VnNGJMaE52eGFRbEU0T2xiSE41d3lkRTJSQlZuZTJuV0h0bjBaN2dtekZuZ21xNVRtSF9CYXU3amF6V2xlTUo3ZzJZX1liVXFtYlpjSFVtMGNGZGplMEVnOWxEajQyYm1VWTF6V213d0RsTnc?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Corporate borrowers face mounting debt-servicing pressures.",
+          "segments": [
+            {
+              "text": "High interest rates forced a surge in convertible bond issuances dedicated entirely to debt repayment across listed companies.",
+              "sources": [
+                {
+                  "title": "고금리에 자금조달 비상…상장사 CB 66% ‘빚갚기’",
+                  "link": "https://n.news.naver.com/mnews/article/014/0005619034?sid=101",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "Microsoft outage disrupts major digital and travel infrastructure.",
+          "segments": [
+            {
+              "text": "A sweeping Microsoft system failure triggered hundreds of flight cancellations at IndiGo and crippled multiple digital services globally.",
+              "sources": [
+                {
+                  "title": "Microsoft outage hits India’s IndiGo, disrupting hundreds of flights",
+                  "link": "https://www.investing.com/news/stock-market-news/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage-5084308",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "Meta, Microsoft Suffer Outages Across Services",
+                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "IndiGo cancels 287 flights as Microsoft outage strands thousands",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            },
+            {
+              "text": "Meta concurrently addressed widespread access issues affecting Instagram, Facebook, and WhatsApp across thousands of users.",
+              "sources": [
+                {
+                  "title": "Meta resolving problems after Facebook, Instagram and WhatsApp outages reported – business live",
+                  "link": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+                  "source": "The Guardian Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
+                },
+                {
+                  "title": "Meta’s Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+                  "link": "https://www.investing.com/news/stock-market-news/instagram-whatsapp-other-meta-products-down-for-thousands-of-us-users-downdetector-shows-5084363",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+                  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Meta, Microsoft Suffer Outages Across Services",
+                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Security updates roll out following critical software flaws.",
+          "segments": [
+            {
+              "text": "Microsoft rushed multiple emergency updates to patch zero-day vulnerabilities and Bluetooth exploits in Windows 11.",
+              "sources": [
+                {
+                  "title": "Windows 11: Microsoft Releases 3 Updates In 4 Days To Fix Zero-Day And Bluetooth Flaws",
+                  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbzg2d0MzaXo0dlFEajV5TE1EUTZoU0VIS3hmV3RIakRkcDdIcXJKWExZR2cwY3o3NEtXYmx0OGdKeFFGVUk2bldfNlEteXlqMk1iZmJZcHpiT2VVSC1Rc1V4b192OVpuXzJaSjNTa2FWLXZzZ0UtQWFteGxaZW81M0luRVVxSVZhdlJ3R3d3UngydlB3RWpzS0RyR2xZUWZkdUJEbXYtVXpDLWFvUDJTdnd5enMwZXdTZ1RjODNpN3g4bUVMZnZRTXlvdkxfOUdEV3VVUlZn?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "Equipment makers finalize multi-year purchase orders for 2028 capacity.",
+          "segments": [
+            {
+              "text": "Leading semiconductor equipment suppliers are locking down major contracts for 2028 and initiating discussions for 2029 deployment schedules.",
+              "sources": [],
+              "x_mentions": [
+                {
+                  "handle": "@jukan05",
+                  "url": "https://x.com/jukan05/status/2117796874392609013"
+                }
+              ]
+            },
+            {
+              "text": "Foundries and test equipment providers navigate complex capital expenditure cycles driven by surging AI infrastructure demand.",
+              "sources": [
+                {
+                  "title": "AI chip giants pick the testers, but it's TSMC and Amkor that pay, says US test equipment maker Teradyne",
+                  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQW5rV09rdE05OUxFU1VodnBITk9ENUI4eFh0TDB2eXBkeHY4eGZrOE8zMFJTaUJVdEV2ZzZjWUZMTGx2M19EYWFCcGtRcTdqbE5GREZMODhJZmlMWkh2SEYtbExlUlFOX244azdkeDdMY216WHpfLVNfMmstTmVjUXR0cw?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Neocloud expansion alters deployment models for advanced accelerators.",
+          "segments": [
+            {
+              "text": "Nvidia's strategic shift toward renting out chips directly is projected to temper the ongoing shakeout among specialized neocloud providers.",
+              "sources": [
+                {
+                  "title": "Nvidia’s Shift to Renting Out Chips Could Slow Neocloud Shakeout",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOURFYmxCNnZKd2d5UXBYTVlPaVotVko3ZnRlY19kaGNsNkwyaWxMdGxwRERqUmRWd3NWT19LeW5YMnJ5ZERPajVFX3JIVDBRSHhySXRib3Uwb1pCem5vQ2NEVFkwRDloWU1xaFBJMXl6R09FcU1Zc0dFdWFnWW5KNGhVZTBlNlZ0cnBtZmkxeWEzajh0N0haX3NPOU1kRjV3N0tUbGstVjlkcy04dmprWg?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Energy / Commodities",
+      "bullets": [
+        {
+          "lead": "Crude prices rebound amid persistent Middle East supply risks.",
+          "segments": [
+            {
+              "text": "Oil recovered from multi-month lows following ongoing military actions in the Gulf region, outweighing prevailing market glut concerns.",
+              "sources": [
+                {
+                  "title": "Oil Nudges Higher After Friday’s Losses Amid Surplus Prospects, Gulf Risks",
+                  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUTNqU1dmQkpCV1FSbFIwUE8wbU5zYmdUdUlkV3gzTGRWRjctVnoxalBZdC1qVkxvNldoYWRKbUl4aEtBdzFiSDQxS0dfVTlJZWJDNVJtcG1DbW5MclNJT19BMnR2cFJJMjg2czdzYVdkU3RDQk5DV3NidUxkRW02YjhmU19HWGtGVGZBc0M5dUdYT0NrS2l2YlppMGF0dDdXd2ZVS1AtcmRtRFdQUnI4em0zTWNnd3ZvRzhodlBB?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "Oil rebounds from 4-month lows on continued attacks in Middle East",
+                  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz",
+                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnh6N3F4TjlqVzFaWHJvc3drM2V2cGtKeHM2VHBXZzZKYlZoeDJQdHJaNXlMU3daUE0zOTd2VFI0TUZnV0NmYzkwRnh4Z3NaR0NqZ3Q3LWNBbGthRExxRHpDVHU2OGJVdWlKeFpYWUxGUDlGLWNGeFF2ZHo3RXNfZUZ6V1R3Yy1CWGV5SnlZNDN4QndnYWQ4R25mbmlnUQ?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Major miners deploy capital toward copper expansion projects.",
+          "segments": [
+            {
+              "text": "Rio Tinto unlocked billions in capital to fund a massive copper push alongside projected increases in iron ore output next year.",
+              "sources": [
+                {
+                  "title": "Rio Tinto plans $4 billion copper push, unlocks $12 billion capital",
+                  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPck5sUS1OZnhKazFpWFlpVjB5R2FUZTBNYjB6ZTRWekIyZ2p2cWdldjVnLWk0UklETzRnM0UyMUFzQ0dTTDFBdVRvU3B6QTJQWld2R0ZnQUlzN3lWX0xmbzYxQTkwMElOcVZNc2k1SG5WeHFfMWF3V2QtaEwtNGJEaVhLTDJTYU9NSmhzSmRnY3Jra3ZvTGxjcVhiVm1WQ3RwRVIxc1BHT1R0VDA?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year",
+                  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLXpaWFVpU3I3a2toN1otNDZQWlpSdzdaalpYUUprRjVwOTFuYjRIWE9WRVJKLU5HWC1OSXlxV2l2cVpfcDgxM1RGM1FzSXRhb3dubUpKZS1WeDI5U2FMVldhRXA0V0NPWWtDNFA4bDJ4UXZmSEdNUHdNT2hadzU1MXV3ZGRmb2ZQTnphTUxlRGp1VDkzbGlkVnFzcy0?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "Banned AI hardware circulates through alternative model architectures.",
+          "segments": [
+            {
+              "text": "Chinese tech giants Tencent and Alibaba continue to leverage banned chip architectures via localized model deployments.",
+              "sources": [
+                {
+                  "title": "Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips",
+                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHN4Wkw4ZlZHb05FMldlaUtKbnlxQ0h5b21QelFDV2dVc19NTGFDM2wxWk5JUVJSaEdkNlZnbFFJNWh0akNIQVhfZFBwWU00X2JJOGJxUWVoN0VXeVpwNXFWMk56ZE5wWEZPV1g4NWtDaVJicENoT2pFV2FfdGZfaGpFQl9GVnVEZFh3ZlJsZVJSbno4WkN4TnFPbjJLZw?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "HBM supply bottlenecks redirect accelerator design priorities.",
+          "segments": [
+            {
+              "text": "Acute shortages of high-bandwidth memory in China are forcing developers to explore LPDDR5 alternatives for AI acceleration.",
+              "sources": [
+                {
+                  "title": "China's HBM3E shortage could push AI accelerators toward LPDDR5",
+                  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkZwMU9kLWViZFh1NEtGVXNmQkhWczFDMGFPTUt1Z0piSmlBVnVZeHJOVmFQTk1tMFQ0NVNCNDdhNGRBMGJRd3JqQVhMbzFMelNqczQ5VGVYaVJ1ak5ZMFhOczZRcU0zd1lWMXN4OEY4MmJhbF9FQ2JHUTBqTXBtejRkemtUUndKYmo4NGtR?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Microsoft",
+      "note": "Monitor recovery timelines and operational fallout following multi-platform system outages.",
+      "sources": [
+        {
+          "title": "Microsoft outage hits India’s IndiGo, disrupting hundreds of flights",
+          "link": "https://www.investing.com/news/stock-market-news/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage-5084308",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+        },
+        {
+          "title": "Meta, Microsoft Suffer Outages Across Services",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        },
+        {
+          "title": "IndiGo cancels 287 flights as Microsoft outage strands thousands",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "Windows 11: Microsoft Releases 3 Updates In 4 Days To Fix Zero-Day And Bluetooth Flaws",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbzg2d0MzaXo0dlFEajV5TE1EUTZoU0VIS3hmV3RIakRkcDdIcXJKWExZR2cwY3o3NEtXYmx0OGdKeFFGVUk2bldfNlEteXlqMk1iZmJZcHpiT2VVSC1Rc1V4b192OVpuXzJaSjNTa2FWLXZzZ0UtQWFteGxaZW81M0luRVVxSVZhdlJ3R3d3UngydlB3RWpzS0RyR2xZUWZkdUJEbXYtVXpDLWFvUDJTdnd5enMwZXdTZ1RjODNpN3g4bUVMZnZRTXlvdkxfOUdEV3VVUlZn?oc=5",
+          "source": "Forbes Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Nvidia",
+      "note": "Track neocloud rental adoption trends and tightening foundry equipment orders.",
+      "sources": [
+        {
+          "title": "Nvidia’s Shift to Renting Out Chips Could Slow Neocloud Shakeout",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOURFYmxCNnZKd2d5UXBYTVlPaVotVko3ZnRlY19kaGNsNkwyaWxMdGxwRERqUmRWd3NWT19LeW5YMnJ5ZERPajVFX3JIVDBRSHhySXRib3Uwb1pCem5vQ2NEVFkwRDloWU1xaFBJMXl6R09FcU1Zc0dFdWFnWW5KNGhVZTBlNlZ0cnBtZmkxeWEzajh0N0haX3NPOU1kRjV3N0tUbGstVjlkcy04dmprWg?oc=5",
+          "source": "The Information",
+          "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+        }
+      ],
+      "x_mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "name": "Gold",
+      "note": "Watch inflation print sensitivities as oil-driven rate hike fears pressure bullion.",
+      "sources": [
+        {
+          "title": "Gold falls as rising oil prices stoke rate hike fears",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "Gold Slips on Rate-Hike Bets, With Focus on PPI Data",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdnB1M194YUNMRG5BeGJuQzRsbjBadHBWOTZsTWVZNl9QQmgxTzlIY3AtOG5uVVhpNjFFX3MxNTBMcnBMNmEyMEp0cjNFYTNCZkhsWFhiTmZaUVU2VDByWnJGRHNCTkVkY0FuVEVXdEFHWXdhaHJSWUpRM2dFWElQcDdRUHlYS1JnUUkxU2pHalBGODI5VEM4RkFZX2tub0Z2MERtdktVWHJQcWlsTnZ1WHZOWjRtNlh0MVlObnFZSQ?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Micron",
+      "note": "Prepare for upcoming earnings and guidance amid severe memory supply constraints.",
+      "sources": [
+        {
+          "title": "Oracle, Micron on Deck This Week",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZVdIX1NiVHE0X1JzLXJyVTU1c0pWN2tHU0pPYldCRTdMWmo3Q0FLc2w0Z2FtcVVtaXd0LW1HRjhHbFB3clpHZ0ZNLVltdloxREtZOFB3MXdvVjF1M2tUWVJGY3kxQ1lhbllIRFc0aDVrN25rY19tSzBsV1JESmtYbDhrLUZ4QQ?oc=5",
+          "source": "The Information",
+          "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 7066.17,
+      "change": 20.38,
+      "change_pct": 0.29
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 23587.96,
+      "change": 248.02,
+      "change_pct": 1.06
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 48993.88,
+      "change": -144.25,
+      "change_pct": -0.29
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2646.16,
+      "change": -7.05,
+      "change_pct": -0.27
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 58683.56,
+      "change": 1088.03,
+      "change_pct": 1.89
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 22332.37,
+      "change": 104.96,
+      "change_pct": 0.47
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5131.24,
+      "change": 45.72,
+      "change_pct": 0.9
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 37028.17,
+      "change": 113.57,
+      "change_pct": 0.31
+    }
+  ],
+  "story_count": 52,
+  "bucket_count": 13
+}
