@@ -1,0 +1,527 @@
+{
+  "generated_at": "2026-12-15T15:55:26+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-15",
+  "headline": "China / Tariffs / Geopolitics leads today's tape",
+  "summary": "Top topic by coverage: China / Tariffs / Geopolitics. 53 headlines bucketed into 6 editorial themes. X chatter highlights Semiconductor equipment suppliers securing 2028-2029 POs.",
+  "sections": [
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+                  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "China’s Record Dollar Receipts Signal Source of Yuan Support.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "China’s Record Dollar Receipts Signal Source of Yuan Support",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3VHai1lV2toaU12aHJnLWNKRndTVjRadHIxWU1KRGFicFpMWDBZam5aUU1lZUpEdTU2UnNmWUtUM3dxV29QRzhLRFlpY0ozczRSTVBfM3dsM0JWTXhueUtmTHZoMXJLc1pLeG82VktReFNCeUNwQ2s3Zi1SZmk2VndBODVZbU5LYl9lYzRMbmRMSVU5d1ZCbUFWSmlITVNSeEZYOTlzNWZuQjZ3MTZiYQ?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Nvidia halts China shipment of export-compliant AI chips.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Nvidia halts China shipment of export-compliant AI chips",
+                  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeG16VVVrR0puVFlNbFhfa25sUEdVNVdsNWEzTXNRYkVyZG9QQm05MmJ1QlVIX184anVGdUN3di14X0MtQjJoVG1yNDZQR0NEZnJONk9FdWJMSnI4X3BTSDVJWjg5aWJzZ0VUMjVLTVRRZ3Z0OEptWDNkZFJpbjhRZEdKaGNhQ1FPRVViVlJSanNveDFUU285Zjln?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fed / Rates / Macro",
+      "bullets": [
+        {
+          "lead": "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+                  "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+                  "source": "CNBC Finance",
+                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+                  "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+                  "source": "CNBC Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Trump 2.0 / US Policy",
+      "bullets": [
+        {
+          "lead": "Syria grants Musk's SpaceX licence to provide Starlink internet services, state media reports.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Syria grants Musk's SpaceX licence to provide Starlink internet services, state media reports",
+                  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSWVuWk94b3FsRGZCY3JGLTZLa2dFT0ZUYjJjczNMQ3hwRU5ReUNLS3Zjb1dWa29jdUNwT3hXQU1OTkFNZUtPT0hCS0lyZVlqU3JlN1FHeG9FMEpNXy1GTVNfQ3Jjb0tvVVNrbmt5cFIwOGR2RXFGZ3dkRFpQVXpsWUdUN3JyYnc2QlBzQkhWeEJCZFRCWHR2QThFb3FBelpHYnkzTWJQeTh3dDdQelhxV3VzS0Y0N2syeWdiQXVQek5Lb1FYWGc?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+                  "link": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "Nvidia’s Chip Rental Plan Could Reduce Near-Term Revenue, Raise Depreciation.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Nvidia’s Chip Rental Plan Could Reduce Near-Term Revenue, Raise Depreciation",
+                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONHdyRnhPS3NaQ210Tkt6TWJCT0tPY3QxaGVXZDVqUWFwcjhBcUVRQ0xpVGszZ2JFWGRPUzY4UGg5WnlheEQtU2FJcmVPMnpGVUtDY0JycmtRcV9lQjBFQU8zdE9EM291NjNYSFVERHctSjg4WlA5UzRUSVNyOGM2R2taLWl1NVRWb3MyMkdHTFpZT1FvZkRibmQ3NHZRYU5LaTBzUFBBYVZ2bG5F?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+                  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Nvidia halts China shipment of export-compliant AI chips.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Nvidia halts China shipment of export-compliant AI chips",
+                  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeG16VVVrR0puVFlNbFhfa25sUEdVNVdsNWEzTXNRYkVyZG9QQm05MmJ1QlVIX184anVGdUN3di14X0MtQjJoVG1yNDZQR0NEZnJONk9FdWJMSnI4X3BTSDVJWjg5aWJzZ0VUMjVLTVRRZ3Z0OEptWDNkZFJpbjhRZEdKaGNhQ1FPRVViVlJSanNveDFUU285Zjln?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Earnings / Guidance",
+      "bullets": [
+        {
+          "lead": "Oracle Earnings Give Nasdaq a Lift.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Oracle Earnings Give Nasdaq a Lift",
+                  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXNmeWtDQmlxaE1aSnN3eUN4UTBPZ3hGUlZfcmFlWmQ4TjNNdS1GLWRiM1plUDJyeHJfYlh4cXpBdkdvWEVwdE1NYl9ORHhuZVRNQ2tSRjBFck5abjFlbTByNHpodFRiaUZBLXhRZlJwTkE4MVB6c3JqZVhJTHMzd3NIN2tSbGY0eHZ0cA?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Exa, a Search Engine for Agents, Doubles Monthly Revenue.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Exa, a Search Engine for Agents, Doubles Monthly Revenue",
+                  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON281UzNtVkthVVIyVnFDM1hGZV9WX2hKMGNOa2JHSXMzbVUyNWdvdTB2Um9ubFFZSDRqaUE5Rks2eFdjUS1PZ3RCNVc3c1Bhdk4wNmh3dU1JOE02aVpUcVY1Y2hyb0FvU0VxNldVcXVUckxiOVVkNk1xZEYyTW5pS003dmJVd0U1dWdiZG1uWHRFRXllLWplS19kQmZjMWoydzF3?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Oracle Cloud Revenue Lifts AI Sentiment for High-Quality Issuers.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Oracle Cloud Revenue Lifts AI Sentiment for High-Quality Issuers",
+                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObWE4ZUphcU85Y2F2ZjlQOGdqTWlDdVpEaWZ3QTJkNzZ1OUtjUjlFMThGalJ1WGFqMzRpSlQ4OU1ZdTQ2T19fZDFCamhkQ2xFUHVBOV9mbnFUM1hzTlQ5QTZOX016RXB4THJIczVwc0VNU0dXY3d4bWFNTXA4VDhxbHZyX0oySDdiOFRrVGJwbjZHR2UyQS1WMWs2MEVzZkZ3VTJNQVNYckZyeGJDdHFFM2Z2R201UQ?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "Oracle jumps as cloud growth, funding ease AI worries.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Oracle jumps as cloud growth, funding ease AI worries",
+                  "link": "https://www.investing.com/news/stock-market-news/oracle-rises-as-cloud-growth-eases-funding-worries-but-ai-fears-linger-5087678",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Oracle Earnings Give Nasdaq a Lift.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Oracle Earnings Give Nasdaq a Lift",
+                  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXNmeWtDQmlxaE1aSnN3eUN4UTBPZ3hGUlZfcmFlWmQ4TjNNdS1GLWRiM1plUDJyeHJfYlh4cXpBdkdvWEVwdE1NYl9ORHhuZVRNQ2tSRjBFck5abjFlbTByNHpodFRiaUZBLXhRZlJwTkE4MVB6c3JqZVhJTHMzd3NIN2tSbGY0eHZ0cA?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Wall St opens higher as Oracle results rekindle AI trade.",
+          "segments": [
+            {
+              "text": "",
+              "sources": [
+                {
+                  "title": "Wall St opens higher as Oracle results rekindle AI trade",
+                  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "note": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+      "sources": [
+        {
+          "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Oracle",
+      "note": "Oracle Earnings Give Nasdaq a Lift",
+      "sources": [
+        {
+          "title": "Oracle Earnings Give Nasdaq a Lift",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXNmeWtDQmlxaE1aSnN3eUN4UTBPZ3hGUlZfcmFlWmQ4TjNNdS1GLWRiM1plUDJyeHJfYlh4cXpBdkdvWEVwdE1NYl9ORHhuZVRNQ2tSRjBFck5abjFlbTByNHpodFRiaUZBLXhRZlJwTkE4MVB6c3JqZVhJTHMzd3NIN2tSbGY0eHZ0cA?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Bitcoin",
+      "note": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap",
+      "sources": [
+        {
+          "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "TRUMP",
+      "note": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+      "sources": [
+        {
+          "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+          "link": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "TSMC",
+      "note": "AI chip giants pick the testers, but it's TSMC and Amkor that pay, says US test equipment maker Teradyne",
+      "sources": [
+        {
+          "title": "AI chip giants pick the testers, but it's TSMC and Amkor that pay, says US test equipment maker Teradyne",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQW5rV09rdE05OUxFU1VodnBITk9ENUI4eFh0TDB2eXBkeHY4eGZrOE8zMFJTaUJVdEV2ZzZjWUZMTGx2M19EYWFCcGtRcTdqbE5GREZMODhJZmlMWkh2SEYtbExlUlFOX244azdkeDdMY216WHpfLVNfMmstTmVjUXR0cw?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 6954.58,
+      "change": -29.91,
+      "change_pct": -0.43
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 23308.21,
+      "change": 0.73,
+      "change_pct": 0.0
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 48065.78,
+      "change": -434.47,
+      "change_pct": -0.9
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2608.05,
+      "change": -13.03,
+      "change_pct": -0.5
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 58198.21,
+      "change": -480.62,
+      "change_pct": -0.82
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 22126.36,
+      "change": -206.01,
+      "change_pct": -0.92
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5010.04,
+      "change": -110.99,
+      "change_pct": -2.17
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 36102.06,
+      "change": -852.24,
+      "change_pct": -2.31
+    }
+  ],
+  "story_count": 53,
+  "bucket_count": 13
+}
