@@ -1,0 +1,423 @@
+{
+  "generated_at": "2026-12-16T09:41:22+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-16",
+  "headline": "US Equities Slip as Tech Pulls Back; Treasury Curve Flattens on Rate Bets",
+  "summary": "US markets closed lower, weighed down by energy shares and a flattening Treasury yield curve as traders brace for potential Fed rate hikes. Nvidia faced renewed pressure while tech leaders navigated evolving regulatory and supply landscape dynamics.",
+  "sections": [
+    {
+      "label": "Fed / Rates / Macro",
+      "bullets": [
+        {
+          "lead": "Treasury yield curve flattens amid rate hike bets.",
+          "segments": [
+            {
+              "text": "The Treasury yield curve flattened as markets continued to price in potential Federal Reserve rate hikes.",
+              "sources": [
+                {
+                  "title": "Treasury curve flattens, but economic message remains unclear",
+                  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlV2MzF5eXdnV1ZsSkxWR0liN0loUEFGN1VsUUJBM01nWHZkRlFTcVJ6cXhRMUpRcUJXSHAzdzBuTWlqQ1VRUEdLSnUyakhwSGhKcU5ZZmRjbnB3QjJVNll0VXlYNlYyLTVKNnVQUDU0bmdZUURIRFU5VGRxTVZuMFNOcjVsVmdIajZuRHJMbFhJUUZPZm1KalV6QXFPaGpxamNv?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Treasury Yield Curve Flattens as Markets Brace for Fed Hikes",
+                  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDlYMDI0d1JFaHBpU1FwZk1LZ2J5dHRuZS1JNjZIX1VIVkgzSjRXMExtcVdNZmxhSU9zTEtMamRuWm9aYU95SUNpc25aeWkzTnprU0tGUVdmYTN5NnprRnZsOTJlSmlLU0tyai1JSjFzc2NCNmowY2o1bzhJbUlCUw?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Gold drops on strong dollar and rate pressure.",
+          "segments": [
+            {
+              "text": "Gold fell more than one percent as a stronger dollar and rising rate-hike expectations weighed on bullion.",
+              "sources": [
+                {
+                  "title": "Gold Down More Than 1% on Strong Dollar, Fed Rate-Hike Bets",
+                  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWEU1V3pQcExHMDdXZ0tVYmYyXzA1R2xvejFDc0R0RmRwN0tWYkdRUHItSDJHMXdRNFUxMEhuOUo4WHNTLU5GQ0lMX19YQlFjOER6b3k4b2tKOWRaTnVsVlF6ZVE0amFiZHg3WVZFaEI0SUgzbTd1MkJYRTkxcEFhaHhMRlp0TVhpaW9sTzdvaVJUT2NpalNnT2paRi1sT01Qc0E?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "TSMC expands US footprint with new Texas plant.",
+          "segments": [
+            {
+              "text": "TSMC committed to a twenty-two billion six hundred million dollar U.S. chip plant in Texas, while maintaining sub-sixteen nanometer production in Taiwan.",
+              "sources": [
+                {
+                  "title": "TSMC Picks Texas for New $22.6 Billion U.S. Chip Plant",
+                  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTI4QUVQZmZYUHc5YmdHbnpwVlc0VzlWM0FJMXpGMXlJUnVtb253ekEya21xbmZReWEtMFpBdlN1OXpHM2dXeEcwandSMDBrVUo4SEJrSjFjckJDTG1wLXRTRzc3aU5rcXgxWUdmdExBWENKTXRyV0xLV3dBUXd6bzZPbnV1VExJdC14Z0xRMWJXSk0?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                },
+                {
+                  "title": "TSMC expands US investment; minister says sub-1.6nm chips to stay in Taiwan through 2030",
+                  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWFByQjFNUW0tOHpKNzNlZGE3WlZkTEV1Ylp2Nk1oSDBOdDJXTkxjX0Fvb2l5M0tMbU1VaEVnYTMwR01RdTgyWXRMUHpMbHNTa25EaUI3OXlvRERsX3RCaV95VHI1eDhKUEVDc2tXblkxOUJlSnRKVTJSaEczNlA5Mlo1b25lQ1JkZFZ6RjR3?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "EU court sides with Nvidia in antitrust challenge.",
+          "segments": [
+            {
+              "text": "The European court ruled in favor of Nvidia in the Run:ai antitrust challenge as the stock continues to trade below record highs.",
+              "sources": [
+                {
+                  "title": "Nvidia stock halves from October’s record high",
+                  "link": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+                  "source": "Financial Times",
+                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+                },
+                {
+                  "title": "EU court sides with Nvidia in Run:ai antitrust challenge",
+                  "link": "https://www.investing.com/news/stock-market-news/eu-court-sides-with-nvidia-in-runai-antitrust-challenge-93CH-5089206",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Semiconductor equipment suppliers finalize long-term POs.",
+          "segments": [
+            {
+              "text": "Equipment suppliers are actively finalizing contracts and purchase orders for twenty twenty-eight and twenty twenty-nine.",
+              "sources": [],
+              "x_mentions": [
+                {
+                  "handle": "@jukan05",
+                  "url": "https://x.com/jukan05/status/2117796874392609013"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "DeepSeek releases new AI model upgrade.",
+          "segments": [
+            {
+              "text": "China's DeepSeek launched an AI model upgrade trained on a mix of Nvidia and Huawei hardware.",
+              "sources": [
+                {
+                  "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Nvidia halts shipments of certain AI chips to China.",
+          "segments": [
+            {
+              "text": "Nvidia reportedly halted shipments of several AI chips to China that previously met U.S. export rules.",
+              "sources": [
+                {
+                  "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+                  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "Oracle outlook draws cautious optimism.",
+          "segments": [
+            {
+              "text": "Oracle shares jumped while broader markets closed down, though supply chain checks yielded only cautious optimism.",
+              "sources": [
+                {
+                  "title": "Oracle outlook draws cautious optimism from supply chain",
+                  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeHBBU0xDMTdRTGxfUDhXZFJiYW4tZWMxelJ4V2dnLWJuOElUbjZyVEVXUlRFMklaZTZqRjJodWlTeVhQb0hVTUQ1R05YQUl5VjlzUUQycWItMFhWSnJDU0dpcnZDRGFaVFpQZ3pvMElQSjFiY2JQbzdrR3U1QVN3VkxDWk5YNjZmWExmNGtsLVlPbnM?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                },
+                {
+                  "title": "Oracle jumps but US stocks close down as energy shares weigh",
+                  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Microsoft Copilot surpasses eighty million weekly users.",
+          "segments": [
+            {
+              "text": "Microsoft's AI assistant reached a significant milestone by surpassing eighty million active weekly users.",
+              "sources": [
+                {
+                  "title": "Microsoft Copilot Surpasses 80 Million Weekly Users",
+                  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU1VMZUxRZ0VkZFdnU1h5NjZ1Y3lKVzNHR1l2ck45OHMwcmxMM1QzdmgwZWR0NTJXanRwTHNRSXNVa1RKamk2MUt0em1ERFFfNWM1NmZZVXY1Q3ZVd3o0WUtWbkZndWRmMEN4UDdsaklqWjQwVWpfazFtUk9XT0czTU1vRkVXOUxhRW1oNmQ1SER0UHhXVmw4?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Energy / Commodities",
+      "bullets": [
+        {
+          "lead": "Oil rebounds slightly near four-month lows.",
+          "segments": [
+            {
+              "text": "Crude oil staged a modest rebound but remained near four-month lows as Hormuz flows stayed resilient.",
+              "sources": [
+                {
+                  "title": "Oil rebounds slightly but remains near four-month lows",
+                  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEhRSC1RZDI4a3lkSVNPa0JOZXRSdTIyZ0N0bjIyNXFTb1UzNU5PdmNPMmRGdmpycGxibDlObWs4SDlHYWR0WU1iblFKNldlWHJlYlVwYnl2OVBBU0lUaHVqSGVFMUlEMmdlYUhjbEYzYU5FVGRlQnJxRUNoUjZRWldFNFhMckhfcUEzcFpUYm1UTXhvRHdwWS1vSG1Ndw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "note": "Watch for further regulatory developments and export control updates impacting high-end chip shipments.",
+      "sources": [
+        {
+          "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "Nvidia stock halves from October’s record high",
+          "link": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "TSMC",
+      "note": "Monitor progress on the new Texas fab and capacity allocations for sub-two nanometer nodes.",
+      "sources": [
+        {
+          "title": "TSMC Picks Texas for New $22.6 Billion U.S. Chip Plant",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTI4QUVQZmZYUHc5YmdHbnpwVlc0VzlWM0FJMXpGMXlJUnVtb253ekEya21xbmZReWEtMFpBdlN1OXpHM2dXeEcwandSMDBrVUo4SEJrSjFjckJDTG1wLXRTRzc3aU5rcXgxWUdmdExBWENKTXRyV0xLV3dBUXd6bzZPbnV1VExJdC14Z0xRMWJXSk0?oc=5",
+          "source": "The Information",
+          "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+        },
+        {
+          "title": "TSMC expands US investment; minister says sub-1.6nm chips to stay in Taiwan through 2030",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWFByQjFNUW0tOHpKNzNlZGE3WlZkTEV1Ylp2Nk1oSDBOdDJXTkxjX0Fvb2l5M0tMbU1VaEVnYTMwR01RdTgyWXRMUHpMbHNTa25EaUI3OXlvRERsX3RCaV95VHI1eDhKUEVDc2tXblkxOUJlSnRKVTJSaEczNlA5Mlo1b25lQ1JkZFZ6RjR3?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Fed",
+      "note": "Track Treasury curve movements and upcoming macroeconomic releases for fresh rate-hike signals.",
+      "sources": [
+        {
+          "title": "Treasury curve flattens, but economic message remains unclear",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlV2MzF5eXdnV1ZsSkxWR0liN0loUEFGN1VsUUJBM01nWHZkRlFTcVJ6cXhRMUpRcUJXSHAzdzBuTWlqQ1VRUEdLSnUyakhwSGhKcU5ZZmRjbnB3QjJVNll0VXlYNlYyLTVKNnVQUDU0bmdZUURIRFU5VGRxTVZuMFNOcjVsVmdIajZuRHJMbFhJUUZPZm1KalV6QXFPaGpxamNv?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "Treasury Yield Curve Flattens as Markets Brace for Fed Hikes",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDlYMDI0d1JFaHBpU1FwZk1LZ2J5dHRuZS1JNjZIX1VIVkgzSjRXMExtcVdNZmxhSU9zTEtMamRuWm9aYU95SUNpc25aeWkzTnprU0tGUVdmYTN5NnprRnZsOTJlSmlLU0tyai1JSjFzc2NCNmowY2o1bzhJbUlCUw?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 6893.46,
+      "change": -91.03,
+      "change_pct": -1.3
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 23106.43,
+      "change": -201.05,
+      "change_pct": -0.86
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 47713.51,
+      "change": -786.74,
+      "change_pct": -1.62
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2585.55,
+      "change": -35.52,
+      "change_pct": -1.36
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 58033.11,
+      "change": -176.06,
+      "change_pct": -0.3
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 21956.81,
+      "change": -169.55,
+      "change_pct": -0.77
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5039.69,
+      "change": 50.91,
+      "change_pct": 1.02
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 36866.52,
+      "change": 724.98,
+      "change_pct": 2.01
+    }
+  ],
+  "story_count": 57,
+  "bucket_count": 12
+}
