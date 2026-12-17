@@ -1,0 +1,385 @@
+{
+  "generated_at": "2026-12-17T02:00:28+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-17",
+  "headline": "S&P 500 Yields Slide as Fed Decision Looms; Trump Clears White House AI Accord",
+  "summary": "Treasury yields extended their steepening curve as markets awaited the upcoming rate decision. Meanwhile, the White House confirmed that Amazon and Microsoft will be permitted to sign the federal AI accord.",
+  "sections": [
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "White House clears Amazon and Microsoft for AI accord.",
+          "segments": [
+            {
+              "text": "The Trump administration announced that major tech platforms will be allowed to officially sign the White House AI accord.",
+              "sources": [
+                {
+                  "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+                  "link": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+                  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "TSMC advances advanced packaging dominance while addressing Texas fab showdown.",
+          "segments": [
+            {
+              "text": "Advanced packaging continues to dominate supply chains as new fabrication sites scale up operations to meet hyperscaler demands.",
+              "sources": [
+                {
+                  "title": "Touch Taiwan rebrands as Tech Taiwan for 2027 as advanced packaging takes over half the floor, displays shrink to 30%",
+                  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVjh1R3QzeUN5ck9rcUVxbkRBNExWNk1BZFBGemZyaWJEM3pfTV9YWjBFOEV6UjBkWEdNZkdyMGk1YlM0UzlaYjhqaGRjTU1GeGN4aS1LazQ1VGxjb092RVJGbVl0ai1NREY2dnA4eTdhOUkybXdWaC1Iajk5ME45Z21Nb0p6ekVpXzRZZzh4azk4TDN2S2VfTmc4UQ?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fed / Rates / Macro",
+      "bullets": [
+        {
+          "lead": "U.S. Treasuries slip as yield curve extends steepening.",
+          "segments": [
+            {
+              "text": "Treasury rates shifted higher across multiple tenors as incoming macroeconomic data fueled ongoing market adjustments ahead of the central bank outcome.",
+              "sources": [
+                {
+                  "title": "US Treasuries Slip on Data as Yield Curve Extends Steepening",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjh0U08tTkFzdmI0V2tTV3ZPZXhfTDh1NkJJbEVkcEhMTFZkbjVTSkFuR3lEb180d2ZfSEhBLW4wWmpLTndRZmtubC1JYy1FNUh3QmpXN09OOHJ5T1VJVjR1eHVJTklibFZFaFQ2eTc2R0VKeFpxME5ha1hMd081M05hQXBpOUhnLWlRZFJBSGZjRmpKQjNFX2JPR0lWZ2E0ZkZrRERUQ1RLMndZOFJ1VQ?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Treasury Rates Today: December 15, 2026",
+                  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "U.K. inflation holds steady despite energy pressures.",
+          "segments": [
+            {
+              "text": "Consumer price growth remained at 3.6% as cheaper fuel costs offset upward pressures from food and energy components.",
+              "sources": [
+                {
+                  "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+                  "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+                  "source": "BBC Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+                },
+                {
+                  "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+                  "link": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+                  "source": "The Guardian Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "Google to pay record settlement over AI tools.",
+          "segments": [
+            {
+              "text": "Google agreed to a $1 billion settlement and will permit schools to opt out of AI modes following regulatory scrutiny.",
+              "sources": [
+                {
+                  "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+                  "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+                  "source": "BBC Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Meta implements strict AI token budgets to control scaling costs.",
+          "segments": [
+            {
+              "text": "Meta is introducing token budgets in January to rein in spirating computing and operational expenses.",
+              "sources": [
+                {
+                  "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports",
+                  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "TSMC confirms massive Texas factory investment.",
+          "segments": [
+            {
+              "text": "The foundry giant finalized a $22.6 billion commitment for its new manufacturing facility in Texas.",
+              "sources": [
+                {
+                  "title": "TSMC confirms new $22.6 billion factory in Texas",
+                  "link": "https://www.investing.com/news/stock-market-news/tsmc-confirms-new-226-billion-factory-in-texas-5091302",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Memory (DRAM/HBM/NAND)",
+      "bullets": [
+        {
+          "lead": "Apple commits billions to domestic memory production.",
+          "segments": [
+            {
+              "text": "Apple committed $8.5 billion to Micron's Virginia fabrication plant to secure a reliable supply of U.S.-made LPDDR5X.",
+              "sources": [
+                {
+                  "title": "Apple commits US$8.5 billion to Micron's Virginia fab for first US-made LPDDR5X",
+                  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjNUVWcxRFZWM2V4bXpabDBlMG9RTGJ4elFQTTRwNHlhS01sRGY0OFo5WW5ITi1lcWNUSmJHTjFLNWtSWHJEMHBoX0lNTlFLT0xtWEJYUC1ody15dkFpMU9PWHlWcG9sWkFJU2pENDZNSkVnNHEydkprQzlNMDBRakRyV1VOcG5TZjdZ?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                },
+                {
+                  "title": "Apple Commits $8.5 Billion to U.S.-Made Micron Memory",
+                  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc3FaYlkzbmVoNG9XVkFZTHNXTDlVZnpMXzg1eVdjZjk3LVFCYlFIVFZvM1BJUnd2dHRZUnZoZkhqbG1kZDNxeUtGbUFVVTdPQzllaEltckV0RElFLXNzck81ZGxRdWlhZVVEdklCTENlTy14RU5mdkM0OThRWWs4R3JJYTc0M2F3cGVQYUV6bzBFRzQ?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Fed",
+      "note": "Awaiting rate decision and updated projections.",
+      "sources": [
+        {
+          "title": "Interest rate vote on knife-edge ahead of decision",
+          "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+        },
+        {
+          "title": "The Fed's \"family fight,\" in two speeches",
+          "link": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams",
+          "source": "Axios",
+          "favicon": "https://www.google.com/s2/favicons?domain=axios.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "TSMC",
+      "note": "Monitoring 2nm Texas fab execution and advanced packaging capacity.",
+      "sources": [
+        {
+          "title": "Analysis: TSMC's 2nm Texas fab sets up a showdown with Samsung",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVBFcHgtM0JuQmRHM1pWSldoSkJpQVR6V2RFSzRrb2loQVl3MEM4eGJ6MlZYWFV0Y3c3R1JWZ01IUU5YZkFVaE1RZmt4ZVNGbWJMbURzcVZVVTJ2UGIycGtsSS14bjdRVnZSamhydkJnV2lYUkhKaXVrUGxtNHFPME53?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Google",
+      "note": "Tracking FTC settlement execution and AI token budget impacts.",
+      "sources": [
+        {
+          "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+          "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 6974.08,
+      "change": 80.32,
+      "change_pct": 1.17
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 23448.5,
+      "change": 339.61,
+      "change_pct": 1.47
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 47916.42,
+      "change": 197.53,
+      "change_pct": 0.41
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2606.77,
+      "change": 21.69,
+      "change_pct": 0.84
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 59280.88,
+      "change": 1216.13,
+      "change_pct": 2.09
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 21767.04,
+      "change": -189.77,
+      "change_pct": -0.86
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5141.13,
+      "change": 115.19,
+      "change_pct": 2.29
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 38114.49,
+      "change": 1241.43,
+      "change_pct": 3.37
+    }
+  ],
+  "story_count": 55,
+  "bucket_count": 12
+}
