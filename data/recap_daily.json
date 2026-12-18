@@ -1,30 +1,24 @@
 {
-  "generated_at": "2026-12-17T02:00:28+00:00",
+  "generated_at": "2026-12-18T01:11:22+00:00",
   "mode": "daily",
-  "for_date": "2026-12-17",
-  "headline": "S&P 500 Yields Slide as Fed Decision Looms; Trump Clears White House AI Accord",
-  "summary": "Treasury yields extended their steepening curve as markets awaited the upcoming rate decision. Meanwhile, the White House confirmed that Amazon and Microsoft will be permitted to sign the federal AI accord.",
+  "for_date": "2026-12-18",
+  "headline": "Micron Soars on AI Surge as Lutnick Defends Nvidia in Senate Hearing",
+  "summary": "Micron reported explosive earnings growth driven by soaring AI memory demand while Commerce Secretary Howard Lutnick faced intense congressional scrutiny over Nvidia chip shipments. Meanwhile, global markets reacted to surging Japanese inflation and ongoing trade policy shifts.",
   "sections": [
     {
-      "label": "China / Tariffs / Geopolitics",
+      "label": "Earnings / Guidance",
       "bullets": [
         {
-          "lead": "White House clears Amazon and Microsoft for AI accord.",
+          "lead": "Micron posted massive earnings growth driven by intense AI memory demand.",
           "segments": [
             {
-              "text": "The Trump administration announced that major tech platforms will be allowed to officially sign the White House AI accord.",
+              "text": "The company reported quarterly sales surged 366% alongside warnings of prolonged supply constraints extending through 2028.",
               "sources": [
                 {
-                  "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
-                  "link": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-                },
-                {
-                  "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
-                  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                  "title": "마이크론, 역대급 실적·28년까지 공급 부족…삼전닉스 실적 기대감↑",
+                  "link": "https://n.news.naver.com/mnews/article/421/0009352560?sid=101",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -32,16 +26,67 @@
           ]
         },
         {
-          "lead": "TSMC advances advanced packaging dominance while addressing Texas fab showdown.",
+          "lead": "Memory makers face intensifying demand and strategic supply pressures.",
           "segments": [
             {
-              "text": "Advanced packaging continues to dominate supply chains as new fabrication sites scale up operations to meet hyperscaler demands.",
+              "text": "SK Hynix continues aggressive HBM output expansion while equipment suppliers finalize 2028 and 2029 purchase orders.",
               "sources": [
                 {
-                  "title": "Touch Taiwan rebrands as Tech Taiwan for 2027 as advanced packaging takes over half the floor, displays shrink to 30%",
-                  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVjh1R3QzeUN5ck9rcUVxbkRBNExWNk1BZFBGemZyaWJEM3pfTV9YWjBFOEV6UjBkWEdNZkdyMGk1YlM0UzlaYjhqaGRjTU1GeGN4aS1LazQ1VGxjb092RVJGbVl0ai1NREY2dnA4eTdhOUkybXdWaC1Iajk5ME45Z21Nb0p6ekVpXzRZZzh4azk4TDN2S2VfTmc4UQ?oc=5",
+                  "title": "SK Hynix boosts HBM output despite DRAM price surge",
+                  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2pNRFo0dFFObjlON0xMQUNVNVZqbmtkYTZZUndjRUNnRVU5eXVhZ0RGaGMtSVM2a1E3c1dkS0NSa2JuOWNlTW5YcXF5Yk56eUZLeU5sYU9nOXQ2Ym01VDQ3MjNLOFVCWW9nU1lOOWdqQ1F3LU1nVDhZdHFYRU1hdkNlWHM2b0Ruc19oN3R3?oc=5",
                   "source": "DigiTimes",
                   "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": [
+                {
+                  "handle": "@jukan05",
+                  "url": "https://x.com/jukan05/status/2117796874392609013"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "Howard Lutnick defended export controls during a fiery Senate grilling.",
+          "segments": [
+            {
+              "text": "The Commerce Secretary rejected blame for Nvidia chip routing and stated that Jensen Huang's business dealings merit further federal investigation.",
+              "sources": [
+                {
+                  "title": "Lutnick Says Nvidia Risks Penalties, Huang Affair Merits Probe",
+                  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUxBUW05M2hmbHlrSldDdUxYZHg5OXg4N1RoUVdPci1MQjRmWGZIaTV5V1dDMmNTdmRCSnpVYmstWnZLQW8yWkJfbWhGTFZoSDZGWl94V3VjZ0IxdGdlVjBZN3ozLUJUS0FYNW14cDdYbEVwTGNkWFhHRU91dThsNklxdnF5bzJGSnpoOElSeVhjSEJZZ3BXYmlzWHViSVJFWkpEODVRUGVWSHNfRko1Uzdn?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+                  "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+                  "source": "BBC Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+                },
+                {
+                  "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+                  "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            },
+            {
+              "text": "White House officials debated raising export caps while confirming the H200 remains the most advanced chip permitted for sale to China.",
+              "sources": [
+                {
+                  "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+                  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -54,22 +99,16 @@
       "label": "Fed / Rates / Macro",
       "bullets": [
         {
-          "lead": "U.S. Treasuries slip as yield curve extends steepening.",
+          "lead": "Japanese core inflation surged to its highest level in a year.",
           "segments": [
             {
-              "text": "Treasury rates shifted higher across multiple tenors as incoming macroeconomic data fueled ongoing market adjustments ahead of the central bank outcome.",
+              "text": "The print arrived as domestic markets braced for an imminent policy decision from the Bank of Japan.",
               "sources": [
                 {
-                  "title": "US Treasuries Slip on Data as Yield Curve Extends Steepening",
-                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjh0U08tTkFzdmI0V2tTV3ZPZXhfTDh1NkJJbEVkcEhMTFZkbjVTSkFuR3lEb180d2ZfSEhBLW4wWmpLTndRZmtubC1JYy1FNUh3QmpXN09OOHJ5T1VJVjR1eHVJTklibFZFaFQ2eTc2R0VKeFpxME5ha1hMd081M05hQXBpOUhnLWlRZFJBSGZjRmpKQjNFX2JPR0lWZ2E0ZkZrRERUQ1RLMndZOFJ1VQ?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                },
-                {
-                  "title": "Treasury Rates Today: December 15, 2026",
-                  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-                  "source": "Forbes Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                  "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+                  "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+                  "source": "CNBC Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -77,22 +116,16 @@
           ]
         },
         {
-          "lead": "U.K. inflation holds steady despite energy pressures.",
+          "lead": "Chicago Fed President Goolsbee issued warnings regarding artificial intelligence pricing pressures.",
           "segments": [
             {
-              "text": "Consumer price growth remained at 3.6% as cheaper fuel costs offset upward pressures from food and energy components.",
+              "text": "Goolsbee noted that rapid technological buildouts are introducing dangerous inflation vectors into the broader economic landscape.",
               "sources": [
                 {
-                  "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-                  "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-                  "source": "BBC Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
-                },
-                {
-                  "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
-                  "link": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
-                  "source": "The Guardian Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
+                  "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+                  "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+                  "source": "CNBC Finance",
+                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -102,92 +135,42 @@
       ]
     },
     {
-      "label": "Software / Internet / Platforms",
+      "label": "China / Tariffs / Geopolitics",
       "bullets": [
         {
-          "lead": "Google to pay record settlement over AI tools.",
+          "lead": "Nike missed consensus sales estimates on the back of a severe retail slump in China.",
           "segments": [
             {
-              "text": "Google agreed to a $1 billion settlement and will permit schools to opt out of AI modes following regulatory scrutiny.",
+              "text": "The slowdown in the Chinese market continues to weigh heavily on Western consumer goods turnaround efforts.",
               "sources": [
                 {
-                  "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                },
-                {
-                  "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-                  "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-                  "source": "BBC Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Meta implements strict AI token budgets to control scaling costs.",
-          "segments": [
-            {
-              "text": "Meta is introducing token budgets in January to rein in spirating computing and operational expenses.",
-              "sources": [
-                {
-                  "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports",
-                  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "US Semis / AI Chips",
-      "bullets": [
-        {
-          "lead": "TSMC confirms massive Texas factory investment.",
-          "segments": [
-            {
-              "text": "The foundry giant finalized a $22.6 billion commitment for its new manufacturing facility in Texas.",
-              "sources": [
-                {
-                  "title": "TSMC confirms new $22.6 billion factory in Texas",
-                  "link": "https://www.investing.com/news/stock-market-news/tsmc-confirms-new-226-billion-factory-in-texas-5091302",
+                  "title": "Nike misses sales estimates as record China slump clouds Hill’s turnaround",
+                  "link": "https://www.investing.com/news/stock-market-news/nike-misses-quarterly-revenue-estimates-as-china-weakness-drags-turnaround-5093563",
                   "source": "Investing.com",
                   "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "Nike misses sales estimates as record China slump clouds Hill's turnaround",
+                  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJ2cms3SUc0REhHNlZsX0Q1OEswTGtXOURJa3M0dUI3YUFpYXcxMjhuUHUxSjRRVXBIdHpvTVpSbUw1dkFFWlB4c1plYzJhY0UwWkJkQ196bFN2RVl3ZjFIYVF4NXpEWTVkMkRaWV9rd0I0ZEtub3AyV1c0bjgxeVdONjR5U3VSX0pTLVhhSjRKSW5yR3VETThLRklYM3lNZ1R0Zlgzd3BjOTNWTFhHSHV5NXY2UzVmUjAwMU5jSnhKZENoZFUtRG1VVkk?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
             }
           ]
-        }
-      ]
-    },
-    {
-      "label": "Memory (DRAM/HBM/NAND)",
-      "bullets": [
+        },
         {
-          "lead": "Apple commits billions to domestic memory production.",
+          "lead": "Micron flagged ongoing headwinds from regional export controls and weak baseline demand.",
           "segments": [
             {
-              "text": "Apple committed $8.5 billion to Micron's Virginia fabrication plant to secure a reliable supply of U.S.-made LPDDR5X.",
+              "text": "Tightening regulatory parameters continue to complicate semiconductor distribution channels across mainland markets.",
               "sources": [
                 {
-                  "title": "Apple commits US$8.5 billion to Micron's Virginia fab for first US-made LPDDR5X",
-                  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjNUVWcxRFZWM2V4bXpabDBlMG9RTGJ4elFQTTRwNHlhS01sRGY0OFo5WW5ITi1lcWNUSmJHTjFLNWtSWHJEMHBoX0lNTlFLT0xtWEJYUC1ody15dkFpMU9PWHlWcG9sWkFJU2pENDZNSkVnNHEydkprQzlNMDBRakRyV1VOcG5TZjdZ?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
-                },
-                {
-                  "title": "Apple Commits $8.5 Billion to U.S.-Made Micron Memory",
-                  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc3FaYlkzbmVoNG9XVkFZTHNXTDlVZnpMXzg1eVdjZjk3LVFCYlFIVFZvM1BJUnd2dHRZUnZoZkhqbG1kZDNxeUtGbUFVVTdPQzllaEltckV0RElFLXNzck81ZGxRdWlhZVVEdklCTENlTy14RU5mdkM0OThRWWs4R3JJYTc0M2F3cGVQYUV6bzBFRzQ?oc=5",
-                  "source": "The Information",
-                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                  "title": "Micron flags pressure on chip demand from export controls, China weakness",
+                  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -199,52 +182,52 @@
   ],
   "watchlist": [
     {
-      "name": "Fed",
-      "note": "Awaiting rate decision and updated projections.",
+      "name": "Micron",
+      "note": "Monitor supply chain read-throughs and 2028 capacity constraints following record-breaking earnings.",
       "sources": [
         {
-          "title": "Interest rate vote on knife-edge ahead of decision",
-          "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
-        },
-        {
-          "title": "The Fed's \"family fight,\" in two speeches",
-          "link": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams",
-          "source": "Axios",
-          "favicon": "https://www.google.com/s2/favicons?domain=axios.com&sz=64"
+          "title": "마이크론, 역대급 실적·28년까지 공급 부족…삼전닉스 실적 기대감↑",
+          "link": "https://n.news.naver.com/mnews/article/421/0009352560?sid=101",
+          "source": "Naver 뉴스 · 반도체",
+          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "TSMC",
-      "note": "Monitoring 2nm Texas fab execution and advanced packaging capacity.",
+      "name": "Nvidia",
+      "note": "Track congressional follow-up after the explosive Senate hearing involving Howard Lutnick.",
       "sources": [
         {
-          "title": "Analysis: TSMC's 2nm Texas fab sets up a showdown with Samsung",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVBFcHgtM0JuQmRHM1pWSldoSkJpQVR6V2RFSzRrb2loQVl3MEM4eGJ6MlZYWFV0Y3c3R1JWZ01IUU5YZkFVaE1RZmt4ZVNGbWJMbURzcVZVVTJ2UGIycGtsSS14bjdRVnZSamhydkJnV2lYUkhKaXVrUGxtNHFPME53?oc=5",
-          "source": "DigiTimes",
-          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+          "title": "Lutnick Says Nvidia Risks Penalties, Huang Affair Merits Probe",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUxBUW05M2hmbHlrSldDdUxYZHg5OXg4N1RoUVdPci1MQjRmWGZIaTV5V1dDMmNTdmRCSnpVYmstWnZLQW8yWkJfbWhGTFZoSDZGWl94V3VjZ0IxdGdlVjBZN3ozLUJUS0FYNW14cDdYbEVwTGNkWFhHRU91dThsNklxdnF5bzJGSnpoOElSeVhjSEJZZ3BXYmlzWHViSVJFWkpEODVRUGVWSHNfRko1Uzdn?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+        },
+        {
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+        },
+        {
+          "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+          "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "Google",
-      "note": "Tracking FTC settlement execution and AI token budget impacts.",
+      "name": "Bank of Japan",
+      "note": "Watch for incoming rate decision announcements following the surge in core inflation.",
       "sources": [
         {
-          "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-          "source": "Reuters Business (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-        },
-        {
-          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-          "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+          "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+          "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "source": "CNBC Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
         }
       ],
       "x_mentions": []
@@ -319,67 +302,67 @@
       "name": "S&P 500",
       "symbol": "^GSPC",
       "group": "US",
-      "price": 6974.08,
-      "change": 80.32,
-      "change_pct": 1.17
+      "price": 7196.6,
+      "change": 226.7,
+      "change_pct": 3.25
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
       "group": "US",
-      "price": 23448.5,
-      "change": 339.61,
-      "change_pct": 1.47
+      "price": 24420.18,
+      "change": 990.9,
+      "change_pct": 4.23
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
       "group": "US",
-      "price": 47916.42,
-      "change": 197.53,
-      "change_pct": 0.41
+      "price": 48973.79,
+      "change": 1074.67,
+      "change_pct": 2.24
     },
     {
       "name": "Russell 2000",
       "symbol": "^RUT",
       "group": "US",
-      "price": 2606.77,
-      "change": 21.69,
-      "change_pct": 0.84
+      "price": 2667.86,
+      "change": 60.96,
+      "change_pct": 2.34
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
       "group": "Asia",
-      "price": 59280.88,
-      "change": 1216.13,
-      "change_pct": 2.09
+      "price": 60757.42,
+      "change": 1068.36,
+      "change_pct": 1.79
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
       "group": "Asia",
-      "price": 21767.04,
-      "change": -189.77,
-      "change_pct": -0.86
+      "price": 21872.67,
+      "change": -84.14,
+      "change_pct": -0.38
     },
     {
       "name": "KOSPI",
       "symbol": "^KS11",
       "group": "Asia",
-      "price": 5141.13,
-      "change": 115.19,
-      "change_pct": 2.29
+      "price": 5204.2,
+      "change": 61.43,
+      "change_pct": 1.19
     },
     {
       "name": "TAIEX",
       "symbol": "^TWII",
       "group": "Asia",
-      "price": 38114.49,
-      "change": 1241.43,
-      "change_pct": 3.37
+      "price": 38267.23,
+      "change": 1394.17,
+      "change_pct": 3.78
     }
   ],
-  "story_count": 55,
-  "bucket_count": 12
+  "story_count": 66,
+  "bucket_count": 13
 }
