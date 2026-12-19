@@ -1,80 +1,85 @@
 {
-  "generated_at": "2026-12-12T11:41:27+00:00",
+  "generated_at": "2026-12-19T00:59:48+00:00",
   "mode": "weekly",
-  "for_week_start": "2026-12-06",
-  "for_week_ending": "2026-12-12",
+  "for_week_start": "2026-12-13",
+  "for_week_ending": "2026-12-19",
   "days_covered": 7,
-  "headline": "Markets Slide on Unexpected Fed Rate Hike and Tech Compliance Scrutiny",
-  "summary": "Major US and Asian indexes retreated sharply over the past seven days as an unexpected Federal Reserve rate hike collided with intensifying regulatory and export control probes targeting top-tier AI chip suppliers. Nvidia and Broadcom faced heavy selling pressure amid internal control weaknesses and shifting server purchasing dynamics, while supply constraints and inflation fears weighed on global sentiment. Despite TSMC posting surging November revenues from relentless AI demand, broad tech valuations contracted significantly.",
+  "headline": "Anthropic Crosses $2T as Micron Surges and Rate Hike Anxieties Hit Yields",
+  "summary": "Equities swung between tech-led rallies and oil-driven rate anxieties as Anthropic surged past a $2T market cap within a month of its IPO. Micron reported explosive earnings growth driven by soaring AI memory demand, while commerce officials faced congressional scrutiny over export controls. Meanwhile, central banks remained in focus as the BOJ prepared for additional rate hikes and Treasury yields reacted to changing macroeconomic data.",
   "themes": [
     {
-      "label": "Fed / Rates / Macro",
-      "narrative": "Global bond yields and equity futures shifted dramatically following an unexpected Federal Reserve rate hike. Markets recalibrated policy expectations as central bank officials voiced renewed inflation concerns and macroeconomic headwinds intensified.",
+      "label": "US Semis / AI Chips",
+      "narrative": "AI chip and semiconductor supply chains faced intense scrutiny over capacity constraints and regulatory hurdles. Officials navigated congressional inquiries regarding chip shipments while leading memory providers posted explosive earnings.",
       "movers": [
-        "Federal Reserve",
-        "US Treasuries",
-        "S&P 500",
-        "Nasdaq"
+        "Micron",
+        "Nvidia",
+        "Anthropic"
       ],
       "sources": []
     },
     {
-      "label": "US Semis / AI Chips",
-      "narrative": "Semiconductor equities tumbled on regulatory investigations, chip diversion indictments, and tightening compliance scrutiny. Even as TSMC reported massive November revenue gains driven by persistent AI demand, Nvidia and Broadcom faced severe downward pressure.",
+      "label": "Fed / Rates / Macro",
+      "narrative": "Treasury yield curves flattened and shifted as traders braced for potential monetary policy tightening. Rising crude oil prices reignited rate hike anxieties across global markets ahead of incoming policy decisions.",
       "movers": [
-        "Nvidia",
-        "Broadcom",
-        "TSMC",
-        "Megaspeed"
+        "BOJ",
+        "Fed",
+        "Treasury"
       ],
       "sources": []
     },
     {
       "label": "China / Tariffs / Geopolitics",
-      "narrative": "U.S. authorities escalated enforcement actions by indicting an executive over routing billions in restricted AI chips to China. Tighter export controls and compliance checks continued to disrupt regional supply chains and tech flows.",
+      "narrative": "Trade agreements, judicial blocks, and Middle East tanker risks weighed on market sentiment. Semiconductor equipment suppliers continued locking down long-term purchase orders amidst shifting trade policies.",
       "movers": [
         "SMIC",
-        "U.S. Department of Justice",
-        "Megaspeed"
+        "Regional Supply Chains"
       ],
       "sources": []
     },
     {
       "label": "Earnings / Guidance",
-      "narrative": "Corporate earnings reports delivered massive revenue gains for leading AI hardware providers, though these figures were overshadowed by macro tightening and valuation compression. Supply chain participants highlighted extended visibility as equipment suppliers locked down forward orders.",
+      "narrative": "Explosive earnings growth from memory sector leaders highlighted surging structural demand for AI infrastructure. Corporate guidance remained heavily dependent on forward-looking HBM and advanced packaging allocations.",
       "movers": [
-        "Nvidia",
-        "Broadcom",
-        "TSMC"
+        "Micron"
       ],
       "sources": []
     },
     {
-      "label": "Crypto",
-      "narrative": "Digital asset markets suffered steep declines as broader risk-off sentiment took hold. High-profile corporate crypto bets unraveled rapidly as underlying coin prices plummeted across exchanges.",
+      "label": "Trump 2.0 / US Policy",
+      "narrative": "The White House confirmed white-list permissions for major tech platforms to sign federal AI accords. Concurrently, administration officials faced heavy congressional oversight concerning export controls and shipment restrictions.",
       "movers": [
-        "TMTG",
-        "Bitcoin"
+        "Amazon",
+        "Microsoft",
+        "Howard Lutnick"
+      ],
+      "sources": []
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "narrative": "Global software outages disrupted transport and platform services early in the week. Major platform providers navigated evolving regulatory frameworks as cloud infrastructure spending remained robust.",
+      "movers": [
+        "Amazon",
+        "Microsoft"
       ],
       "sources": []
     }
   ],
   "watchlist": [
     {
+      "name": "Micron",
+      "note": "Monitor follow-through demand for HBM and upcoming memory pricing trends."
+    },
+    {
       "name": "Nvidia",
-      "note": "Monitor ongoing regulatory probes and internal control compliance updates."
+      "note": "Track regulatory developments following recent congressional hearings on chip shipments."
     },
     {
-      "name": "Federal Reserve",
-      "note": "Track upcoming policy commentary for further signals on rate trajectory."
+      "name": "Anthropic",
+      "note": "Observe valuation stability and post-IPO trading volume past the $2T threshold."
     },
     {
-      "name": "TSMC",
-      "note": "Observe advanced node capacity utilization and forward order booking trends."
-    },
-    {
-      "name": "Broadcom",
-      "note": "Evaluate hyperscaler server purchase shifts and custom chip revenue visibility."
+      "name": "BOJ",
+      "note": "Watch for incoming policy rate decisions and commentary on Japanese inflation."
     }
   ],
   "x_themes": [

@@ -1,22 +1,61 @@
 {
-  "generated_at": "2026-12-18T01:11:22+00:00",
+  "generated_at": "2026-12-19T00:59:40+00:00",
   "mode": "daily",
-  "for_date": "2026-12-18",
-  "headline": "Micron Soars on AI Surge as Lutnick Defends Nvidia in Senate Hearing",
-  "summary": "Micron reported explosive earnings growth driven by soaring AI memory demand while Commerce Secretary Howard Lutnick faced intense congressional scrutiny over Nvidia chip shipments. Meanwhile, global markets reacted to surging Japanese inflation and ongoing trade policy shifts.",
+  "for_date": "2026-12-19",
+  "headline": "Nasdaq Jumps 5.5% as Anthropic Tops $2T Market Cap; BOJ Rates in Focus",
+  "summary": "U.S. equities closed higher for a third consecutive session led by tech, with Anthropic crossing a $2T valuation within a month of IPO. Meanwhile, BOJ prepares for its third rate hike of the year while crude oil stays bid on Middle East tanker risks.",
   "sections": [
     {
-      "label": "Earnings / Guidance",
+      "label": "Fed / Rates / Macro",
       "bullets": [
         {
-          "lead": "Micron posted massive earnings growth driven by intense AI memory demand.",
+          "lead": "BOJ poised to deliver third rate hike of the year.",
           "segments": [
             {
-              "text": "The company reported quarterly sales surged 366% alongside warnings of prolonged supply constraints extending through 2028.",
+              "text": "The Bank of Japan prepares for further monetary tightening as market focus shifts entirely toward the 2027 policy path.",
               "sources": [
                 {
-                  "title": "마이크론, 역대급 실적·28년까지 공급 부족…삼전닉스 실적 기대감↑",
-                  "link": "https://n.news.naver.com/mnews/article/421/0009352560?sid=101",
+                  "title": "BOJ Poised to Deliver Third Rate Hike of Year as Focus Turns to 2027 Path",
+                  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTRhSGxfNjhKOHZ1TXlBdXdkbVAxdHd6RDVfV1dldWQ1ci1DZGVTUW9tV0txSlR0c054eGVJWWZ2dlhYZzUyUlg2ZE9mVHp4Wm12OTZGY0pDSDJKRlBZOEM4X0RLQVBZTWhobm1XcTAxWHRsaUdtYnlKZjFmZVN5LVBBdWc3M0JKVXZNZHlFVG5PVkdQbWpwVUN0ZDJKUmc4aWFKWUk0N2xrSHlzYkstQV9CSWJGWUtRNmpSQkpCcw?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "U.K. inflation holds steady ahead of central bank decisions.",
+          "segments": [
+            {
+              "text": "Consumer price metrics remain locked in a tight range as Bank of England officials deliberate on key borrowing costs.",
+              "sources": [
+                {
+                  "title": "U.K. Inflation Holds Steady as BOE Officials Decide on Key Rate",
+                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc3ZDUG1hUW9GaVh2bHJJSkZ3c2x5Y2ozdUwxMWxLSEpoSEg1eVhTdllNd2JiTFdRbk84bHhSbkNyTWVnOW9kSk43SmZocmxSZDd6WlNsdEJJMXRWWHlxaXNKLU5NaGwxT29EdjdJZWNuTnJLdW00bUVmcUtfTi1PVDN6RmE0VDBaS1VLS0s1NGg1U0FCeGROMDFSVlVXZw?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "Anthropic crosses two trillion dollar valuation milestone.",
+          "segments": [
+            {
+              "text": "The AI pioneer surged past $2T in market capitalization within a single month of trading, overtaking legacy giants like Meta and TSMC.",
+              "sources": [
+                {
+                  "title": "앤트로픽 시총 2조달러 돌파…나스닥 한 주 만에 5.5%↑",
+                  "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095154",
                   "source": "Naver 뉴스 · 반도체",
                   "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
                 }
@@ -26,24 +65,19 @@
           ]
         },
         {
-          "lead": "Memory makers face intensifying demand and strategic supply pressures.",
+          "lead": "Google DeepMind researcher resigns amid safety concerns.",
           "segments": [
             {
-              "text": "SK Hynix continues aggressive HBM output expansion while equipment suppliers finalize 2028 and 2029 purchase orders.",
+              "text": "A leading AI developer stepped down publicly to warn against rapid scaling and urged an immediate slowdown in frontier model development.",
               "sources": [
                 {
-                  "title": "SK Hynix boosts HBM output despite DRAM price surge",
-                  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2pNRFo0dFFObjlON0xMQUNVNVZqbmtkYTZZUndjRUNnRVU5eXVhZ0RGaGMtSVM2a1E3c1dkS0NSa2JuOWNlTW5YcXF5Yk56eUZLeU5sYU9nOXQ2Ym01VDQ3MjNLOFVCWW9nU1lOOWdqQ1F3LU1nVDhZdHFYRU1hdkNlWHM2b0Ruc19oN3R3?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                  "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+                  "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+                  "source": "The Guardian Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
                 }
               ],
-              "x_mentions": [
-                {
-                  "handle": "@jukan05",
-                  "url": "https://x.com/jukan05/status/2117796874392609013"
-                }
-              ]
+              "x_mentions": []
             }
           ]
         }
@@ -53,40 +87,45 @@
       "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "Howard Lutnick defended export controls during a fiery Senate grilling.",
+          "lead": "Nvidia board consults national security officials.",
           "segments": [
             {
-              "text": "The Commerce Secretary rejected blame for Nvidia chip routing and stated that Jensen Huang's business dealings merit further federal investigation.",
+              "text": "Executives held high-level discussions with U.S. security teams regarding export controls and internal governance prior to the CEO's return.",
               "sources": [
                 {
-                  "title": "Lutnick Says Nvidia Risks Penalties, Huang Affair Merits Probe",
-                  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUxBUW05M2hmbHlrSldDdUxYZHg5OXg4N1RoUVdPci1MQjRmWGZIaTV5V1dDMmNTdmRCSnpVYmstWnZLQW8yWkJfbWhGTFZoSDZGWl94V3VjZ0IxdGdlVjBZN3ozLUJUS0FYNW14cDdYbEVwTGNkWFhHRU91dThsNklxdnF5bzJGSnpoOElSeVhjSEJZZ3BXYmlzWHViSVJFWkpEODVRUGVWSHNfRko1Uzdn?oc=5",
+                  "title": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFlUSkQwWlVOaTZ2NnJDbnlpV0xOd1M2YUdpZXp0UDJKTXh3MXJIdFk4SEJCbGx6M2o2UFduVHZOd2s3cjY4RG1oSzQ0SGFtd0NpajJoZ1l0OXJsTzByeVYyUFZ6TmNsM1RCRlBkaVBNVnNsNjZZdVgyLW1RZFBMU2lPczQ3YmctTnhCYU1lRUZmcnZHUk1RX1dLck5pRlRiVk5CcVRKZVlpMi1paFAwSjE0R0c?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Nvidia board consulted US national security officials before Huang’s return",
+                  "link": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Lutnick faces intense scrutiny over chip smuggling crackdown.",
+          "segments": [
+            {
+              "text": "Lawmakers questioned commerce leadership over stalled enforcement mechanisms tied to illicit semiconductor leakage routes.",
+              "sources": [
+                {
+                  "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+                  "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
                 },
                 {
                   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
                   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
                   "source": "BBC Business",
                   "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
-                },
-                {
-                  "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-                  "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-                  "source": "NYT Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "White House officials debated raising export caps while confirming the H200 remains the most advanced chip permitted for sale to China.",
-              "sources": [
-                {
-                  "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
-                  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -96,19 +135,19 @@
       ]
     },
     {
-      "label": "Fed / Rates / Macro",
+      "label": "Memory (DRAM/HBM/NAND)",
       "bullets": [
         {
-          "lead": "Japanese core inflation surged to its highest level in a year.",
+          "lead": "Micron advances custom HBM ambitions amidst geopolitical noise.",
           "segments": [
             {
-              "text": "The print arrived as domestic markets braced for an imminent policy decision from the Bank of Japan.",
+              "text": "High-bandwidth memory expansion programs face fresh political stress tests while maintaining strict domestic sourcing separations.",
               "sources": [
                 {
-                  "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-                  "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-                  "source": "CNBC Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+                  "title": "Micron says it has no strategic memory deals with China-based customers",
+                  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN2pGajFtOTZIdHpnVkRRTURlY1JrTnRrMHQ1RXdBal9zQVJ6WVJrdTNEdXhrWXc1bWR3d2dCTDd5R211UE9nQlB2WTE5YmlCWWdMUm5PNk5WMGJQQUJTLTZ0aWlveHBYVllJZVFXOWtnN1Y3UUUyY20wcGREYmJVSFlRYnZFX21ieVRRVTNnMA?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -116,16 +155,16 @@
           ]
         },
         {
-          "lead": "Chicago Fed President Goolsbee issued warnings regarding artificial intelligence pricing pressures.",
+          "lead": "Samsung ends multi-year freeze on NAND test equipment.",
           "segments": [
             {
-              "text": "Goolsbee noted that rapid technological buildouts are introducing dangerous inflation vectors into the broader economic landscape.",
+              "text": "Capital expenditures pick up speed as the manufacturer ramps up its V9 process node transitions.",
               "sources": [
                 {
-                  "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-                  "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-                  "source": "CNBC Finance",
-                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+                  "title": "Samsung reportedly ends three-year freeze on NAND test equipment as V9 shift gathers pace",
+                  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXhQdWNDTnJ2aDdOWFZZNENQdGpiU1NPeEJhR051bWdoWFM5eFhkREQwSGpJOWpSS2h4Y05SX0dXWFczbUlfcGwyazF6OWl4VXJFa1B0ekZELVZ4a05MZjhSQzFvSzY2TUhGdktIM3d6Y3dwcXpLUk9Oa2U3TzBKWVV2NE5YUVhKQmNyZEVZYktVOE9i?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -135,42 +174,25 @@
       ]
     },
     {
-      "label": "China / Tariffs / Geopolitics",
+      "label": "Energy / Commodities",
       "bullets": [
         {
-          "lead": "Nike missed consensus sales estimates on the back of a severe retail slump in China.",
+          "lead": "Crude oil locks in weekly gains on tanker attacks.",
           "segments": [
             {
-              "text": "The slowdown in the Chinese market continues to weigh heavily on Western consumer goods turnaround efforts.",
+              "text": "Energy benchmarks hold steady following aggressive maritime skirmishes in the Gulf and continuing geopolitical friction.",
               "sources": [
                 {
-                  "title": "Nike misses sales estimates as record China slump clouds Hill’s turnaround",
-                  "link": "https://www.investing.com/news/stock-market-news/nike-misses-quarterly-revenue-estimates-as-china-weakness-drags-turnaround-5093563",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                  "title": "Oil set for weekly gain on Middle East tanker attacks",
+                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 },
                 {
-                  "title": "Nike misses sales estimates as record China slump clouds Hill's turnaround",
-                  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJ2cms3SUc0REhHNlZsX0Q1OEswTGtXOURJa3M0dUI3YUFpYXcxMjhuUHUxSjRRVXBIdHpvTVpSbUw1dkFFWlB4c1plYzJhY0UwWkJkQ196bFN2RVl3ZjFIYVF4NXpEWTVkMkRaWV9rd0I0ZEtub3AyV1c0bjgxeVdONjR5U3VSX0pTLVhhSjRKSW5yR3VETThLRklYM3lNZ1R0Zlgzd3BjOTNWTFhHSHV5NXY2UzVmUjAwMU5jSnhKZENoZFUtRG1VVkk?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Micron flagged ongoing headwinds from regional export controls and weak baseline demand.",
-          "segments": [
-            {
-              "text": "Tightening regulatory parameters continue to complicate semiconductor distribution channels across mainland markets.",
-              "sources": [
-                {
-                  "title": "Micron flags pressure on chip demand from export controls, China weakness",
-                  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                  "title": "Oil Steadies After Two-Day Jump as Iran Steps Up Gulf Attacks",
+                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaXhfLTliTTFYYjc2eUt1d3M3YUJFSWg3MlAzMUhzeFcwODZZX0U0di1HeXVyY1VMQWxaZEZHdXY5ZURNeFVzVWtESGhscDRDNGMta1lqT0xwMkM2WUV5Q2FoV096bzNpOVRTY0wybFN0TU5sXzJPNWIyRld1akZVYWZNZ1B6SG5lWU5PV0g5UVRqRlFEUVVydHNOSzZfdw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -182,12 +204,12 @@
   ],
   "watchlist": [
     {
-      "name": "Micron",
-      "note": "Monitor supply chain read-throughs and 2028 capacity constraints following record-breaking earnings.",
+      "name": "Anthropic",
+      "note": "Monitor post-IPO stabilization after maintaining a record $2T market capitalization.",
       "sources": [
         {
-          "title": "마이크론, 역대급 실적·28년까지 공급 부족…삼전닉스 실적 기대감↑",
-          "link": "https://n.news.naver.com/mnews/article/421/0009352560?sid=101",
+          "title": "앤트로픽 시총 2조달러 돌파…나스닥 한 주 만에 5.5%↑",
+          "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095154",
           "source": "Naver 뉴스 · 반도체",
           "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
         }
@@ -195,39 +217,46 @@
       "x_mentions": []
     },
     {
-      "name": "Nvidia",
-      "note": "Track congressional follow-up after the explosive Senate hearing involving Howard Lutnick.",
+      "name": "BOJ",
+      "note": "Track official rate announcement and forward guidance on 2027 monetary tightening.",
       "sources": [
         {
-          "title": "Lutnick Says Nvidia Risks Penalties, Huang Affair Merits Probe",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUxBUW05M2hmbHlrSldDdUxYZHg5OXg4N1RoUVdPci1MQjRmWGZIaTV5V1dDMmNTdmRCSnpVYmstWnZLQW8yWkJfbWhGTFZoSDZGWl94V3VjZ0IxdGdlVjBZN3ozLUJUS0FYNW14cDdYbEVwTGNkWFhHRU91dThsNklxdnF5bzJGSnpoOElSeVhjSEJZZ3BXYmlzWHViSVJFWkpEODVRUGVWSHNfRko1Uzdn?oc=5",
-          "source": "Bloomberg (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-        },
-        {
-          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
-        },
-        {
-          "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-          "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-          "source": "NYT Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+          "title": "BOJ Poised to Deliver Third Rate Hike of Year as Focus Turns to 2027 Path",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTRhSGxfNjhKOHZ1TXlBdXdkbVAxdHd6RDVfV1dldWQ1ci1DZGVTUW9tV0txSlR0c054eGVJWWZ2dlhYZzUyUlg2ZE9mVHp4Wm12OTZGY0pDSDJKRlBZOEM4X0RLQVBZTWhobm1XcTAxWHRsaUdtYnlKZjFmZVN5LVBBdWc3M0JKVXZNZHlFVG5PVkdQbWpwVUN0ZDJKUmc4aWFKWUk0N2xrSHlzYkstQV9CSWJGWUtRNmpSQkpCcw?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "Bank of Japan",
-      "note": "Watch for incoming rate decision announcements following the surge in core inflation.",
+      "name": "Nvidia",
+      "note": "Watch compliance updates following board security consultations and political probes.",
       "sources": [
         {
-          "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-          "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-          "source": "CNBC Markets",
-          "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+          "title": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFlUSkQwWlVOaTZ2NnJDbnlpV0xOd1M2YUdpZXp0UDJKTXh3MXJIdFk4SEJCbGx6M2o2UFduVHZOd2s3cjY4RG1oSzQ0SGFtd0NpajJoZ1l0OXJsTzByeVYyUFZ6TmNsM1RCRlBkaVBNVnNsNjZZdVgyLW1RZFBMU2lPczQ3YmctTnhCYU1lRUZmcnZHUk1RX1dLck5pRlRiVk5CcVRKZVlpMi1paFAwSjE0R0c?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+        },
+        {
+          "title": "Nvidia board consulted US national security officials before Huang’s return",
+          "link": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Micron",
+      "note": "Evaluate custom HBM execution metrics against tighter export controls.",
+      "sources": [
+        {
+          "title": "Micron says it has no strategic memory deals with China-based customers",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN2pGajFtOTZIdHpnVkRRTURlY1JrTnRrMHQ1RXdBal9zQVJ6WVJrdTNEdXhrWXc1bWR3d2dCTDd5R211UE9nQlB2WTE5YmlCWWdMUm5PNk5WMGJQQUJTLTZ0aWlveHBYVllJZVFXOWtnN1Y3UUUyY20wcGREYmJVSFlRYnZFX21ieVRRVTNnMA?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
         }
       ],
       "x_mentions": []
@@ -302,67 +331,67 @@
       "name": "S&P 500",
       "symbol": "^GSPC",
       "group": "US",
-      "price": 7196.6,
-      "change": 226.7,
-      "change_pct": 3.25
+      "price": 7301.33,
+      "change": 103.29,
+      "change_pct": 1.43
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
       "group": "US",
-      "price": 24420.18,
-      "change": 990.9,
-      "change_pct": 4.23
+      "price": 24888.18,
+      "change": 464.77,
+      "change_pct": 1.9
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
       "group": "US",
-      "price": 48973.79,
-      "change": 1074.67,
-      "change_pct": 2.24
+      "price": 49574.63,
+      "change": 592.61,
+      "change_pct": 1.21
     },
     {
       "name": "Russell 2000",
       "symbol": "^RUT",
       "group": "US",
-      "price": 2667.86,
-      "change": 60.96,
-      "change_pct": 2.34
+      "price": 2687.17,
+      "change": 18.98,
+      "change_pct": 0.71
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
       "group": "Asia",
-      "price": 60757.42,
-      "change": 1068.36,
-      "change_pct": 1.79
+      "price": 60482.35,
+      "change": 793.29,
+      "change_pct": 1.33
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
       "group": "Asia",
-      "price": 21872.67,
-      "change": -84.14,
-      "change_pct": -0.38
+      "price": 22006.64,
+      "change": 133.97,
+      "change_pct": 0.61
     },
     {
       "name": "KOSPI",
       "symbol": "^KS11",
       "group": "Asia",
-      "price": 5204.2,
-      "change": 61.43,
-      "change_pct": 1.19
+      "price": 5150.48,
+      "change": 7.71,
+      "change_pct": 0.15
     },
     {
       "name": "TAIEX",
       "symbol": "^TWII",
       "group": "Asia",
-      "price": 38267.23,
-      "change": 1394.17,
-      "change_pct": 3.78
+      "price": 38437.38,
+      "change": 70.66,
+      "change_pct": 0.18
     }
   ],
-  "story_count": 66,
-  "bucket_count": 13
+  "story_count": 61,
+  "bucket_count": 12
 }

@@ -1,0 +1,397 @@
+{
+  "generated_at": "2026-12-19T00:59:40+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-19",
+  "headline": "Nasdaq Jumps 5.5% as Anthropic Tops $2T Market Cap; BOJ Rates in Focus",
+  "summary": "U.S. equities closed higher for a third consecutive session led by tech, with Anthropic crossing a $2T valuation within a month of IPO. Meanwhile, BOJ prepares for its third rate hike of the year while crude oil stays bid on Middle East tanker risks.",
+  "sections": [
+    {
+      "label": "Fed / Rates / Macro",
+      "bullets": [
+        {
+          "lead": "BOJ poised to deliver third rate hike of the year.",
+          "segments": [
+            {
+              "text": "The Bank of Japan prepares for further monetary tightening as market focus shifts entirely toward the 2027 policy path.",
+              "sources": [
+                {
+                  "title": "BOJ Poised to Deliver Third Rate Hike of Year as Focus Turns to 2027 Path",
+                  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTRhSGxfNjhKOHZ1TXlBdXdkbVAxdHd6RDVfV1dldWQ1ci1DZGVTUW9tV0txSlR0c054eGVJWWZ2dlhYZzUyUlg2ZE9mVHp4Wm12OTZGY0pDSDJKRlBZOEM4X0RLQVBZTWhobm1XcTAxWHRsaUdtYnlKZjFmZVN5LVBBdWc3M0JKVXZNZHlFVG5PVkdQbWpwVUN0ZDJKUmc4aWFKWUk0N2xrSHlzYkstQV9CSWJGWUtRNmpSQkpCcw?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "U.K. inflation holds steady ahead of central bank decisions.",
+          "segments": [
+            {
+              "text": "Consumer price metrics remain locked in a tight range as Bank of England officials deliberate on key borrowing costs.",
+              "sources": [
+                {
+                  "title": "U.K. Inflation Holds Steady as BOE Officials Decide on Key Rate",
+                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc3ZDUG1hUW9GaVh2bHJJSkZ3c2x5Y2ozdUwxMWxLSEpoSEg1eVhTdllNd2JiTFdRbk84bHhSbkNyTWVnOW9kSk43SmZocmxSZDd6WlNsdEJJMXRWWHlxaXNKLU5NaGwxT29EdjdJZWNuTnJLdW00bUVmcUtfTi1PVDN6RmE0VDBaS1VLS0s1NGg1U0FCeGROMDFSVlVXZw?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "Anthropic crosses two trillion dollar valuation milestone.",
+          "segments": [
+            {
+              "text": "The AI pioneer surged past $2T in market capitalization within a single month of trading, overtaking legacy giants like Meta and TSMC.",
+              "sources": [
+                {
+                  "title": "앤트로픽 시총 2조달러 돌파…나스닥 한 주 만에 5.5%↑",
+                  "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095154",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Google DeepMind researcher resigns amid safety concerns.",
+          "segments": [
+            {
+              "text": "A leading AI developer stepped down publicly to warn against rapid scaling and urged an immediate slowdown in frontier model development.",
+              "sources": [
+                {
+                  "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+                  "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+                  "source": "The Guardian Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "Nvidia board consults national security officials.",
+          "segments": [
+            {
+              "text": "Executives held high-level discussions with U.S. security teams regarding export controls and internal governance prior to the CEO's return.",
+              "sources": [
+                {
+                  "title": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFlUSkQwWlVOaTZ2NnJDbnlpV0xOd1M2YUdpZXp0UDJKTXh3MXJIdFk4SEJCbGx6M2o2UFduVHZOd2s3cjY4RG1oSzQ0SGFtd0NpajJoZ1l0OXJsTzByeVYyUFZ6TmNsM1RCRlBkaVBNVnNsNjZZdVgyLW1RZFBMU2lPczQ3YmctTnhCYU1lRUZmcnZHUk1RX1dLck5pRlRiVk5CcVRKZVlpMi1paFAwSjE0R0c?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Nvidia board consulted US national security officials before Huang’s return",
+                  "link": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Lutnick faces intense scrutiny over chip smuggling crackdown.",
+          "segments": [
+            {
+              "text": "Lawmakers questioned commerce leadership over stalled enforcement mechanisms tied to illicit semiconductor leakage routes.",
+              "sources": [
+                {
+                  "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+                  "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                },
+                {
+                  "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+                  "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+                  "source": "BBC Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Memory (DRAM/HBM/NAND)",
+      "bullets": [
+        {
+          "lead": "Micron advances custom HBM ambitions amidst geopolitical noise.",
+          "segments": [
+            {
+              "text": "High-bandwidth memory expansion programs face fresh political stress tests while maintaining strict domestic sourcing separations.",
+              "sources": [
+                {
+                  "title": "Micron says it has no strategic memory deals with China-based customers",
+                  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN2pGajFtOTZIdHpnVkRRTURlY1JrTnRrMHQ1RXdBal9zQVJ6WVJrdTNEdXhrWXc1bWR3d2dCTDd5R211UE9nQlB2WTE5YmlCWWdMUm5PNk5WMGJQQUJTLTZ0aWlveHBYVllJZVFXOWtnN1Y3UUUyY20wcGREYmJVSFlRYnZFX21ieVRRVTNnMA?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Samsung ends multi-year freeze on NAND test equipment.",
+          "segments": [
+            {
+              "text": "Capital expenditures pick up speed as the manufacturer ramps up its V9 process node transitions.",
+              "sources": [
+                {
+                  "title": "Samsung reportedly ends three-year freeze on NAND test equipment as V9 shift gathers pace",
+                  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXhQdWNDTnJ2aDdOWFZZNENQdGpiU1NPeEJhR051bWdoWFM5eFhkREQwSGpJOWpSS2h4Y05SX0dXWFczbUlfcGwyazF6OWl4VXJFa1B0ekZELVZ4a05MZjhSQzFvSzY2TUhGdktIM3d6Y3dwcXpLUk9Oa2U3TzBKWVV2NE5YUVhKQmNyZEVZYktVOE9i?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Energy / Commodities",
+      "bullets": [
+        {
+          "lead": "Crude oil locks in weekly gains on tanker attacks.",
+          "segments": [
+            {
+              "text": "Energy benchmarks hold steady following aggressive maritime skirmishes in the Gulf and continuing geopolitical friction.",
+              "sources": [
+                {
+                  "title": "Oil set for weekly gain on Middle East tanker attacks",
+                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Oil Steadies After Two-Day Jump as Iran Steps Up Gulf Attacks",
+                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaXhfLTliTTFYYjc2eUt1d3M3YUJFSWg3MlAzMUhzeFcwODZZX0U0di1HeXVyY1VMQWxaZEZHdXY5ZURNeFVzVWtESGhscDRDNGMta1lqT0xwMkM2WUV5Q2FoV096bzNpOVRTY0wybFN0TU5sXzJPNWIyRld1akZVYWZNZ1B6SG5lWU5PV0g5UVRqRlFEUVVydHNOSzZfdw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Anthropic",
+      "note": "Monitor post-IPO stabilization after maintaining a record $2T market capitalization.",
+      "sources": [
+        {
+          "title": "앤트로픽 시총 2조달러 돌파…나스닥 한 주 만에 5.5%↑",
+          "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095154",
+          "source": "Naver 뉴스 · 반도체",
+          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "BOJ",
+      "note": "Track official rate announcement and forward guidance on 2027 monetary tightening.",
+      "sources": [
+        {
+          "title": "BOJ Poised to Deliver Third Rate Hike of Year as Focus Turns to 2027 Path",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTRhSGxfNjhKOHZ1TXlBdXdkbVAxdHd6RDVfV1dldWQ1ci1DZGVTUW9tV0txSlR0c054eGVJWWZ2dlhYZzUyUlg2ZE9mVHp4Wm12OTZGY0pDSDJKRlBZOEM4X0RLQVBZTWhobm1XcTAxWHRsaUdtYnlKZjFmZVN5LVBBdWc3M0JKVXZNZHlFVG5PVkdQbWpwVUN0ZDJKUmc4aWFKWUk0N2xrSHlzYkstQV9CSWJGWUtRNmpSQkpCcw?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Nvidia",
+      "note": "Watch compliance updates following board security consultations and political probes.",
+      "sources": [
+        {
+          "title": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFlUSkQwWlVOaTZ2NnJDbnlpV0xOd1M2YUdpZXp0UDJKTXh3MXJIdFk4SEJCbGx6M2o2UFduVHZOd2s3cjY4RG1oSzQ0SGFtd0NpajJoZ1l0OXJsTzByeVYyUFZ6TmNsM1RCRlBkaVBNVnNsNjZZdVgyLW1RZFBMU2lPczQ3YmctTnhCYU1lRUZmcnZHUk1RX1dLck5pRlRiVk5CcVRKZVlpMi1paFAwSjE0R0c?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+        },
+        {
+          "title": "Nvidia board consulted US national security officials before Huang’s return",
+          "link": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Micron",
+      "note": "Evaluate custom HBM execution metrics against tighter export controls.",
+      "sources": [
+        {
+          "title": "Micron says it has no strategic memory deals with China-based customers",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN2pGajFtOTZIdHpnVkRRTURlY1JrTnRrMHQ1RXdBal9zQVJ6WVJrdTNEdXhrWXc1bWR3d2dCTDd5R211UE9nQlB2WTE5YmlCWWdMUm5PNk5WMGJQQUJTLTZ0aWlveHBYVllJZVFXOWtnN1Y3UUUyY20wcGREYmJVSFlRYnZFX21ieVRRVTNnMA?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 7301.33,
+      "change": 103.29,
+      "change_pct": 1.43
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 24888.18,
+      "change": 464.77,
+      "change_pct": 1.9
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 49574.63,
+      "change": 592.61,
+      "change_pct": 1.21
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2687.17,
+      "change": 18.98,
+      "change_pct": 0.71
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 60482.35,
+      "change": 793.29,
+      "change_pct": 1.33
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 22006.64,
+      "change": 133.97,
+      "change_pct": 0.61
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5150.48,
+      "change": 7.71,
+      "change_pct": 0.15
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 38437.38,
+      "change": 70.66,
+      "change_pct": 0.18
+    }
+  ],
+  "story_count": 61,
+  "bucket_count": 12
+}
