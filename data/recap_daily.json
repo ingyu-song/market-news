@@ -1,30 +1,36 @@
 {
-  "generated_at": "2026-12-20T01:38:25+00:00",
+  "generated_at": "2026-12-21T00:53:07+00:00",
   "mode": "daily",
-  "for_date": "2026-12-20",
-  "headline": "Semiconductor Export Crackdowns and Fed Inflation Pressures Drive Market Caution",
-  "summary": "Asian and US markets face headwinds as tighter US export restrictions target Taiwan's AI server trade and memory costs surge. Meanwhile, lingering inflation pressures complicate the Federal Reserve's rate path.",
+  "for_date": "2026-12-21",
+  "headline": "S&P 500 Steadies as Senate Passes Chip Controls and Mideast Tensions Mount",
+  "summary": "Wall Street futures traded flat as markets weighed fresh semiconductor export restrictions from the US Senate alongside rising crude prices driven by Middle Eastern tanker attacks. Meanwhile, European tech tax disputes and AI efficiency updates steered platform valuations.",
   "sections": [
     {
-      "label": "China / Tariffs / Geopolitics",
+      "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "US targets Taiwan semiconductor supply chains.",
+          "lead": "Senate advances aggressive chip export controls.",
           "segments": [
             {
-              "text": "Washington has implemented sweeping export restrictions targeting Taiwan's AI server trade and companies facilitating indirect technology shipments.",
+              "text": "The US Senate passed a sweeping chip export control package that places Nvidia's foreign sales and allied toolmakers directly in the regulatory crosshairs.",
               "sources": [
                 {
-                  "title": "미국, '엔비디아 칩' 중국 우회수출 차단…대만 기업 10곳 수출통제 명...",
-                  "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008056",
-                  "source": "Naver 뉴스 · 반도체",
-                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
-                },
-                {
-                  "title": "US targets Taiwan's AI server trade in sweeping export crackdown",
-                  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDcyR3NLVC1wX2R3Y2xyZHBUb1huT0swWUdneGhQYzk5c1l5dkI1S2tTWFQyVHlNT0Y3V3hYMlVFNUJETEg3dzdhLWpIV2kzZ1ZUZXVsdVJlelpmeWVXbEdpd0NjamVQRlB2a1QxTFM5SEZuMFpDbld0VXlCLWQza0VVSktxMVZ1RlFjZ1kxMVpTdw?oc=5",
+                  "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
+                  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejhRelRDd2lQZ1A1VlkybUlRdUNGSUI0STZsaU1JWlYzV0Zjb2xfeklGbk1fZlVxVkVsNFVFcU5ZNDJueW9oTnNFMmdDUjFReDdydGlORFhYcFl4dW9CNnk3VkhWVzE1eWZxTHo4TnlRUkp1SXdWSExXM2NNYlpQbS13S1QyQQ?oc=5",
                   "source": "DigiTimes",
                   "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                },
+                {
+                  "title": "US Senate passes export-control legislation amid Nvidia concerns",
+                  "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "US Senate passes export-control legislation amid Nvidia concerns",
+                  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -32,14 +38,14 @@
           ]
         },
         {
-          "lead": "Canada auto sector faces tariff threats.",
+          "lead": "Lutnick faces pressure over chip policy.",
           "segments": [
             {
-              "text": "Market uncertainty persists as a looming deadline brings potential 50% tariff threats hanging over the Canadian auto sector.",
+              "text": "Commerce Secretary Lutnick absorbed fresh Republican criticism regarding regulatory enforcement on advanced hardware shipments.",
               "sources": [
                 {
-                  "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
-                  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5",
+                  "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
+                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
@@ -51,87 +57,42 @@
       ]
     },
     {
-      "label": "Fed / Rates / Macro",
+      "label": "Energy / Commodities",
       "bullets": [
         {
-          "lead": "AI-driven inflation complicates Fed policy.",
+          "lead": "Crude extends gains amid tanker attacks.",
           "segments": [
             {
-              "text": "New York Fed President Williams noted that rising AI-driven power and infrastructure demand will likely require higher interest rates.",
+              "text": "Oil futures extended their advance as escalating Middle East friction involved multiple drone strikes on oil tankers near key regional ports.",
               "sources": [
                 {
-                  "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-                  "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-                  "source": "CNBC Finance",
-                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "Investors weigh conflicting signals as policymakers navigate cooling economic booms without triggering a hard landing.",
-              "sources": [
+                  "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast",
+                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
                 {
-                  "title": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
-                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWHJGajU4TUhSaklaSm9Dd000LTA5U0k3SzQyVFk5Q0pBOGs0RTZEZWZFQ2lpLW5EZy1KRGhiU3QtWVUzbndYZFJxLTA1bHB0eEZwMzJaYlNCOExIa290eU9oZjlOSFd2b25ENkkwQ2g1cWFMX0I0dXk2WGs4QURxS2hHclQ3TkQ4N0loVS16bThmZEQ0U3A4VW1ha0tHZw?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                  "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
+                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
             }
           ]
-        }
-      ]
-    },
-    {
-      "label": "US Semis / AI Chips",
-      "bullets": [
+        },
         {
-          "lead": "Entity list additions hit cloud infrastructure.",
+          "lead": "Venezuela oil leverage returns to focus.",
           "segments": [
             {
-              "text": "Nvidia-backed Ubitus has been added to the US Entity List, casting doubt on Japan-funded Blackwell deployment projects.",
+              "text": "Market participants reassessed structural crude supplies after Venezuela provided the administration with new control mechanisms over regional oil flows.",
               "sources": [
                 {
-                  "title": "Nvidia-backed Ubitus added to US Entity List, clouding Japan-funded Blackwell project",
-                  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VdHVzRjNIeWFka3cyeWlHOTZKQlZBVUk0c29nTXF6MzRXLVNOZWNYMDBUX3prbllwejVmam5yYnloU3YzWEFtSjY5X1NxOFNxaW43Ujgzb3FmdHRwaF9r?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Memory (DRAM/HBM/NAND)",
-      "bullets": [
-        {
-          "lead": "Micron SSD business scales alongside Apple.",
-          "segments": [
-            {
-              "text": "Apple is teaming up with Micron for US-made memory components as part of a supply chain realignment.",
-              "sources": [
-                {
-                  "title": "Apple teams up with Micron on US-made memory in a supply chain move with double significance",
-                  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODBLS21XVm9PNUpjSjBsVGRwS2xjeVhieGpybU9ESVVnWDFsU3lMQUMxaXllOHI1c1RmWHJWNXI3RE5Tb2czVUtERndfVUkwNzh4QWdJTE5ia1NtMGNzaW8xUU9DaTV6bElYQTBoRlFWNnc5SjFSaWl1eTFWRkZpM01WUFBYOE5oY1dHek1QZ2RqMDJVY3c?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "Executive compensation is tightening at major memory manufacturers as production costs and component pricing soar.",
-              "sources": [
-                {
-                  "title": "Samsung freezes pay for 600 executives as memory costs soar",
-                  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXh5QzNiVlRuMWNwa2d6akUzRi1WUjloekdaV29oZTlGR29HZm91SERjb2Fkek1SR2JST1Q0UWNHdmtsZTBwY1dnSGpIeklBcUdTSUh2MkVIdnB0YkpPLWpXWjBReXBBRWdMMTd6algzN2RKa0twWUZOdjBra3RNYUFGLWQwSkRQQ2UyT29jallUckREaWt3bHhNb2o?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                  "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+                  "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -144,28 +105,61 @@
       "label": "Software / Internet / Platforms",
       "bullets": [
         {
-          "lead": "Meta shares cross-app data for ads.",
+          "lead": "Google rolls out Helium token optimizer.",
           "segments": [
             {
-              "text": "Meta is moving to share Muse data across applications to improve automated ad targeting efficiency.",
+              "text": "Google Helium officially went live, cutting token usage by over 40% while simultaneously doubling AI programming execution speeds.",
               "sources": [
                 {
-                  "title": "Meta to Share Muse Data Across Apps To Improve Ad Targeting",
-                  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQnprS3VSODdjNXdjR1RqeF9JNXJaUTgzRjZCOEwxT01WLWZFTFV4TjB4ZHp3UUczcW1pZ2FIQ1dXUFZWN2FKaWR3N3RqRk1wTE9XLTJvUlJRMUs4UjA5WWt6RFc3ZlRSVjBFZlE4ajFsa3YzT0JJc0x5MHNSWURBMHU0TG1Id25nemJhREpicFJHbGctNkZZVGx3?oc=5",
-                  "source": "The Information",
-                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                  "title": "Google Helium上線！Token用量減逾40％、AI程式設計速度翻倍- 國際",
+                  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kLVphejRMMENpSktoNExUb2NTMHVWRUVtb213SXhfZ2k4MmF0MHNUZnZyQUVZQXRKU2hpN1kwdG9pdklWR3BkTjNoR3paT3otZTNnbHBfQW5zaGg5QXA4?oc=5",
+                  "source": "Commercial Times 工商時報",
+                  "favicon": "https://www.google.com/s2/favicons?domain=ctee.com.tw&sz=64"
                 }
               ],
               "x_mentions": []
-            },
+            }
+          ]
+        },
+        {
+          "lead": "Alphabet settles European tax liabilities.",
+          "segments": [
             {
-              "text": "Major labs face talent drain pressures as security and safety concerns intensify internally.",
+              "text": "Alphabet paid 362 million dollars in European Union taxes outside of Ireland despite generating over 100 billion dollars in regional sales.",
               "sources": [
                 {
-                  "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
-                  "link": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
-                  "source": "Axios",
-                  "favicon": "https://www.google.com/s2/favicons?domain=axios.com&sz=64"
+                  "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+                  "link": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales",
+                  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "Nike fights for sportswear market share in China.",
+          "segments": [
+            {
+              "text": "Nike faced an uphill battle to regain consumer appeal within China's shifting and highly competitive domestic sportswear landscape.",
+              "sources": [
+                {
+                  "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
+                  "link": "https://www.investing.com/news/stock-market-news/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5097303",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -178,51 +172,63 @@
   "watchlist": [
     {
       "name": "Nvidia",
-      "note": "Monitor entity list fallout and export restriction updates on supply chains.",
+      "note": "Monitor regulatory fallout from the newly passed Senate export control package on international distribution.",
       "sources": [
         {
-          "title": "미국, '엔비디아 칩' 중국 우회수출 차단…대만 기업 10곳 수출통제 명...",
-          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008056",
-          "source": "Naver 뉴스 · 반도체",
-          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
-        },
-        {
-          "title": "Nvidia-backed Ubitus added to US Entity List, clouding Japan-funded Blackwell project",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VdHVzRjNIeWFka3cyeWlHOTZKQlZBVUk0c29nTXF6MzRXLVNOZWNYMDBUX3prbllwejVmam5yYnloU3YzWEFtSjY5X1NxOFNxaW43Ujgzb3FmdHRwaF9r?oc=5",
+          "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejhRelRDd2lQZ1A1VlkybUlRdUNGSUI0STZsaU1JWlYzV0Zjb2xfeklGbk1fZlVxVkVsNFVFcU5ZNDJueW9oTnNFMmdDUjFReDdydGlORFhYcFl4dW9CNnk3VkhWVzE1eWZxTHo4TnlRUkp1SXdWSExXM2NNYlpQbS13S1QyQQ?oc=5",
           "source": "DigiTimes",
           "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+        },
+        {
+          "title": "US Senate passes export-control legislation amid Nvidia concerns",
+          "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+        },
+        {
+          "title": "US Senate passes export-control legislation amid Nvidia concerns",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "Fed",
-      "note": "Track upcoming commentary on inflation gauges and rate path expectations.",
+      "name": "Crude Oil",
+      "note": "Watch tanker security updates around key Middle Eastern export channels following recent drone strikes.",
       "sources": [
         {
-          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
+          "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5",
           "source": "Bloomberg (via Google News)",
           "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
         },
         {
-          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-          "source": "CNBC Finance",
-          "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+          "title": "What Oil Markets Got Wrong Twice About Hormuz In 2026",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2wxZjNBS0Z4b1pYbDFpN2haVGpfZ2xPdW82b2NHWWpiOHZKV0d0Sk5udDR3MmQ2VWhDV0lSSmtYZmdWS2syOWlQSkx5YmtFNUl0OXB5M2R4SWtzWXVER0lXZk1OellSbFI5UjI4S0ZUcWdQcDdwc09xbWl2akZzOGhRY254RTVoWVhjQmpxeVFmRHF4eWRMRElNRWFEb3BXNUV2c3ZHVDU2Zw?oc=5",
+          "source": "Forbes Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+        },
+        {
+          "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "Micron",
-      "note": "Watch memory pricing trends and US manufacturing deployment progress.",
+      "name": "Alphabet",
+      "note": "Track adoption metrics for the newly deployed Helium platform and its impact on infrastructure efficiency.",
       "sources": [
         {
-          "title": "Apple teams up with Micron on US-made memory in a supply chain move with double significance",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODBLS21XVm9PNUpjSjBsVGRwS2xjeVhieGpybU9ESVVnWDFsU3lMQUMxaXllOHI1c1RmWHJWNXI3RE5Tb2czVUtERndfVUkwNzh4QWdJTE5ia1NtMGNzaW8xUU9DaTV6bElYQTBoRlFWNnc5SjFSaWl1eTFWRkZpM01WUFBYOE5oY1dHek1QZ2RqMDJVY3c?oc=5",
-          "source": "DigiTimes",
-          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+          "title": "Google Helium上線！Token用量減逾40％、AI程式設計速度翻倍- 國際",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kLVphejRMMENpSktoNExUb2NTMHVWRUVtb213SXhfZ2k4MmF0MHNUZnZyQUVZQXRKU2hpN1kwdG9pdklWR3BkTjNoR3paT3otZTNnbHBfQW5zaGg5QXA4?oc=5",
+          "source": "Commercial Times 工商時報",
+          "favicon": "https://www.google.com/s2/favicons?domain=ctee.com.tw&sz=64"
         }
       ],
       "x_mentions": []
@@ -329,9 +335,9 @@
       "name": "Nikkei 225",
       "symbol": "^N225",
       "group": "Asia",
-      "price": 60482.35,
-      "change": 793.29,
-      "change_pct": 1.33
+      "price": 60947.03,
+      "change": 562.15,
+      "change_pct": 0.93
     },
     {
       "name": "Hang Seng",
@@ -345,9 +351,9 @@
       "name": "KOSPI",
       "symbol": "^KS11",
       "group": "Asia",
-      "price": 5150.48,
-      "change": 7.71,
-      "change_pct": 0.15
+      "price": 5199.14,
+      "change": 77.05,
+      "change_pct": 1.5
     },
     {
       "name": "TAIEX",
@@ -358,6 +364,6 @@
       "change_pct": 0.18
     }
   ],
-  "story_count": 44,
-  "bucket_count": 12
+  "story_count": 35,
+  "bucket_count": 11
 }
