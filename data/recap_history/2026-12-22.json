@@ -1,0 +1,390 @@
+{
+  "generated_at": "2026-12-22T02:59:17+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-22",
+  "headline": "Markets Steady as AI Chip Curbs Pass and Middle East Geopolitical Risks Persist",
+  "summary": "Wall Street closes higher for the fourth straight day as Alphabet and Meta climb despite escalating chip curbs. Oil steadies amid ship attacks while Congress passes strict export restrictions following the Nvidia scandal.",
+  "sections": [
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "Congress passes stringent AI chip export curbs.",
+          "segments": [
+            {
+              "text": "The US legislature officially approved new AI chip export restrictions in the wake of the Nvidia scandal.",
+              "sources": [
+                {
+                  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+                  "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+                  "source": "BBC Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+                },
+                {
+                  "title": "AI Chip Curbs Passed by Congress in Backlash to Nvidia Scandal",
+                  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Scrutiny mounts over major AI acquisitions.",
+          "segments": [
+            {
+              "text": "US Senator Warren urged DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition as political pressure intensifies.",
+              "sources": [
+                {
+                  "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+                  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGRBVUdVUWdDcm9yTEt1R0xNMVc3Y1B4TjJLcmlGLUpwSHEtWmxNOExqd1hZZGU4X3NGZ1ZZQlhiNzd2R2JRUzNDZTloZjZfRjRleXFJS2JzNnJWb2Q3ci05T1EwQk1SYVd4c0hCLXhMNmxsLWlyWWpvTm11UjY4dVRDUWhDY25pdTF5bmhfeUl6dXJKTHRQRHI1OXctOWpLWXpheUZadHZBVnR6a3I1aVhRal9hdmVjbHFwQ3J1VllDRWxMQWRYTko5cFNyUQ?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "Crude oil steadies amid ongoing maritime attacks.",
+          "segments": [
+            {
+              "text": "Oil prices held relatively steady as markets weighed persistent ship attacks alongside high-level diplomatic meetings.",
+              "sources": [
+                {
+                  "title": "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus",
+                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1EtZ1dmRjRzeWZ0aFdPSk1JT1Q2REY1c3FjdWlWYWVHbXozck5iMENtb1ItdHlCZHBTeTA4ZnpISjFwdWZyZWh3OTVjajFFWF9EdEswZll3bDJtMGhnY2JFQkFzOWV6clpZSXpNQnlvclR6MmNsYXVQNTdHbU9pM2pucVh3NE13MkZENUQtaG9Mam41Q0VhNm0zQV9hQQ?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Chinese energy firms expand operations globally.",
+          "segments": [
+            {
+              "text": "A Chinese oil company expanded its footprint in Peru despite recent US diplomatic outreach and regional friction.",
+              "sources": [
+                {
+                  "title": "Chinese Oil Company Expands in Peru Despite Trump’s Outreach",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOW4yUFVKWWRyZEFwVndabE5FWG5QclBsYnM0ZWtSU29feUppbC1MNHZDdzlrdVJNUlZMSzBNQUpUTXN1MW9LenJfYzdqa1JfbFdZeHc5MW1MSHBwbW5uaGJVT0VCMTliYlpKTk02VDRTQlhLTDBSZGgxUW1JZ0VCWUNFOWJmdFVjblZZMVVUeFNoVmtKZFpyaENPYzdsSk1YQnVaanFGLXZLeDFEWEMydA?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Trump 2.0 / US Policy",
+      "bullets": [
+        {
+          "lead": "SpaceX and Musk launch major contribution program.",
+          "segments": [
+            {
+              "text": "Musk and SpaceX initiated a massive distribution of shares to millions of children in the US as part of Trump Account donations.",
+              "sources": [
+                {
+                  "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+                  "link": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Corporate donations expand to major financial entities.",
+          "segments": [
+            {
+              "text": "Trump announced new Trump Account donations originating from corporate entities including Uber, Fannie Mae, and Freddie Mac.",
+              "sources": [
+                {
+                  "title": "Trump Announces New Trump Account Donations From Uber, Fannie Mae And Freddie Mac",
+                  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU1pycUpWSlVlZlRFOFoxd29VUWtSN01Gd2VPSU9pb01MQ1BLMVRjbUE0OVJaY3JBQ3FsNjA4Z0JoR3BLcEtOdXBPbHhqTzZRbUZCbkZyTk5SYzJ2dDBKRFY0djYtSXRUa0x1bkhPY3d5cTRnZ19RZDhGZnFhdUJYTW5CRlVIWmhSbUd3dnh5aEE4TnJYakdDcFhqbEFvR0thYlpzSTdpdWFFOW1sRXktUlRiSkw4dFIwT2tmVEp5OEttWlVlU2hraDVPdw?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "Tech giants drive Wall Street higher.",
+          "segments": [
+            {
+              "text": "Wall Street closed higher for the fourth straight day as heavyweight components like Alphabet and Meta posted solid gains.",
+              "sources": [
+                {
+                  "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Microsoft warns of escalating cyberattack vectors.",
+          "segments": [
+            {
+              "text": "Microsoft CEO Satya Nadella warned that the proliferation of advanced AI is making cyberattacks significantly easier.",
+              "sources": [
+                {
+                  "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+                  "link": "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Energy / Commodities",
+      "bullets": [
+        {
+          "lead": "Global LNG markets face oversupply anxiety.",
+          "segments": [
+            {
+              "text": "Fears of a massive LNG glut resurfaced across global commodity markets following a $300 billion investment splurge.",
+              "sources": [
+                {
+                  "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVC1uRmhfTzEyLVQyMk81MFhmQ0Z3dWlfNnhnd2hkYUxLOE84R2wzV0s4QWExMkxMRFVUMWlFd1UzaVZRMjZSNjctMkk5Y0M5QkVFSW5CRWV2Yk1pZjNXX0daSVNFdV9DT1FmRTJ0MF91QmxSNHhFdG9maHVwdllKdjU1dktnM3Y2eTN0X3dpT0t3Sm1VSDhPb3V2TFRfWnotT2FkVmdMUWJtaEthdlFtNw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "note": "Monitor regulatory pushback and board changes following political pressure.",
+      "sources": [
+        {
+          "title": "Nvidia's troubles spur shareholder push for boardroom changes",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+          "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "SpaceX",
+      "note": "Track structural impacts of the multi-billion dollar Trump Account share distributions.",
+      "sources": [
+        {
+          "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+          "link": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+        },
+        {
+          "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+          "link": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Fed",
+      "note": "Watch for upcoming rate hike expectations and persistent inflationary pressures.",
+      "sources": [
+        {
+          "title": "Gold Drops; Fed Rate Hike Expectations Continue to Weigh",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndwZDZ0bXozYVpJVkg4OExHQzc5ZXFBMnducGd2cjNhZFdkSm1rU05iUExZWTIwbjh4QmZCN2hKcWVtV2pxT0xBZXh1N19zUG5ZbWFCOHM5dUsyeldKM3ZCMkhGcTZZTGRjcmFtSk5mUGJHanptU2ZtdkVfR0F2ME5faVdzeUdIeEltMGtCVlZLaVFkS2VHSDRiaXhPTFJJY25jOUZpYm5sSjZiaUk5R3h3?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 7349.16,
+      "change": 46.32,
+      "change_pct": 0.63
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 25017.28,
+      "change": 131.54,
+      "change_pct": 0.53
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 49799.83,
+      "change": 204.16,
+      "change_pct": 0.41
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2695.66,
+      "change": 8.45,
+      "change_pct": 0.31
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 61489.32,
+      "change": 79.71,
+      "change_pct": 0.13
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 22325.65,
+      "change": 110.85,
+      "change_pct": 0.5
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5200.93,
+      "change": -81.06,
+      "change_pct": -1.53
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 39288.92,
+      "change": -269.71,
+      "change_pct": -0.68
+    }
+  ],
+  "story_count": 47,
+  "bucket_count": 10
+}

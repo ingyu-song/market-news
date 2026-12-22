@@ -1,51 +1,28 @@
 {
-  "generated_at": "2026-12-21T00:53:07+00:00",
+  "generated_at": "2026-12-22T02:59:17+00:00",
   "mode": "daily",
-  "for_date": "2026-12-21",
-  "headline": "S&P 500 Steadies as Senate Passes Chip Controls and Mideast Tensions Mount",
-  "summary": "Wall Street futures traded flat as markets weighed fresh semiconductor export restrictions from the US Senate alongside rising crude prices driven by Middle Eastern tanker attacks. Meanwhile, European tech tax disputes and AI efficiency updates steered platform valuations.",
+  "for_date": "2026-12-22",
+  "headline": "Markets Steady as AI Chip Curbs Pass and Middle East Geopolitical Risks Persist",
+  "summary": "Wall Street closes higher for the fourth straight day as Alphabet and Meta climb despite escalating chip curbs. Oil steadies amid ship attacks while Congress passes strict export restrictions following the Nvidia scandal.",
   "sections": [
     {
       "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "Senate advances aggressive chip export controls.",
+          "lead": "Congress passes stringent AI chip export curbs.",
           "segments": [
             {
-              "text": "The US Senate passed a sweeping chip export control package that places Nvidia's foreign sales and allied toolmakers directly in the regulatory crosshairs.",
+              "text": "The US legislature officially approved new AI chip export restrictions in the wake of the Nvidia scandal.",
               "sources": [
                 {
-                  "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
-                  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejhRelRDd2lQZ1A1VlkybUlRdUNGSUI0STZsaU1JWlYzV0Zjb2xfeklGbk1fZlVxVkVsNFVFcU5ZNDJueW9oTnNFMmdDUjFReDdydGlORFhYcFl4dW9CNnk3VkhWVzE1eWZxTHo4TnlRUkp1SXdWSExXM2NNYlpQbS13S1QyQQ?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+                  "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+                  "source": "BBC Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
                 },
                 {
-                  "title": "US Senate passes export-control legislation amid Nvidia concerns",
-                  "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-                },
-                {
-                  "title": "US Senate passes export-control legislation amid Nvidia concerns",
-                  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Lutnick faces pressure over chip policy.",
-          "segments": [
-            {
-              "text": "Commerce Secretary Lutnick absorbed fresh Republican criticism regarding regulatory enforcement on advanced hardware shipments.",
-              "sources": [
-                {
-                  "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
-                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5",
+                  "title": "AI Chip Curbs Passed by Congress in Backlash to Nvidia Scandal",
+                  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
@@ -53,89 +30,16 @@
               "x_mentions": []
             }
           ]
-        }
-      ]
-    },
-    {
-      "label": "Energy / Commodities",
-      "bullets": [
-        {
-          "lead": "Crude extends gains amid tanker attacks.",
-          "segments": [
-            {
-              "text": "Oil futures extended their advance as escalating Middle East friction involved multiple drone strikes on oil tankers near key regional ports.",
-              "sources": [
-                {
-                  "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast",
-                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                },
-                {
-                  "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
-                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
         },
         {
-          "lead": "Venezuela oil leverage returns to focus.",
+          "lead": "Scrutiny mounts over major AI acquisitions.",
           "segments": [
             {
-              "text": "Market participants reassessed structural crude supplies after Venezuela provided the administration with new control mechanisms over regional oil flows.",
+              "text": "US Senator Warren urged DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition as political pressure intensifies.",
               "sources": [
                 {
-                  "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-                  "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-                  "source": "NYT Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Software / Internet / Platforms",
-      "bullets": [
-        {
-          "lead": "Google rolls out Helium token optimizer.",
-          "segments": [
-            {
-              "text": "Google Helium officially went live, cutting token usage by over 40% while simultaneously doubling AI programming execution speeds.",
-              "sources": [
-                {
-                  "title": "Google Helium上線！Token用量減逾40％、AI程式設計速度翻倍- 國際",
-                  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kLVphejRMMENpSktoNExUb2NTMHVWRUVtb213SXhfZ2k4MmF0MHNUZnZyQUVZQXRKU2hpN1kwdG9pdklWR3BkTjNoR3paT3otZTNnbHBfQW5zaGg5QXA4?oc=5",
-                  "source": "Commercial Times 工商時報",
-                  "favicon": "https://www.google.com/s2/favicons?domain=ctee.com.tw&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Alphabet settles European tax liabilities.",
-          "segments": [
-            {
-              "text": "Alphabet paid 362 million dollars in European Union taxes outside of Ireland despite generating over 100 billion dollars in regional sales.",
-              "sources": [
-                {
-                  "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-                  "link": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-                },
-                {
-                  "title": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales",
-                  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5",
+                  "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+                  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGRBVUdVUWdDcm9yTEt1R0xNMVc3Y1B4TjJLcmlGLUpwSHEtWmxNOExqd1hZZGU4X3NGZ1ZZQlhiNzd2R2JRUzNDZTloZjZfRjRleXFJS2JzNnJWb2Q3ci05T1EwQk1SYVd4c0hCLXhMNmxsLWlyWWpvTm11UjY4dVRDUWhDY25pdTF5bmhfeUl6dXJKTHRQRHI1OXctOWpLWXpheUZadHZBVnR6a3I1aVhRal9hdmVjbHFwQ3J1VllDRWxMQWRYTko5cFNyUQ?oc=5",
                   "source": "Reuters Business (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
@@ -150,16 +54,139 @@
       "label": "China / Tariffs / Geopolitics",
       "bullets": [
         {
-          "lead": "Nike fights for sportswear market share in China.",
+          "lead": "Crude oil steadies amid ongoing maritime attacks.",
           "segments": [
             {
-              "text": "Nike faced an uphill battle to regain consumer appeal within China's shifting and highly competitive domestic sportswear landscape.",
+              "text": "Oil prices held relatively steady as markets weighed persistent ship attacks alongside high-level diplomatic meetings.",
               "sources": [
                 {
-                  "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
-                  "link": "https://www.investing.com/news/stock-market-news/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5097303",
+                  "title": "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus",
+                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1EtZ1dmRjRzeWZ0aFdPSk1JT1Q2REY1c3FjdWlWYWVHbXozck5iMENtb1ItdHlCZHBTeTA4ZnpISjFwdWZyZWh3OTVjajFFWF9EdEswZll3bDJtMGhnY2JFQkFzOWV6clpZSXpNQnlvclR6MmNsYXVQNTdHbU9pM2pucVh3NE13MkZENUQtaG9Mam41Q0VhNm0zQV9hQQ?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Chinese energy firms expand operations globally.",
+          "segments": [
+            {
+              "text": "A Chinese oil company expanded its footprint in Peru despite recent US diplomatic outreach and regional friction.",
+              "sources": [
+                {
+                  "title": "Chinese Oil Company Expands in Peru Despite Trump’s Outreach",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOW4yUFVKWWRyZEFwVndabE5FWG5QclBsYnM0ZWtSU29feUppbC1MNHZDdzlrdVJNUlZMSzBNQUpUTXN1MW9LenJfYzdqa1JfbFdZeHc5MW1MSHBwbW5uaGJVT0VCMTliYlpKTk02VDRTQlhLTDBSZGgxUW1JZ0VCWUNFOWJmdFVjblZZMVVUeFNoVmtKZFpyaENPYzdsSk1YQnVaanFGLXZLeDFEWEMydA?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Trump 2.0 / US Policy",
+      "bullets": [
+        {
+          "lead": "SpaceX and Musk launch major contribution program.",
+          "segments": [
+            {
+              "text": "Musk and SpaceX initiated a massive distribution of shares to millions of children in the US as part of Trump Account donations.",
+              "sources": [
+                {
+                  "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+                  "link": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+                  "source": "NYT Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Corporate donations expand to major financial entities.",
+          "segments": [
+            {
+              "text": "Trump announced new Trump Account donations originating from corporate entities including Uber, Fannie Mae, and Freddie Mac.",
+              "sources": [
+                {
+                  "title": "Trump Announces New Trump Account Donations From Uber, Fannie Mae And Freddie Mac",
+                  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU1pycUpWSlVlZlRFOFoxd29VUWtSN01Gd2VPSU9pb01MQ1BLMVRjbUE0OVJaY3JBQ3FsNjA4Z0JoR3BLcEtOdXBPbHhqTzZRbUZCbkZyTk5SYzJ2dDBKRFY0djYtSXRUa0x1bkhPY3d5cTRnZ19RZDhGZnFhdUJYTW5CRlVIWmhSbUd3dnh5aEE4TnJYakdDcFhqbEFvR0thYlpzSTdpdWFFOW1sRXktUlRiSkw4dFIwT2tmVEp5OEttWlVlU2hraDVPdw?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "Tech giants drive Wall Street higher.",
+          "segments": [
+            {
+              "text": "Wall Street closed higher for the fourth straight day as heavyweight components like Alphabet and Meta posted solid gains.",
+              "sources": [
+                {
+                  "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Microsoft warns of escalating cyberattack vectors.",
+          "segments": [
+            {
+              "text": "Microsoft CEO Satya Nadella warned that the proliferation of advanced AI is making cyberattacks significantly easier.",
+              "sources": [
+                {
+                  "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+                  "link": "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
                   "source": "Investing.com",
                   "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Energy / Commodities",
+      "bullets": [
+        {
+          "lead": "Global LNG markets face oversupply anxiety.",
+          "segments": [
+            {
+              "text": "Fears of a massive LNG glut resurfaced across global commodity markets following a $300 billion investment splurge.",
+              "sources": [
+                {
+                  "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVC1uRmhfTzEyLVQyMk81MFhmQ0Z3dWlfNnhnd2hkYUxLOE84R2wzV0s4QWExMkxMRFVUMWlFd1UzaVZRMjZSNjctMkk5Y0M5QkVFSW5CRWV2Yk1pZjNXX0daSVNFdV9DT1FmRTJ0MF91QmxSNHhFdG9maHVwdllKdjU1dktnM3Y2eTN0X3dpT0t3Sm1VSDhPb3V2TFRfWnotT2FkVmdMUWJtaEthdlFtNw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -172,63 +199,57 @@
   "watchlist": [
     {
       "name": "Nvidia",
-      "note": "Monitor regulatory fallout from the newly passed Senate export control package on international distribution.",
+      "note": "Monitor regulatory pushback and board changes following political pressure.",
       "sources": [
         {
-          "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejhRelRDd2lQZ1A1VlkybUlRdUNGSUI0STZsaU1JWlYzV0Zjb2xfeklGbk1fZlVxVkVsNFVFcU5ZNDJueW9oTnNFMmdDUjFReDdydGlORFhYcFl4dW9CNnk3VkhWVzE1eWZxTHo4TnlRUkp1SXdWSExXM2NNYlpQbS13S1QyQQ?oc=5",
-          "source": "DigiTimes",
-          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
-        },
-        {
-          "title": "US Senate passes export-control legislation amid Nvidia concerns",
-          "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-          "source": "Investing.com",
-          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-        },
-        {
-          "title": "US Senate passes export-control legislation amid Nvidia concerns",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+          "title": "Nvidia's troubles spur shareholder push for boardroom changes",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5",
           "source": "Reuters Business (via Google News)",
           "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+          "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "Crude Oil",
-      "note": "Watch tanker security updates around key Middle Eastern export channels following recent drone strikes.",
+      "name": "SpaceX",
+      "note": "Track structural impacts of the multi-billion dollar Trump Account share distributions.",
       "sources": [
         {
-          "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5",
-          "source": "Bloomberg (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+          "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+          "link": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
         },
         {
-          "title": "What Oil Markets Got Wrong Twice About Hormuz In 2026",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2wxZjNBS0Z4b1pYbDFpN2haVGpfZ2xPdW82b2NHWWpiOHZKV0d0Sk5udDR3MmQ2VWhDV0lSSmtYZmdWS2syOWlQSkx5YmtFNUl0OXB5M2R4SWtzWXVER0lXZk1OellSbFI5UjI4S0ZUcWdQcDdwc09xbWl2akZzOGhRY254RTVoWVhjQmpxeVFmRHF4eWRMRElNRWFEb3BXNUV2c3ZHVDU2Zw?oc=5",
-          "source": "Forbes Markets",
-          "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
-        },
-        {
-          "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+          "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
           "source": "Reuters Business (via Google News)",
           "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        },
+        {
+          "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+          "link": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "Alphabet",
-      "note": "Track adoption metrics for the newly deployed Helium platform and its impact on infrastructure efficiency.",
+      "name": "Fed",
+      "note": "Watch for upcoming rate hike expectations and persistent inflationary pressures.",
       "sources": [
         {
-          "title": "Google Helium上線！Token用量減逾40％、AI程式設計速度翻倍- 國際",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kLVphejRMMENpSktoNExUb2NTMHVWRUVtb213SXhfZ2k4MmF0MHNUZnZyQUVZQXRKU2hpN1kwdG9pdklWR3BkTjNoR3paT3otZTNnbHBfQW5zaGg5QXA4?oc=5",
-          "source": "Commercial Times 工商時報",
-          "favicon": "https://www.google.com/s2/favicons?domain=ctee.com.tw&sz=64"
+          "title": "Gold Drops; Fed Rate Hike Expectations Continue to Weigh",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndwZDZ0bXozYVpJVkg4OExHQzc5ZXFBMnducGd2cjNhZFdkSm1rU05iUExZWTIwbjh4QmZCN2hKcWVtV2pxT0xBZXh1N19zUG5ZbWFCOHM5dUsyeldKM3ZCMkhGcTZZTGRjcmFtSk5mUGJHanptU2ZtdkVfR0F2ME5faVdzeUdIeEltMGtCVlZLaVFkS2VHSDRiaXhPTFJJY25jOUZpYm5sSjZiaUk5R3h3?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
         }
       ],
       "x_mentions": []
@@ -303,67 +324,67 @@
       "name": "S&P 500",
       "symbol": "^GSPC",
       "group": "US",
-      "price": 7301.33,
-      "change": 103.29,
-      "change_pct": 1.43
+      "price": 7349.16,
+      "change": 46.32,
+      "change_pct": 0.63
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
       "group": "US",
-      "price": 24888.18,
-      "change": 464.77,
-      "change_pct": 1.9
+      "price": 25017.28,
+      "change": 131.54,
+      "change_pct": 0.53
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
       "group": "US",
-      "price": 49574.63,
-      "change": 592.61,
-      "change_pct": 1.21
+      "price": 49799.83,
+      "change": 204.16,
+      "change_pct": 0.41
     },
     {
       "name": "Russell 2000",
       "symbol": "^RUT",
       "group": "US",
-      "price": 2687.17,
-      "change": 18.98,
-      "change_pct": 0.71
+      "price": 2695.66,
+      "change": 8.45,
+      "change_pct": 0.31
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
       "group": "Asia",
-      "price": 60947.03,
-      "change": 562.15,
-      "change_pct": 0.93
+      "price": 61489.32,
+      "change": 79.71,
+      "change_pct": 0.13
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
       "group": "Asia",
-      "price": 22006.64,
-      "change": 133.97,
-      "change_pct": 0.61
+      "price": 22325.65,
+      "change": 110.85,
+      "change_pct": 0.5
     },
     {
       "name": "KOSPI",
       "symbol": "^KS11",
       "group": "Asia",
-      "price": 5199.14,
-      "change": 77.05,
-      "change_pct": 1.5
+      "price": 5200.93,
+      "change": -81.06,
+      "change_pct": -1.53
     },
     {
       "name": "TAIEX",
       "symbol": "^TWII",
       "group": "Asia",
-      "price": 38437.38,
-      "change": 70.66,
-      "change_pct": 0.18
+      "price": 39288.92,
+      "change": -269.71,
+      "change_pct": -0.68
     }
   ],
-  "story_count": 35,
-  "bucket_count": 11
+  "story_count": 47,
+  "bucket_count": 10
 }
