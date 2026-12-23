@@ -1,0 +1,353 @@
+{
+  "generated_at": "2026-12-23T01:56:13+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-23",
+  "headline": "S&P 500 and Nasdaq Slide on Chip Export Curbs and Surging Oil",
+  "summary": "S&P 500 and Nasdaq finished lower as new chip export curbs and rising Middle East tensions drove crude prices up. Oil surged on vessel attacks, renewing inflation risks and dragging tech shares down.",
+  "sections": [
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "U.S. chip export curbs disrupt regional tech supply chains.",
+          "segments": [
+            {
+              "text": "Stricter export controls have disrupted Southeast Asia shipments while driving alternative compliance workarounds and black-market smuggling of working Nvidia servers into China.",
+              "sources": [
+                {
+                  "title": "Working Nvidia servers reportedly smuggled into China as scrap amid tightening US chip curbs",
+                  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nLUloN2JOamRoQ3IyVERZenJjck5nN2VRTWxrQmlOSURFQWFxZFpMTV9zUWpURnBuRGplSE00dU9rYUZIYWR1ai1qd01obS16NXd2dXFfemp3ZVk0NjVDZzM4cjhqRjM4N2huY1pzT1Y0VjFLQW84?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                },
+                {
+                  "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+                  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOW92NzhORENSUVhCNHEzSXF0Z1RmYlZjYnlubVJpbTB3d1NiWmYwYzZyWjI2N2hlTklhQ2JtbXBiUWh3QXVNcHpUeFNwZFFmNFRQUzBOLXNPY0NfcWlwX1F4b1BEM2cwTEE?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Chinese AI startups pivot as hardware restrictions tighten.",
+          "segments": [
+            {
+              "text": "China's domestic AI industry is actively rewiring its infrastructure and supply chains to adapt to a world operating without direct access to Nvidia chips.",
+              "sources": [
+                {
+                  "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+                  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "Wall Street retreats following Nvidia downgrade and curbs.",
+          "segments": [
+            {
+              "text": "U.S. stock futures remained steady after Wall Street suffered broad declines driven by tightening AI chip export curbs and subsequent analyst downgrades.",
+              "sources": [
+                {
+                  "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
+                  "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+                  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Equipment suppliers finalize long-term purchase orders.",
+          "segments": [
+            {
+              "text": "Leading semiconductor equipment suppliers are actively finalizing critical equipment supply contracts for 2028 and discussing 2029 purchase orders with major chipmakers.",
+              "sources": [],
+              "x_mentions": [
+                {
+                  "handle": "@jukan05",
+                  "url": "https://x.com/jukan05/status/2117796874392609013"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Energy / Commodities",
+      "bullets": [
+        {
+          "lead": "Crude oil surges on renewed Middle East vessel attacks.",
+          "segments": [
+            {
+              "text": "Oil prices held onto strong surges as a fresh pick-up in vessel attacks endangered global energy supplies and stoked broader inflation fears.",
+              "sources": [
+                {
+                  "title": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies",
+                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlZWdnl1dXhXRjNEbHlfNVAwcnN2TGFJY3dVUF9LNlJxTENjQkZjNjI1eFNsTFdLMTBEaGdWTm9SLURSLXZOQ1lvSC1xUEJ6aXUwd3dvLXR3RGhzZmYyLXVOTV9SQ3NnMDRLMTRQbjB3elBTZjN5dXFDQW84M0dpOWp6Wmt1NGpKcWQzY0M3WnV5TUMxM3JHc0JhdmItdw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
+                  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Gold holds losses as crude rally fans inflation risks.",
+          "segments": [
+            {
+              "text": "Gold prices continued to hold a multi-day drop as surging crude oil intensified macroeconomic inflation risks ahead of upcoming U.S. data.",
+              "sources": [
+                {
+                  "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Gold Ticks Higher as Key U.S. Data Loom",
+                  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFpqcUsyWjI0TWRoam5XWnpDMlQ4UEJzcnJJa2hJekg2RHBkNDVFTW1sOTQ4VFR0SmNQU0FhVkhaNXVoX0JOcjNWblNBd25MOVgwRVpHS2VkT3diWGt4djFWR2xTQjdhLUVGRWM2R1plYkdycXl3VURRSDYwMUc4RXVabDB0Ukljd0pTSmtxUHJZQWJFamJQdkJ0bw?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fed / Rates / Macro",
+      "bullets": [
+        {
+          "lead": "China bond yields spark stagnation worries.",
+          "segments": [
+            {
+              "text": "Record-low bond yields in China are stoking growing market worries over a potential structural Japan-style economic stagnation.",
+              "sources": [
+                {
+                  "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+                  "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+                  "source": "CNBC Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "note": "Monitor compliance shortcuts, hardware smuggling updates, and downstream impact of tighter export curbs.",
+      "sources": [
+        {
+          "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOW92NzhORENSUVhCNHEzSXF0Z1RmYlZjYnlubVJpbTB3d1NiWmYwYzZyWjI2N2hlTklhQ2JtbXBiUWh3QXVNcHpUeFNwZFFmNFRQUzBOLXNPY0NfcWlwX1F4b1BEM2cwTEE?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        },
+        {
+          "title": "Working Nvidia servers reportedly smuggled into China as scrap amid tightening US chip curbs",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nLUloN2JOamRoQ3IyVERZenJjck5nN2VRTWxrQmlOSURFQWFxZFpMTV9zUWpURnBuRGplSE00dU9rYUZIYWR1ai1qd01obS16NXd2dXFfemp3ZVk0NjVDZzM4cjhqRjM4N2huY1pzT1Y0VjFLQW84?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Crude Oil",
+      "note": "Track Middle East vessel attack developments and supply surplus projections for 2027.",
+      "sources": [
+        {
+          "title": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJwT0hMTkhvd01wb1A5NTJMWVg4X2pvbGpJZnFlSjYzOWo1dk1BeGdyR0J4dVNnelUzQ0lSWnh4ZHp6TENTcUpkel9MTWdtM0JOajdjRjctalpWWFl2Y3prb0o0bjFpVmlLdmVZamQ2TWhNa2VvNDByeWFUOGZOMVhzVkRqcmVZMl82NzRYcF84Nl9PQmNCWkt4TkZuN002MDJwYklZOUlzMW1ub2VTQ1BnUzBKSE9yS2c?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        },
+        {
+          "title": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlZWdnl1dXhXRjNEbHlfNVAwcnN2TGFJY3dVUF9LNlJxTENjQkZjNjI1eFNsTFdLMTBEaGdWTm9SLURSLXZOQ1lvSC1xUEJ6aXUwd3dvLXR3RGhzZmYyLXVOTV9SQ3NnMDRLMTRQbjB3elBTZjN5dXFDQW84M0dpOWp6Wmt1NGpKcWQzY0M3WnV5TUMxM3JHc0JhdmItdw?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Equipment Suppliers",
+      "note": "Track 2028-2029 PO finalizations across AMAT, ASML, LRCX, TEL, and KLA.",
+      "sources": [],
+      "x_mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 7318.07,
+      "change": -30.47,
+      "change_pct": -0.41
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 24745.98,
+      "change": -269.21,
+      "change_pct": -1.08
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 49781.23,
+      "change": -19.58,
+      "change_pct": -0.04
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2676.87,
+      "change": -19.31,
+      "change_pct": -0.72
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 60411.23,
+      "change": -636.29,
+      "change_pct": -1.04
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 22534.33,
+      "change": 303.65,
+      "change_pct": 1.37
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5219.27,
+      "change": 52.06,
+      "change_pct": 1.01
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 37920.85,
+      "change": -750.64,
+      "change_pct": -1.94
+    }
+  ],
+  "story_count": 46,
+  "bucket_count": 12
+}

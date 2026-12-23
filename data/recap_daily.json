@@ -1,114 +1,30 @@
 {
-  "generated_at": "2026-12-22T02:59:17+00:00",
+  "generated_at": "2026-12-23T01:56:13+00:00",
   "mode": "daily",
-  "for_date": "2026-12-22",
-  "headline": "Markets Steady as AI Chip Curbs Pass and Middle East Geopolitical Risks Persist",
-  "summary": "Wall Street closes higher for the fourth straight day as Alphabet and Meta climb despite escalating chip curbs. Oil steadies amid ship attacks while Congress passes strict export restrictions following the Nvidia scandal.",
+  "for_date": "2026-12-23",
+  "headline": "S&P 500 and Nasdaq Slide on Chip Export Curbs and Surging Oil",
+  "summary": "S&P 500 and Nasdaq finished lower as new chip export curbs and rising Middle East tensions drove crude prices up. Oil surged on vessel attacks, renewing inflation risks and dragging tech shares down.",
   "sections": [
-    {
-      "label": "US Semis / AI Chips",
-      "bullets": [
-        {
-          "lead": "Congress passes stringent AI chip export curbs.",
-          "segments": [
-            {
-              "text": "The US legislature officially approved new AI chip export restrictions in the wake of the Nvidia scandal.",
-              "sources": [
-                {
-                  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-                  "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-                  "source": "BBC Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
-                },
-                {
-                  "title": "AI Chip Curbs Passed by Congress in Backlash to Nvidia Scandal",
-                  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Scrutiny mounts over major AI acquisitions.",
-          "segments": [
-            {
-              "text": "US Senator Warren urged DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition as political pressure intensifies.",
-              "sources": [
-                {
-                  "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
-                  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGRBVUdVUWdDcm9yTEt1R0xNMVc3Y1B4TjJLcmlGLUpwSHEtWmxNOExqd1hZZGU4X3NGZ1ZZQlhiNzd2R2JRUzNDZTloZjZfRjRleXFJS2JzNnJWb2Q3ci05T1EwQk1SYVd4c0hCLXhMNmxsLWlyWWpvTm11UjY4dVRDUWhDY25pdTF5bmhfeUl6dXJKTHRQRHI1OXctOWpLWXpheUZadHZBVnR6a3I1aVhRal9hdmVjbHFwQ3J1VllDRWxMQWRYTko5cFNyUQ?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
     {
       "label": "China / Tariffs / Geopolitics",
       "bullets": [
         {
-          "lead": "Crude oil steadies amid ongoing maritime attacks.",
+          "lead": "U.S. chip export curbs disrupt regional tech supply chains.",
           "segments": [
             {
-              "text": "Oil prices held relatively steady as markets weighed persistent ship attacks alongside high-level diplomatic meetings.",
+              "text": "Stricter export controls have disrupted Southeast Asia shipments while driving alternative compliance workarounds and black-market smuggling of working Nvidia servers into China.",
               "sources": [
                 {
-                  "title": "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus",
-                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1EtZ1dmRjRzeWZ0aFdPSk1JT1Q2REY1c3FjdWlWYWVHbXozck5iMENtb1ItdHlCZHBTeTA4ZnpISjFwdWZyZWh3OTVjajFFWF9EdEswZll3bDJtMGhnY2JFQkFzOWV6clpZSXpNQnlvclR6MmNsYXVQNTdHbU9pM2pucVh3NE13MkZENUQtaG9Mam41Q0VhNm0zQV9hQQ?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Chinese energy firms expand operations globally.",
-          "segments": [
-            {
-              "text": "A Chinese oil company expanded its footprint in Peru despite recent US diplomatic outreach and regional friction.",
-              "sources": [
-                {
-                  "title": "Chinese Oil Company Expands in Peru Despite Trump’s Outreach",
-                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOW4yUFVKWWRyZEFwVndabE5FWG5QclBsYnM0ZWtSU29feUppbC1MNHZDdzlrdVJNUlZMSzBNQUpUTXN1MW9LenJfYzdqa1JfbFdZeHc5MW1MSHBwbW5uaGJVT0VCMTliYlpKTk02VDRTQlhLTDBSZGgxUW1JZ0VCWUNFOWJmdFVjblZZMVVUeFNoVmtKZFpyaENPYzdsSk1YQnVaanFGLXZLeDFEWEMydA?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Trump 2.0 / US Policy",
-      "bullets": [
-        {
-          "lead": "SpaceX and Musk launch major contribution program.",
-          "segments": [
-            {
-              "text": "Musk and SpaceX initiated a massive distribution of shares to millions of children in the US as part of Trump Account donations.",
-              "sources": [
-                {
-                  "title": "Musk, SpaceX begin distributing shares to millions of children in US",
-                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                  "title": "Working Nvidia servers reportedly smuggled into China as scrap amid tightening US chip curbs",
+                  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nLUloN2JOamRoQ3IyVERZenJjck5nN2VRTWxrQmlOSURFQWFxZFpMTV9zUWpURnBuRGplSE00dU9rYUZIYWR1ai1qd01obS16NXd2dXFfemp3ZVk0NjVDZzM4cjhqRjM4N2huY1pzT1Y0VjFLQW84?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 },
                 {
-                  "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-                  "link": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
-                  "source": "NYT Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                  "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+                  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOW92NzhORENSUVhCNHEzSXF0Z1RmYlZjYnlubVJpbTB3d1NiWmYwYzZyWjI2N2hlTklhQ2JtbXBiUWh3QXVNcHpUeFNwZFFmNFRQUzBOLXNPY0NfcWlwX1F4b1BEM2cwTEE?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -116,16 +32,16 @@
           ]
         },
         {
-          "lead": "Corporate donations expand to major financial entities.",
+          "lead": "Chinese AI startups pivot as hardware restrictions tighten.",
           "segments": [
             {
-              "text": "Trump announced new Trump Account donations originating from corporate entities including Uber, Fannie Mae, and Freddie Mac.",
+              "text": "China's domestic AI industry is actively rewiring its infrastructure and supply chains to adapt to a world operating without direct access to Nvidia chips.",
               "sources": [
                 {
-                  "title": "Trump Announces New Trump Account Donations From Uber, Fannie Mae And Freddie Mac",
-                  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU1pycUpWSlVlZlRFOFoxd29VUWtSN01Gd2VPSU9pb01MQ1BLMVRjbUE0OVJaY3JBQ3FsNjA4Z0JoR3BLcEtOdXBPbHhqTzZRbUZCbkZyTk5SYzJ2dDBKRFY0djYtSXRUa0x1bkhPY3d5cTRnZ19RZDhGZnFhdUJYTW5CRlVIWmhSbUd3dnh5aEE4TnJYakdDcFhqbEFvR0thYlpzSTdpdWFFOW1sRXktUlRiSkw4dFIwT2tmVEp5OEttWlVlU2hraDVPdw?oc=5",
-                  "source": "Forbes Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                  "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+                  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -135,17 +51,23 @@
       ]
     },
     {
-      "label": "Software / Internet / Platforms",
+      "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "Tech giants drive Wall Street higher.",
+          "lead": "Wall Street retreats following Nvidia downgrade and curbs.",
           "segments": [
             {
-              "text": "Wall Street closed higher for the fourth straight day as heavyweight components like Alphabet and Meta posted solid gains.",
+              "text": "U.S. stock futures remained steady after Wall Street suffered broad declines driven by tightening AI chip export curbs and subsequent analyst downgrades.",
               "sources": [
                 {
-                  "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
-                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+                  "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
+                  "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+                  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
                   "source": "Reuters Business (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
@@ -155,19 +77,17 @@
           ]
         },
         {
-          "lead": "Microsoft warns of escalating cyberattack vectors.",
+          "lead": "Equipment suppliers finalize long-term purchase orders.",
           "segments": [
             {
-              "text": "Microsoft CEO Satya Nadella warned that the proliferation of advanced AI is making cyberattacks significantly easier.",
-              "sources": [
+              "text": "Leading semiconductor equipment suppliers are actively finalizing critical equipment supply contracts for 2028 and discussing 2029 purchase orders with major chipmakers.",
+              "sources": [],
+              "x_mentions": [
                 {
-                  "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-                  "link": "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                  "handle": "@jukan05",
+                  "url": "https://x.com/jukan05/status/2117796874392609013"
                 }
-              ],
-              "x_mentions": []
+              ]
             }
           ]
         }
@@ -177,16 +97,67 @@
       "label": "Energy / Commodities",
       "bullets": [
         {
-          "lead": "Global LNG markets face oversupply anxiety.",
+          "lead": "Crude oil surges on renewed Middle East vessel attacks.",
           "segments": [
             {
-              "text": "Fears of a massive LNG glut resurfaced across global commodity markets following a $300 billion investment splurge.",
+              "text": "Oil prices held onto strong surges as a fresh pick-up in vessel attacks endangered global energy supplies and stoked broader inflation fears.",
               "sources": [
                 {
-                  "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
-                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVC1uRmhfTzEyLVQyMk81MFhmQ0Z3dWlfNnhnd2hkYUxLOE84R2wzV0s4QWExMkxMRFVUMWlFd1UzaVZRMjZSNjctMkk5Y0M5QkVFSW5CRWV2Yk1pZjNXX0daSVNFdV9DT1FmRTJ0MF91QmxSNHhFdG9maHVwdllKdjU1dktnM3Y2eTN0X3dpT0t3Sm1VSDhPb3V2TFRfWnotT2FkVmdMUWJtaEthdlFtNw?oc=5",
+                  "title": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies",
+                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlZWdnl1dXhXRjNEbHlfNVAwcnN2TGFJY3dVUF9LNlJxTENjQkZjNjI1eFNsTFdLMTBEaGdWTm9SLURSLXZOQ1lvSC1xUEJ6aXUwd3dvLXR3RGhzZmYyLXVOTV9SQ3NnMDRLMTRQbjB3elBTZjN5dXFDQW84M0dpOWp6Wmt1NGpKcWQzY0M3WnV5TUMxM3JHc0JhdmItdw?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
+                  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Gold holds losses as crude rally fans inflation risks.",
+          "segments": [
+            {
+              "text": "Gold prices continued to hold a multi-day drop as surging crude oil intensified macroeconomic inflation risks ahead of upcoming U.S. data.",
+              "sources": [
+                {
+                  "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Gold Ticks Higher as Key U.S. Data Loom",
+                  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFpqcUsyWjI0TWRoam5XWnpDMlQ4UEJzcnJJa2hJekg2RHBkNDVFTW1sOTQ4VFR0SmNQU0FhVkhaNXVoX0JOcjNWblNBd25MOVgwRVpHS2VkT3diWGt4djFWR2xTQjdhLUVGRWM2R1plYkdycXl3VURRSDYwMUc4RXVabDB0Ukljd0pTSmtxUHJZQWJFamJQdkJ0bw?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Fed / Rates / Macro",
+      "bullets": [
+        {
+          "lead": "China bond yields spark stagnation worries.",
+          "segments": [
+            {
+              "text": "Record-low bond yields in China are stoking growing market worries over a potential structural Japan-style economic stagnation.",
+              "sources": [
+                {
+                  "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+                  "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+                  "source": "CNBC Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -199,60 +170,52 @@
   "watchlist": [
     {
       "name": "Nvidia",
-      "note": "Monitor regulatory pushback and board changes following political pressure.",
+      "note": "Monitor compliance shortcuts, hardware smuggling updates, and downstream impact of tighter export curbs.",
       "sources": [
         {
-          "title": "Nvidia's troubles spur shareholder push for boardroom changes",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5",
-          "source": "Reuters Business (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-        },
-        {
-          "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-          "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
-          "source": "NYT Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
-      "name": "SpaceX",
-      "note": "Track structural impacts of the multi-billion dollar Trump Account share distributions.",
-      "sources": [
-        {
-          "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
-          "link": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
-          "source": "Financial Times",
-          "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
-        },
-        {
-          "title": "Musk, SpaceX begin distributing shares to millions of children in US",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
-          "source": "Reuters Business (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-        },
-        {
-          "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-          "link": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
-          "source": "NYT Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
-      "name": "Fed",
-      "note": "Watch for upcoming rate hike expectations and persistent inflationary pressures.",
-      "sources": [
-        {
-          "title": "Gold Drops; Fed Rate Hike Expectations Continue to Weigh",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndwZDZ0bXozYVpJVkg4OExHQzc5ZXFBMnducGd2cjNhZFdkSm1rU05iUExZWTIwbjh4QmZCN2hKcWVtV2pxT0xBZXh1N19zUG5ZbWFCOHM5dUsyeldKM3ZCMkhGcTZZTGRjcmFtSk5mUGJHanptU2ZtdkVfR0F2ME5faVdzeUdIeEltMGtCVlZLaVFkS2VHSDRiaXhPTFJJY25jOUZpYm5sSjZiaUk5R3h3?oc=5",
+          "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOW92NzhORENSUVhCNHEzSXF0Z1RmYlZjYnlubVJpbTB3d1NiWmYwYzZyWjI2N2hlTklhQ2JtbXBiUWh3QXVNcHpUeFNwZFFmNFRQUzBOLXNPY0NfcWlwX1F4b1BEM2cwTEE?oc=5",
           "source": "WSJ Markets",
           "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        },
+        {
+          "title": "Working Nvidia servers reportedly smuggled into China as scrap amid tightening US chip curbs",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nLUloN2JOamRoQ3IyVERZenJjck5nN2VRTWxrQmlOSURFQWFxZFpMTV9zUWpURnBuRGplSE00dU9rYUZIYWR1ai1qd01obS16NXd2dXFfemp3ZVk0NjVDZzM4cjhqRjM4N2huY1pzT1Y0VjFLQW84?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
         }
       ],
       "x_mentions": []
+    },
+    {
+      "name": "Crude Oil",
+      "note": "Track Middle East vessel attack developments and supply surplus projections for 2027.",
+      "sources": [
+        {
+          "title": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJwT0hMTkhvd01wb1A5NTJMWVg4X2pvbGpJZnFlSjYzOWo1dk1BeGdyR0J4dVNnelUzQ0lSWnh4ZHp6TENTcUpkel9MTWdtM0JOajdjRjctalpWWFl2Y3prb0o0bjFpVmlLdmVZamQ2TWhNa2VvNDByeWFUOGZOMVhzVkRqcmVZMl82NzRYcF84Nl9PQmNCWkt4TkZuN002MDJwYklZOUlzMW1ub2VTQ1BnUzBKSE9yS2c?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        },
+        {
+          "title": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlZWdnl1dXhXRjNEbHlfNVAwcnN2TGFJY3dVUF9LNlJxTENjQkZjNjI1eFNsTFdLMTBEaGdWTm9SLURSLXZOQ1lvSC1xUEJ6aXUwd3dvLXR3RGhzZmYyLXVOTV9SQ3NnMDRLMTRQbjB3elBTZjN5dXFDQW84M0dpOWp6Wmt1NGpKcWQzY0M3WnV5TUMxM3JHc0JhdmItdw?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Equipment Suppliers",
+      "note": "Track 2028-2029 PO finalizations across AMAT, ASML, LRCX, TEL, and KLA.",
+      "sources": [],
+      "x_mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
     }
   ],
   "x_themes": [
@@ -324,67 +287,67 @@
       "name": "S&P 500",
       "symbol": "^GSPC",
       "group": "US",
-      "price": 7349.16,
-      "change": 46.32,
-      "change_pct": 0.63
+      "price": 7318.07,
+      "change": -30.47,
+      "change_pct": -0.41
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
       "group": "US",
-      "price": 25017.28,
-      "change": 131.54,
-      "change_pct": 0.53
+      "price": 24745.98,
+      "change": -269.21,
+      "change_pct": -1.08
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
       "group": "US",
-      "price": 49799.83,
-      "change": 204.16,
-      "change_pct": 0.41
+      "price": 49781.23,
+      "change": -19.58,
+      "change_pct": -0.04
     },
     {
       "name": "Russell 2000",
       "symbol": "^RUT",
       "group": "US",
-      "price": 2695.66,
-      "change": 8.45,
-      "change_pct": 0.31
+      "price": 2676.87,
+      "change": -19.31,
+      "change_pct": -0.72
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
       "group": "Asia",
-      "price": 61489.32,
-      "change": 79.71,
-      "change_pct": 0.13
+      "price": 60411.23,
+      "change": -636.29,
+      "change_pct": -1.04
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
       "group": "Asia",
-      "price": 22325.65,
-      "change": 110.85,
-      "change_pct": 0.5
+      "price": 22534.33,
+      "change": 303.65,
+      "change_pct": 1.37
     },
     {
       "name": "KOSPI",
       "symbol": "^KS11",
       "group": "Asia",
-      "price": 5200.93,
-      "change": -81.06,
-      "change_pct": -1.53
+      "price": 5219.27,
+      "change": 52.06,
+      "change_pct": 1.01
     },
     {
       "name": "TAIEX",
       "symbol": "^TWII",
       "group": "Asia",
-      "price": 39288.92,
-      "change": -269.71,
-      "change_pct": -0.68
+      "price": 37920.85,
+      "change": -750.64,
+      "change_pct": -1.94
     }
   ],
-  "story_count": 47,
-  "bucket_count": 10
+  "story_count": 46,
+  "bucket_count": 12
 }
