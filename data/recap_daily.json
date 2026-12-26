@@ -1,48 +1,30 @@
 {
-  "generated_at": "2026-12-25T02:06:33+00:00",
+  "generated_at": "2026-12-26T02:00:47+00:00",
   "mode": "daily",
-  "for_date": "2026-12-25",
-  "headline": "S&P 500 Eyes Back-to-Back Gains as Trade Truce Extends",
-  "summary": "Wall Street pushes higher following the extension of the US-China trade truce. Tokyo inflation breaches 3%, cementing expectations for upcoming BOJ rate hikes. Meanwhile, SpaceX positions itself as a dominant chip buyer with massive projected Nvidia orders.",
+  "for_date": "2026-12-26",
+  "headline": "Markets Shift as Oil Drops and AI Chip Supply Constraints Mount",
+  "summary": "WTI crude fell sharply as immediate military action against Iran was ruled out, while Asian stocks mixed on chip restriction skepticism. Semiconductor equipment suppliers are finalizing 2028-2029 POs amidst expanding foundry demand.",
   "sections": [
     {
       "label": "China / Tariffs / Geopolitics",
       "bullets": [
         {
-          "lead": "US-China trade truce extended for six months.",
+          "lead": "US chip law warnings emerge globally.",
           "segments": [
             {
-              "text": "The administration confirmed the extension while navigating complex semiconductor export control legislation.",
+              "text": "China warned of global economic chaos over the US chip law as semiconductor trade tensions persist.",
               "sources": [
                 {
-                  "title": "미·중 관세 휴전 6개월 연장…반도체 수출통제법이 새 변수",
-                  "link": "https://n.news.naver.com/mnews/article/011/0004696550?sid=102",
+                  "title": "미중 무역휴전 연장에도 반도체 충돌…트럼프 서명 방침에 中 반격 경고",
+                  "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372908",
                   "source": "Naver 뉴스 · 반도체",
                   "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
                 },
                 {
-                  "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "Wall Street equities advanced and the dollar dipped as the trade developments reduced immediate friction.",
-              "sources": [
-                {
-                  "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
-                  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                },
-                {
-                  "title": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends",
-                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                  "title": "China warns of global economic chaos over US chip law",
+                  "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+                  "source": "BBC Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -50,16 +32,16 @@
           ]
         },
         {
-          "lead": "Rare-earth equities retreat after trade extension.",
+          "lead": "Asian markets react to trade posture.",
           "segments": [
             {
-              "text": "Alternative supply chain plays pulled back following the broader trade truce announcement.",
+              "text": "Asian stocks mixed as Trump expressed skepticism on chip restrictions while maintaining export controls.",
               "sources": [
                 {
-                  "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
-                  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                  "title": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions",
+                  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -69,46 +51,23 @@
       ]
     },
     {
-      "label": "Fed / Rates / Macro",
+      "label": "Energy / Commodities",
       "bullets": [
         {
-          "lead": "Tokyo inflation exceeds three percent threshold.",
+          "lead": "Crude prices fall on Iran stance.",
           "segments": [
             {
-              "text": "Core inflation in Japan's capital hit a year-and-a-half high, reinforcing the case for further BOJ rate increases.",
+              "text": "Oil prices dropped after Trump ruled out immediate military action against Iran, averting near-term supply shocks.",
               "sources": [
                 {
-                  "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-                  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                },
-                {
-                  "title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
-                  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGRwTlpBbkdLaXNxaWFWT0RYM2xROE12RzVZQUg2UzdRNUhhVmhIU0hjRERxT0F5VDI2X2YyMG1Hei1pVGVHN1ZiS0tva1RUTUtZTGVSWjBBaXYtcW5kaWpKOGhBSjF1V0N2SnVGTzdTbGZTb083SV9Tc0p6cm4tZHhLMndNRm10ajhhTUVabWhUaDZwSTZsek1qNEw1ZEpUdk9UdjBqM0hhdlFmWk9CbjBB?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Treasury yields decline on mixed wholesale pricing data.",
-          "segments": [
-            {
-              "text": "US sovereign yields dropped across the curve as traders parse inflation clues affecting the Federal Reserve path.",
-              "sources": [
-                {
-                  "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
-                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+                  "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
+                  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
                   "source": "WSJ Markets",
                   "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
                 },
                 {
-                  "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+                  "title": "The Global Oil Shock That Wasn’t",
+                  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd21zMHZ6V1YyeUZHMjFPU1o2RTdkZ0FZd2I3LUU0ajRpdWR2SmdjR3l5X3VIYkJ0d3Y4cGdKMzRTWk9rajdsM0kzMWJVejZZNU5EOEV5Y2NfVHZ5LWk4VHlDTm9hYlNzcW5MdVhCUlI4cFQ4eGFYbTlMUThjSDJuOTd2NmhJWGhYVGZN?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
@@ -123,36 +82,17 @@
       "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "SpaceX emerges as a massive Nvidia chip buyer.",
+          "lead": "Equipment suppliers lock in orders.",
           "segments": [
             {
-              "text": "Projections show purchases reaching 250 billion dollars next year, establishing the firm as a top-tier client.",
-              "sources": [
+              "text": "Leading semiconductor equipment suppliers including AMAT, ASML, LRCX, TEL, and KLA are finalizing 2028 and discussing 2029 POs.",
+              "sources": [],
+              "x_mentions": [
                 {
-                  "title": "스페이스X, 내년 엔비디아 칩 2500억 달러 구매 전망…최대 고객 부상",
-                  "link": "https://n.news.naver.com/mnews/article/011/0004696548?sid=101",
-                  "source": "Naver 뉴스 · 반도체",
-                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                  "handle": "@jukan05",
+                  "url": "https://x.com/jukan05/status/2117796874392609013"
                 }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Taiwan foundry utilization rates remain elevated.",
-          "segments": [
-            {
-              "text": "Major foundries like TSMC and UMC continue to push pricing higher as utilization holds above ninety percent.",
-              "sources": [
-                {
-                  "title": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
-                  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUJyX2xHVU9OUGxKSVhIU282ckFkVGJZQnU5cFNrZDIxVXFYY0VjRVB4SWl1eVNRMHFXZDk0MjJ1ZXozUkFGbFBqYzdXdFVQcXVES0dOc1VHLWJqdE4xUTc0clR2TUd0V2FEN1ZRZ1VOd05hWmN4YzBHeGZYcXdEMWtwZjM5NmMwbG1pd3BB?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
+              ]
             }
           ]
         }
@@ -162,50 +102,16 @@
       "label": "Memory (DRAM/HBM/NAND)",
       "bullets": [
         {
-          "lead": "SK Hynix drives massive capital into AI funds.",
+          "lead": "Memory crunch reshapes phone market.",
           "segments": [
             {
-              "text": "The memory maker committed 10 billion dollars toward next-generation semiconductor initiatives.",
+              "text": "The 2026 review highlights how ongoing memory supply crunches continue to reshape the smartphone component market.",
               "sources": [
                 {
-                  "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자",
-                  "link": "https://n.news.naver.com/mnews/article/011/0004696549?sid=101",
-                  "source": "Naver 뉴스 · 반도체",
-                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            },
-            {
-              "text": "Surging HBM demand prompts local supply chain diversification for essential probe cards.",
-              "sources": [
-                {
-                  "title": "SK Hynix seeks Korean probe card suppliers as HBM demand surges",
-                  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR05fTzh6dkFWcktWT2ZhWkxsSWFNb2trbjREbXd4VnJ6S2gtVGNfVThSTXRJVXc3Z1dSSUVIOFBLeFhEMmRHdXlvTVdEZ0piOXF0bEJ6M0tjZEdVdTd2MVJ0eTRQNHE4clBvd0UzeXVza0ZHRjZYRFc0RDZvVzRtYlNpekcwc0tQa2g1blA1ZHc?oc=5",
+                  "title": "2026 review: How memory crunch is reshaping the phone market",
+                  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjBDMWhOQjliZVdQTzAyZmtHUENpNW14LTBlRHZLNk1UUmF3MXJKd2pSUl9pSTlYcFVaODl4TnE1N0w1WTZDcDVjRGhqNy1FUWtnczhFTm5YbnlMSFBMTWFrQzVlZ0xlNHYtM1A1YzN5cHRLcmswZVpJUV9MdmdLV2FJOFFRUF9WaWhBYVpB?oc=5",
                   "source": "DigiTimes",
                   "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Software / Internet / Platforms",
-      "bullets": [
-        {
-          "lead": "Google increases capital allocation toward custom silicon.",
-          "segments": [
-            {
-              "text": "The tech giant bets heavily on internal chips to protect margins as search revenue faces mounting pressure.",
-              "sources": [
-                {
-                  "title": "Google Bets Big on Chips With Search Revenue Under Pressure",
-                  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPREtjZWZVQmliNVRSbTRBaWlLUHFtYWhqRnZJQWlZUW9OLVBDNTRhdjdMUzllZXJvOFF3MUY0VnpLWUhNNURWa1R0bGpNQTdBWlVFbE05Z1BVNnl5Z1NRSENGaGhyX2xOaUlESGp0ZFZsQmFUVmgwRlRFM3FtS0JTRldKSDZDODVsNU9yVDZvM1AtSW1PRWM5NmtrSEpBRmN6UVZ0azZCaENSV2oxLVZwajVB?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -217,25 +123,12 @@
   ],
   "watchlist": [
     {
-      "name": "Nvidia",
-      "note": "Monitor massive hardware commitments from emerging aerospace hyperscalers.",
-      "sources": [
-        {
-          "title": "스페이스X, 내년 엔비디아 칩 2500억 달러 구매 전망…최대 고객 부상",
-          "link": "https://n.news.naver.com/mnews/article/011/0004696548?sid=101",
-          "source": "Naver 뉴스 · 반도체",
-          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
       "name": "TSMC",
-      "note": "Track high fab utilization rates and pricing power across advanced nodes.",
+      "note": "Monitor foundry lead expansion and advanced node capacity constraints as rivals scale AI chip production.",
       "sources": [
         {
-          "title": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUJyX2xHVU9OUGxKSVhIU282ckFkVGJZQnU5cFNrZDIxVXFYY0VjRVB4SWl1eVNRMHFXZDk0MjJ1ZXozUkFGbFBqYzdXdFVQcXVES0dOc1VHLWJqdE4xUTc0clR2TUd0V2FEN1ZRZ1VOd05hWmN4YzBHeGZYcXdEMWtwZjM5NmMwbG1pd3BB?oc=5",
+          "title": "TSMC widens foundry lead as AI boom lifts rivals",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWnJnNnI3MHlyaFNPeGdhYjdscmVpd1dUUjBZek1qdG9wYnRSeThhSzdEZndtT2hqMjUwdTM1ZUw3YUpyMGZMUjkzaTNCbTNUb2pyUjhPeGlhNFpFWVRSZ1pTWC01QTZDNWZ2OWg5WEowMExJX0J2YTJrZlYwdFJTUGVfMkRSQlJoM2c?oc=5",
           "source": "DigiTimes",
           "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
         }
@@ -243,23 +136,15 @@
       "x_mentions": []
     },
     {
-      "name": "SK Hynix",
-      "note": "Watch supply chain execution on surge pricing and HBM probe card procurement.",
-      "sources": [
+      "name": "AMAT",
+      "note": "Track equipment order intake and 2028-2029 contract finalization progress.",
+      "sources": [],
+      "x_mentions": [
         {
-          "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자",
-          "link": "https://n.news.naver.com/mnews/article/011/0004696549?sid=101",
-          "source": "Naver 뉴스 · 반도체",
-          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
-        },
-        {
-          "title": "SK Hynix seeks Korean probe card suppliers as HBM demand surges",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR05fTzh6dkFWcktWT2ZhWkxsSWFNb2trbjREbXd4VnJ6S2gtVGNfVThSTXRJVXc3Z1dSSUVIOFBLeFhEMmRHdXlvTVdEZ0piOXF0bEJ6M0tjZEdVdTd2MVJ0eTRQNHE4clBvd0UzeXVza0ZHRjZYRFc0RDZvVzRtYlNpekcwc0tQa2g1blA1ZHc?oc=5",
-          "source": "DigiTimes",
-          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
         }
-      ],
-      "x_mentions": []
+      ]
     }
   ],
   "x_themes": [
@@ -363,9 +248,9 @@
       "name": "Nikkei 225",
       "symbol": "^N225",
       "group": "Asia",
-      "price": 60428.93,
-      "change": -293.18,
-      "change_pct": -0.48
+      "price": 60245.04,
+      "change": -477.07,
+      "change_pct": -0.79
     },
     {
       "name": "Hang Seng",
@@ -392,6 +277,6 @@
       "change_pct": 1.85
     }
   ],
-  "story_count": 54,
-  "bucket_count": 14
+  "story_count": 30,
+  "bucket_count": 11
 }

@@ -1,85 +1,66 @@
 {
-  "generated_at": "2026-12-19T00:59:48+00:00",
+  "generated_at": "2026-12-26T02:00:59+00:00",
   "mode": "weekly",
-  "for_week_start": "2026-12-13",
-  "for_week_ending": "2026-12-19",
+  "for_week_start": "2026-12-20",
+  "for_week_ending": "2026-12-26",
   "days_covered": 7,
-  "headline": "Anthropic Crosses $2T as Micron Surges and Rate Hike Anxieties Hit Yields",
-  "summary": "Equities swung between tech-led rallies and oil-driven rate anxieties as Anthropic surged past a $2T market cap within a month of its IPO. Micron reported explosive earnings growth driven by soaring AI memory demand, while commerce officials faced congressional scrutiny over export controls. Meanwhile, central banks remained in focus as the BOJ prepared for additional rate hikes and Treasury yields reacted to changing macroeconomic data.",
+  "headline": "Markets Shift as Oil Drops and AI Chip Export Curbs Tighten",
+  "summary": "Wall Street navigated a volatile week driven by stricter US semiconductor export curbs, shifting Middle East tensions, and fluctuating crude prices. S&P 500 and Nasdaq faced headwinds from new trade restrictions and hardware supply constraints, though Alphabet and Meta showed resilience. Meanwhile, macroeconomic focus remained tight on incoming inflation data and Federal Reserve policy paths amid ongoing geopolitical negotiations.",
   "themes": [
     {
       "label": "US Semis / AI Chips",
-      "narrative": "AI chip and semiconductor supply chains faced intense scrutiny over capacity constraints and regulatory hurdles. Officials navigated congressional inquiries regarding chip shipments while leading memory providers posted explosive earnings.",
+      "narrative": "New chip export restrictions targeted Taiwan and advanced AI server trade, increasing hardware bottlenecks. Semiconductor equipment suppliers finalized forward purchase orders as foundry demand expanded.",
       "movers": [
-        "Micron",
         "Nvidia",
-        "Anthropic"
-      ],
-      "sources": []
-    },
-    {
-      "label": "Fed / Rates / Macro",
-      "narrative": "Treasury yield curves flattened and shifted as traders braced for potential monetary policy tightening. Rising crude oil prices reignited rate hike anxieties across global markets ahead of incoming policy decisions.",
-      "movers": [
-        "BOJ",
-        "Fed",
-        "Treasury"
+        "Alphabet",
+        "Meta"
       ],
       "sources": []
     },
     {
       "label": "China / Tariffs / Geopolitics",
-      "narrative": "Trade agreements, judicial blocks, and Middle East tanker risks weighed on market sentiment. Semiconductor equipment suppliers continued locking down long-term purchase orders amidst shifting trade policies.",
+      "narrative": "Geopolitical tensions centered on Middle East tanker attacks and fluctuating crude prices, which initially spiked oil before dropping when immediate military action was ruled out. The US-China trade truce extension provided some relief to broader market sentiment.",
       "movers": [
-        "SMIC",
-        "Regional Supply Chains"
+        "WTI Crude",
+        "US Senate"
       ],
       "sources": []
     },
     {
-      "label": "Earnings / Guidance",
-      "narrative": "Explosive earnings growth from memory sector leaders highlighted surging structural demand for AI infrastructure. Corporate guidance remained heavily dependent on forward-looking HBM and advanced packaging allocations.",
+      "label": "Fed / Rates / Macro",
+      "narrative": "Sticky inflation data in Tokyo and domestic indicators kept the focus firmly on central bank policy trajectories. Markets weighed upcoming PCE releases and stubborn price pressures against potential rate cut paths.",
       "movers": [
-        "Micron"
-      ],
-      "sources": []
-    },
-    {
-      "label": "Trump 2.0 / US Policy",
-      "narrative": "The White House confirmed white-list permissions for major tech platforms to sign federal AI accords. Concurrently, administration officials faced heavy congressional oversight concerning export controls and shipment restrictions.",
-      "movers": [
-        "Amazon",
-        "Microsoft",
-        "Howard Lutnick"
+        "Federal Reserve",
+        "Bank of Japan"
       ],
       "sources": []
     },
     {
       "label": "Software / Internet / Platforms",
-      "narrative": "Global software outages disrupted transport and platform services early in the week. Major platform providers navigated evolving regulatory frameworks as cloud infrastructure spending remained robust.",
+      "narrative": "Platform valuations were influenced by European tech tax disputes and ongoing AI efficiency updates. Large-cap tech showed divergence as regulatory hurdles and hardware limits tested software business models.",
       "movers": [
-        "Amazon",
-        "Microsoft"
+        "Alphabet",
+        "Meta"
       ],
       "sources": []
     }
   ],
   "watchlist": [
     {
-      "name": "Micron",
-      "note": "Monitor follow-through demand for HBM and upcoming memory pricing trends."
-    },
-    {
       "name": "Nvidia",
-      "note": "Track regulatory developments following recent congressional hearings on chip shipments."
+      "note": "Monitor upcoming order fulfillments and impact from strict export controls."
     },
     {
-      "name": "Anthropic",
-      "note": "Observe valuation stability and post-IPO trading volume past the $2T threshold."
+      "name": "WTI Crude",
+      "note": "Watch for further Middle East developments affecting tanker routes and supply."
     },
     {
-      "name": "BOJ",
-      "note": "Watch for incoming policy rate decisions and commentary on Japanese inflation."
+      "name": "Federal Reserve",
+      "note": "Track upcoming PCE inflation prints for rate path clues."
+    },
+    {
+      "name": "Taiwan Semiconductor",
+      "note": "Assess foundry capacity utilization under new US semiconductor legislation."
     }
   ],
   "x_themes": [

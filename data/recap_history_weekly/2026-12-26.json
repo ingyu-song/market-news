@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-12-26T02:00:59+00:00",
+  "mode": "weekly",
+  "for_week_start": "2026-12-20",
+  "for_week_ending": "2026-12-26",
+  "days_covered": 7,
+  "headline": "Markets Shift as Oil Drops and AI Chip Export Curbs Tighten",
+  "summary": "Wall Street navigated a volatile week driven by stricter US semiconductor export curbs, shifting Middle East tensions, and fluctuating crude prices. S&P 500 and Nasdaq faced headwinds from new trade restrictions and hardware supply constraints, though Alphabet and Meta showed resilience. Meanwhile, macroeconomic focus remained tight on incoming inflation data and Federal Reserve policy paths amid ongoing geopolitical negotiations.",
+  "themes": [
+    {
+      "label": "US Semis / AI Chips",
+      "narrative": "New chip export restrictions targeted Taiwan and advanced AI server trade, increasing hardware bottlenecks. Semiconductor equipment suppliers finalized forward purchase orders as foundry demand expanded.",
+      "movers": [
+        "Nvidia",
+        "Alphabet",
+        "Meta"
+      ],
+      "sources": []
+    },
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "narrative": "Geopolitical tensions centered on Middle East tanker attacks and fluctuating crude prices, which initially spiked oil before dropping when immediate military action was ruled out. The US-China trade truce extension provided some relief to broader market sentiment.",
+      "movers": [
+        "WTI Crude",
+        "US Senate"
+      ],
+      "sources": []
+    },
+    {
+      "label": "Fed / Rates / Macro",
+      "narrative": "Sticky inflation data in Tokyo and domestic indicators kept the focus firmly on central bank policy trajectories. Markets weighed upcoming PCE releases and stubborn price pressures against potential rate cut paths.",
+      "movers": [
+        "Federal Reserve",
+        "Bank of Japan"
+      ],
+      "sources": []
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "narrative": "Platform valuations were influenced by European tech tax disputes and ongoing AI efficiency updates. Large-cap tech showed divergence as regulatory hurdles and hardware limits tested software business models.",
+      "movers": [
+        "Alphabet",
+        "Meta"
+      ],
+      "sources": []
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "note": "Monitor upcoming order fulfillments and impact from strict export controls."
+    },
+    {
+      "name": "WTI Crude",
+      "note": "Watch for further Middle East developments affecting tanker routes and supply."
+    },
+    {
+      "name": "Federal Reserve",
+      "note": "Track upcoming PCE inflation prints for rate path clues."
+    },
+    {
+      "name": "Taiwan Semiconductor",
+      "note": "Assess foundry capacity utilization under new US semiconductor legislation."
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ]
+}
