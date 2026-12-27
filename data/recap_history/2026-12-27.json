@@ -1,0 +1,380 @@
+{
+  "generated_at": "2026-12-27T01:09:06+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-27",
+  "headline": "SK Hynix Initiates HBM4E Production as Memory Rivalry Intensifies",
+  "summary": "DOW and NASDAQ shift on macro data while memory makers accelerate HBM4E production schedules. SK Hynix launches early 7th-generation HBM4E manufacturing to secure high-end AI demand. Meanwhile, corporate cybersecurity breaches and tech supply chain adjustments dominate market chatter.",
+  "sections": [
+    {
+      "label": "Memory (DRAM/HBM/NAND)",
+      "bullets": [
+        {
+          "lead": "SK Hynix initiates early 7th-generation HBM4E production.",
+          "segments": [
+            {
+              "text": "SK Hynix moves ahead of competitors by starting HBM4E chip production to capture growing big tech demand.",
+              "sources": [
+                {
+                  "title": "SK하이닉스, HBM4E 조기 양산…빅테크 수요 대응",
+                  "link": "https://n.news.naver.com/mnews/article/293/0000095429?sid=101",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                },
+                {
+                  "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+                  "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Samsung and SK Hynix eye Southeast Asian expansions.",
+          "segments": [
+            {
+              "text": "Both memory giants look toward Southeast Asia to free up domestic capacity for high-end memory lines.",
+              "sources": [
+                {
+                  "title": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
+                  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW01Z25XODRzRER2SHhkam82X29pVVhNc2h0TlFxYzhUbHhSUktyd1dCM3hsTWNsZk1JZ0dQaVdkNnRpMWwyUk5HVFRTX3U3VEJEMlF0aV9oZmdVazUtbmZpSEV5OHZuQ202ZWljZWFkVmkyZWVFaDlzd0pGYlYwd3VnSnhGOGwwUjMxdGxQYjg4UmMz?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "Korean steel exports show robust North American growth.",
+          "segments": [
+            {
+              "text": "Despite 50% tariff hurdles, Korean steel shipments to North America surge 57% amid changing trade dynamics.",
+              "sources": [
+                {
+                  "title": "관세 50% 맞고도 북미 57%↑? 한국 철강에 AI가 뭐길래",
+                  "link": "https://www.viva100.com/article/20261227500177",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "China heads for a $300 billion tax record.",
+          "segments": [
+            {
+              "text": "Beijing's rigorous crackdown on wealthy individuals drives the country toward a historic tax revenue milestone.",
+              "sources": [
+                {
+                  "title": "China on course for $300bn tax record after crackdown on wealthy",
+                  "link": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+                  "source": "Financial Times",
+                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Crypto",
+      "bullets": [
+        {
+          "lead": "Coinbase confirms bug exploitation and corporate cash theft.",
+          "segments": [
+            {
+              "text": "Hackers successfully exploited a platform bug to siphon a small amount of corporate cash from Coinbase.",
+              "sources": [
+                {
+                  "title": "Coinbase says hackers exploited bug to steal corporate cash",
+                  "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "Coinbase says hackers exploited bug to steal corporate cash",
+                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Coinbase Hit as Hackers Take ‘Small Amount’ of Corporate Cash",
+                  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZSS2VKQzBtQndRc2ZnR3QzWnFyQ0lHNFAxV3gzcW9hZlF1LXJCMEx6UEgzSTJhYWJXLWZBSXR5YklhMnYtUEpEM00tWWZKdjRaakg1SkFIQ0xsOFQ4RTU5UnZuTDUwWUhkSnVBTl9ZMzhBTGdpWU9yUVA4UF9iNlU1NzNWdkVHVlhjRUd4ejkydUtBSlIxUHJqd0w3bzVmX2pjRXlFZG1HbDNDTTFr?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Coinbase Confirms Hack of Corporate Funds",
+                  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUVkbmo0aDVYeUhBRFRFbVVaMmhmdWJQa0xYQlVQQnNxR3VIN0pRSXF3czFyWVpkSlkxR2E1T1RKNXRvY2x0ZHBxd3ZUekFkWmN4cnAwN0xZT0lmV2E4NzF1T2VacGlpUW44Q3NMNGRRWFo1cVlVM1B3TUtmYkY4VEEwN296Zw?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "North Korean hackers leverage American AI tools.",
+          "segments": [
+            {
+              "text": "State-sponsored threat actors utilize US AI systems to forge faces, steal files, and compromise cryptocurrency.",
+              "sources": [
+                {
+                  "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+                  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "Amazon engages in talks with Meta and OpenAI.",
+          "segments": [
+            {
+              "text": "Amazon holds discussions regarding agent access with leading artificial intelligence developers Meta and OpenAI.",
+              "sources": [
+                {
+                  "title": "Amazon in Talks With Meta, OpenAI on Agent Access, Report Says",
+                  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGFHVDd1TlR5NlhJNUJ0OGpWOGNEZUpjM0lsWGpGZ3EzZUVrZlloQnRZdlRPcDA5ZmJWTUp0N1QxUUIydTJXVGFjZkNjdU5SeHF6Vk9vRmd0bTB6VnZ3RmRUcFJMS2NQLUJrRzJjQnBzT1pDVHdoX1J4NkJfMk84WkRXbExRUFliZGVpMjJ0YlBiTmJk?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Starlink maintains dominance in satellite internet.",
+          "segments": [
+            {
+              "text": "Amazon falls further behind Starlink as the low-earth orbit satellite internet race accelerates.",
+              "sources": [
+                {
+                  "title": "Amazon falls further behind Starlink in satellite internet race",
+                  "link": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+                  "source": "Financial Times",
+                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "SK Hynix",
+      "note": "Monitor execution speed and customer adoption rates for early HBM4E mass production.",
+      "sources": [
+        {
+          "title": "SK하이닉스, HBM4E 조기 양산…빅테크 수요 대응",
+          "link": "https://n.news.naver.com/mnews/article/293/0000095429?sid=101",
+          "source": "Naver 뉴스 · 반도체",
+          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+        },
+        {
+          "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+          "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Coinbase",
+      "note": "Track security audit results and the full financial impact following the corporate cash hack.",
+      "sources": [
+        {
+          "title": "Coinbase says hackers exploited bug to steal corporate cash",
+          "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+        },
+        {
+          "title": "Coinbase Confirms Hack of Corporate Funds",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUVkbmo0aDVYeUhBRFRFbVVaMmhmdWJQa0xYQlVQQnNxR3VIN0pRSXF3czFyWVpkSlkxR2E1T1RKNXRvY2x0ZHBxd3ZUekFkWmN4cnAwN0xZT0lmV2E4NzF1T2VacGlpUW44Q3NMNGRRWFo1cVlVM1B3TUtmYkY4VEEwN296Zw?oc=5",
+          "source": "The Information",
+          "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Amazon",
+      "note": "Evaluate agent access partnership announcements and satellite broadband metrics.",
+      "sources": [
+        {
+          "title": "Amazon in Talks With Meta, OpenAI on Agent Access, Report Says",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGFHVDd1TlR5NlhJNUJ0OGpWOGNEZUpjM0lsWGpGZ3EzZUVrZlloQnRZdlRPcDA5ZmJWTUp0N1QxUUIydTJXVGFjZkNjdU5SeHF6Vk9vRmd0bTB6VnZ3RmRUcFJMS2NQLUJrRzJjQnBzT1pDVHdoX1J4NkJfMk84WkRXbExRUFliZGVpMjJ0YlBiTmJk?oc=5",
+          "source": "The Information",
+          "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+        },
+        {
+          "title": "Amazon falls further behind Starlink in satellite internet race",
+          "link": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 7430.93,
+      "change": 52.79,
+      "change_pct": 0.72
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 25187.15,
+      "change": 157.36,
+      "change_pct": 0.63
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 50539.15,
+      "change": 439.91,
+      "change_pct": 0.88
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2701.4,
+      "change": 12.67,
+      "change_pct": 0.47
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 60245.04,
+      "change": -477.07,
+      "change_pct": -0.79
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 22697.41,
+      "change": 103.92,
+      "change_pct": 0.46
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5246.43,
+      "change": 19.11,
+      "change_pct": 0.37
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 38040.02,
+      "change": 690.35,
+      "change_pct": 1.85
+    }
+  ],
+  "story_count": 33,
+  "bucket_count": 11
+}
