@@ -1,0 +1,425 @@
+{
+  "generated_at": "2026-12-28T01:55:54+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-28",
+  "headline": "Futures Dip as Trump Allows China Chip Bill to Pass; SK Hynix Starts HBM4E",
+  "summary": "U.S. stock futures dipped as President Trump allowed the China AI chip access bill to become law without his signature. Meanwhile, SK Hynix initiated production of HBM4E chips amid intensifying competition with Samsung, and oil prices fell following statements on Mideast military action.",
+  "sections": [
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "<b>Trump allows China chip access bill to become law.</b>",
+          "segments": [
+            {
+              "text": "U.S. stock futures dipped as President Trump permitted the legislation curbing China's chip access to pass without a formal signature.",
+              "sources": [
+                {
+                  "title": "트럼프, AI 반도체 수출통제 강화법 서명 방침 철회…거부권 없이 법률...",
+                  "link": "https://www.aitimes.kr/news/articleView.html?idxno=43446",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                },
+                {
+                  "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+                  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Trump drops pledge to sign chip export bill but lets it become law",
+                  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGFWTDl0eVlKeDB6WjdjcUY5Y3lmWmNxenhxcEM5blNuY3pNWlc2U21NcTI4TG1fbTFwQlFxZ2JxMmZnRzB4eWM0YWFSRmtiSGJkeGRnWFBhanpjbTdVLWhUNklMTFNLSlQyTWVQQ3A1V2puRFQtbklsb2I4UXJpVWYyNnc1NVhXR0R2RWl3?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                },
+                {
+                  "title": "U.S. stock futures dip as Trump lets China AI chip bill become law",
+                  "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "<b>Oil prices slip on Mideast developments.</b>",
+          "segments": [
+            {
+              "text": "Crude oil fell following reports ruling out immediate military action against Iran, though broader geopolitical risks remain under close assessment by investors.",
+              "sources": [
+                {
+                  "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
+                  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Memory (DRAM/HBM/NAND)",
+      "bullets": [
+        {
+          "lead": "<b>SK Hynix kicks off HBM4E production lines.</b>",
+          "segments": [
+            {
+              "text": "SK Hynix officially commenced production for its advanced HBM4E memory chips as rivalry with Samsung continues to heat up in the high-bandwidth sector.",
+              "sources": [
+                {
+                  "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+                  "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+                  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "<b>TSV-free memory stacking developed in Japan.</b>",
+          "segments": [
+            {
+              "text": "Japanese researchers unveiled a new TSV-free memory stacking technique aimed at cutting overall production costs for next-generation AI chips.",
+              "sources": [
+                {
+                  "title": "Japanese researchers develop TSV-free memory stacking to cut AI chip costs",
+                  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSVZwYl8wSmplMVJDTUNfWldkdG1aR2JvX2lCQmJYWmJyVGhyX0d6V3B1MUlHWUxzdi1EOFhoZ2RuNHo2UTNteGdWNmpTbC1ramw2VWpVMFd4aHQtSVZ4UFFpNFJ4S21YOThjMXpDaFFmdjhsbFFOTTZKU2VLdXF3ZVczOXBjbDUxNjh6NGtmTlY?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "<b>Equipment suppliers lock in 2028-2029 orders.</b>",
+          "segments": [
+            {
+              "text": "Leading semiconductor equipment vendors are actively finalizing supply contracts and discussing purchase orders out to 2029 driven by robust foundry demand.",
+              "sources": [
+                {
+                  "title": "Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC",
+                  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3pVLW03LWhMeW9Ra0h5azNNX1lXUEc0ZlpONzYzSWhrUTBRemRfeUlTS25oU1hFVFU1Slp3dnBUQVVNSG1hV0IwZlVSTHBYRmRwT2RFdDFpOFMtQkV2RVdoMnJWeGZJWXFrbGMtRGlfcWt5bXBNWDhjYTRjbWZGc3l3REQ1UVRnUG1mQ21VUGU?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": [
+                {
+                  "handle": "@jukan05",
+                  "url": "https://x.com/jukan05/status/2117796874392609013"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lead": "<b>Nvidia expands Singapore infrastructure footprint.</b>",
+          "segments": [
+            {
+              "text": "Nvidia is expanding its Singapore office presence as part of an ongoing operational shift toward hardware leasing models.",
+              "sources": [
+                {
+                  "title": "Nvidia expands Singapore office as it shifts to hardware leasing",
+                  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSXVtWEVOVUswdVNXYzhtZi1iT25zWXdpUGcxT1NjdWNaWldXeHk1cXFxSHBPY3dVOHNaTWY2a0czU0h6V0x5dE12clJWbzlDdUpBU0U3SXdFNUxpT2I3MEtlUjFmZkpfWVlmSTU0VXpIVjRWU285SWlNLW1Mc0thVzdlMEs5bzRKcFhPNEd6VEpJQ012QWItUg?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "<b>Google restricts Gemini from breaking encryption.</b>",
+          "segments": [
+            {
+              "text": "Google rolled out new platform safeguards specifically barring Gemini models from helping users break cryptography or bypass encryption mechanisms.",
+              "sources": [
+                {
+                  "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Google Bars Gemini From Helping Break Encryption",
+                  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUpXU0E5NmhoOUpBVzFCdWhBM1hsbHQ5Y0ppMGxibE5aQ1hkV1VWdno4WGdRVDRkRkNYQW55WlZmWkl5b05UVWx1bkJLc3VYYmZkT1BDT3pYNV85NGtmT0FxTk12MmFlWnRrOFlwNGdaQktoemFyMkNhYlNMeGgyN2ZXRFFVcFozeUV4bA?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "<b>Streaming platforms reshuffle content catalogs.</b>",
+          "segments": [
+            {
+              "text": "Major streaming services including Netflix announced high-profile show cancellations ahead of upcoming quarterly content adjustments.",
+              "sources": [
+                {
+                  "title": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+                  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaEdPeEZsck9xTnVRVF9YZUUyNjNvZmpFVFdsOE9PbXEzc19qTWptUEVhT1J3VmRDdWM2RnJaazJNQVZfQzBfTS0zSmo5S2k2N183Q25teXlBTEV4QmZRUWgyVkxrTHpKU0ZQU1FQRkZ5dmktTzFJeVdFMm5CWUVydGR2ZHR6X293VWU5b2d2aGZQd2ZmNFVfU0hnWTFtWjlQSmRmdTRRWjYxUWJiQzBYdnc3TkZCaHhHRW44QXZnYm9KdEhyMS1HN0tBVFktcXU1RnZSbkFLLTN4ejRkYkVPMUpmWjhyYmZnUHNXc1FDVQ?oc=5",
+                  "source": "Forbes Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Crypto",
+      "bullets": [
+        {
+          "lead": "<b>Coinbase reports security bug exploited by hackers.</b>",
+          "segments": [
+            {
+              "text": "Coinbase confirmed that external hackers successfully exploited an application bug to steal corporate cash reserves.",
+              "sources": [
+                {
+                  "title": "Coinbase says hackers exploited bug to steal corporate cash",
+                  "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "SK Hynix",
+      "note": "Monitor HBM4E production timelines and pricing pressure against Samsung.",
+      "sources": [
+        {
+          "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+          "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+        },
+        {
+          "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Nvidia",
+      "note": "Track hardware leasing shifts and Asian supply chain constraints.",
+      "sources": [
+        {
+          "title": "Nvidia expands Singapore office as it shifts to hardware leasing",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSXVtWEVOVUswdVNXYzhtZi1iT25zWXdpUGcxT1NjdWNaWldXeHk1cXFxSHBPY3dVOHNaTWY2a0czU0h6V0x5dE12clJWbzlDdUpBU0U3SXdFNUxpT2I3MEtlUjFmZkpfWVlmSTU0VXpIVjRWU285SWlNLW1Mc0thVzdlMEs5bzRKcFhPNEd6VEpJQ012QWItUg?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Equipment Suppliers",
+      "note": "Watch AMAT, ASML, and LRCX for finalized 2028-2029 purchase order momentum.",
+      "sources": [
+        {
+          "title": "Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3pVLW03LWhMeW9Ra0h5azNNX1lXUEc0ZlpONzYzSWhrUTBRemRfeUlTS25oU1hFVFU1Slp3dnBUQVVNSG1hV0IwZlVSTHBYRmRwT2RFdDFpOFMtQkV2RVdoMnJWeGZJWXFrbGMtRGlfcWt5bXBNWDhjYTRjbWZGc3l3REQ1UVRnUG1mQ21VUGU?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+        }
+      ],
+      "x_mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "name": "Crude Oil",
+      "note": "Track Mideast geopolitical headlines and potential supply reactions.",
+      "sources": [
+        {
+          "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 7430.93,
+      "change": 52.79,
+      "change_pct": 0.72
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 25187.15,
+      "change": 157.36,
+      "change_pct": 0.63
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 50539.15,
+      "change": 439.91,
+      "change_pct": 0.88
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2701.4,
+      "change": 12.67,
+      "change_pct": 0.47
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 59925.02,
+      "change": -355.08,
+      "change_pct": -0.59
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 22567.57,
+      "change": -129.84,
+      "change_pct": -0.57
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5161.49,
+      "change": -100.57,
+      "change_pct": -1.91
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 37222.68,
+      "change": -855.7,
+      "change_pct": -2.25
+    }
+  ],
+  "story_count": 49,
+  "bucket_count": 10
+}
