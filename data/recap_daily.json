@@ -1,39 +1,46 @@
 {
-  "generated_at": "2026-12-29T04:06:39+00:00",
+  "generated_at": "2026-12-30T02:22:58+00:00",
   "mode": "daily",
-  "for_date": "2026-12-29",
-  "headline": "Gold Rises As Fed Minutes Approach; Oil Steadies Amid Middle East Tension",
-  "summary": "Gold prices ticked up as the dollar rally paused and market attention turned toward upcoming Fed minutes. Meanwhile, oil steadied with U.S.-Iran deadlock and continuing attacks on shipping lanes remaining in focus.",
+  "for_date": "2026-12-30",
+  "headline": "Equities Fall on AI Code Breach and Yield Pressures",
+  "summary": "U.S. stocks retreated as rising Treasury yields and surging AI security concerns dampened sentiment. Meanwhile, global markets weighed geopolitical tensions surrounding recent U.S. strikes and trade updates.",
   "sections": [
     {
-      "label": "China / Tariffs / Geopolitics",
+      "label": "Software / Internet / Platforms",
       "bullets": [
         {
-          "lead": "Trump targets Federal Reserve as dangerous enemy.",
+          "lead": "Google confirms hackers stole Gemini model code.",
           "segments": [
             {
-              "text": "Donald Trump labeled the Federal Reserve as the most dangerous enemy of the U.S. while reiterating calls for aggressive interest rate cuts.",
+              "text": "The company reported a major data breach involving the theft of source code for two advanced Gemini AI models.",
               "sources": [
                 {
-                  "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-                  "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-                  "source": "CNBC Finance",
-                  "favicon": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "TikTok settlement funds routed through Commerce Department.",
-          "segments": [
-            {
-              "text": "A 300 million dollar TikTok settlement payment was routed through the Commerce Department to help fund various Trump administration projects.",
-              "sources": [
+                  "title": "Google says cutting-edge AI code stolen in Christmas hack",
+                  "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+                  "source": "BBC Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+                },
                 {
-                  "title": "$300 million TikTok Settlement Payment Routed Through Commerce Department to Fund Trump Projects",
-                  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVVdIXzdxTDF1b1Nqd3JWWmF2NENNd3lpTVkyV2Z4eHlUQklDVnFuTGY0aWhFTVo1T25ubUZzdDJLSEU1MFNzdXFMRHV2VmJPX1YzS1MtbzF3cFNZQXFMdnphcjFrQUM1YkdCemk1MndSUFJYUzlDdW85VVNvdGFGaGtoZXBaUUdmTC1BUGpfWlNLYVAzWnpQS0k0dTFEdHBRX2hzQURQZnR3R21ULTJGZF9FbkdRSkRsTlhpOGFITjA3WFU?oc=5",
+                  "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Google says hacker stole code of two Gemini AI models in data breach",
+                  "link": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "Google says hacker stole code of two Gemini AI models in data breach",
+                  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "Hackers Steal Code from Google’s Gemini Models",
+                  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0pMVGtkMkt0YUU3NmUzNXhaM2hjd29VanpNdWdFOWVLWVlHMTlQLVZpRkhnQzd6bzl6SnZhUGxJWm1UNC1feFlVUDhSOU5yYzV0UGdWeWF1RXN5MHUySWdFeEFRaGtlT2s5cElLQ2JleFd6V25kOUhJMjUwOENzX1VVa0wtMElX?oc=5",
                   "source": "The Information",
                   "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
                 }
@@ -43,16 +50,16 @@
           ]
         },
         {
-          "lead": "China Mobile operates Moore Threads data center.",
+          "lead": "FBI launches investigation into state-of-the-art AI model theft.",
           "segments": [
             {
-              "text": "China Mobile Beijing announced that its new AI data center powered by Moore Threads chips has reached full operational load in its first month.",
+              "text": "Federal authorities are actively probing the holiday breach to determine the full scope of proprietary code accessed.",
               "sources": [
                 {
-                  "title": "China Mobile Beijing's Moore Threads-powered AI data center reaches full load in its first month of operation",
-                  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHFOd0NSaXFKMDk5VlNBODh5M2tGSUphaGdMLVZld3J4cmdRZG82N0pIckNVeWhack9UTkVEaW01dldDanFLdEhRbTRIZkhBSERvdFMtMm1fWWdkVFpnaTFLZ2ljOERDT3FXUEo3dUM0SXhYMWxZbGhLbUdtX2xxeU1nbkIybWYxZHNURXFzMERpaVpmM3dJODdfN0g?oc=5",
-                  "source": "DigiTimes",
-                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                  "title": "FBI investigates theft of Google’s state of the art AI model",
+                  "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+                  "source": "Financial Times",
+                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -65,16 +72,50 @@
       "label": "Fed / Rates / Macro",
       "bullets": [
         {
-          "lead": "Gold rises as market awaits Fed minutes.",
+          "lead": "Equities end lower amid rising Treasury yields.",
           "segments": [
             {
-              "text": "Spot gold climbed higher as the broader dollar rally paused, with traders shifting their focus to the release of the latest Federal Reserve meeting minutes.",
+              "text": "Stock futures remained muted and Wall Street closed down as investors awaited upcoming Federal Reserve meeting minutes.",
               "sources": [
                 {
-                  "title": "Gold Rises; Market Attention Turns to Fed Minutes",
-                  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjB5NUwtdDNtSWNhZWZMOG9YU0t2cDBXbDVtWlpUVERpeEp2M2ZLOG1RZVkzdWNlYVpOWXFaeXFuTHpRbFRzT282VEs1QmpiM05ialYwSU04R2ZqaExyZVZOT1lzV2FwZzBXVW82QmphRnhQakpmRDFvLVI0VWJEWHlORlg5QXM3OWRIdWJXYUNyRGh0LUZRWC1VS0lLTDBmRlNOU25KeWU?oc=5",
+                  "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+                  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzRVLXp4b0QzR3hfUHlKR2ZDZGFBV1BhbF9vblRjbDF3NHhSZl9TY1oyWUYtQVFLZUlPN3ZCOXRfN0dXX3AtWkkzV0lSWjVRTXFHU1pUQzB2Q3ZmNy1tNm9wOFhlNFU5bi1IcG1VOXJLWm5hMmJHVEo0aS02d3BZSmJ6cl9jZUcySWNQX2xfU1g0WU9sZ2xtU1dZMDhjdHhJX1otdQ?oc=5",
                   "source": "WSJ Markets",
                   "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "Equities end lower as AI worries, rising yields stir caution",
+                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                },
+                {
+                  "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+                  "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "bullets": [
+        {
+          "lead": "China's economic support to Cuba faces scrutiny.",
+          "segments": [
+            {
+              "text": "Recent U.S. military strikes have escalated tensions, raising questions regarding Beijing's ongoing financial backing for the island.",
+              "sources": [
+                {
+                  "title": "China’s Economic Support to Cuba Faces Test After US Strikes",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2NWRnEzLXFDYVpFbE5xTEh5a01MZU5xcDNvNmVIMV9aLW96eHluMWlRZVJ0NVU2RDZZbExyd29meElnSjQ5MHUyaUtKQkdkZHVmelljZkZuTVRHRDBrT0s0bTREWXY5SEFRbFE1by10TnlIM0txa29KRWYtVXB1UVE0clBiTEFZSDlaOWhqalJhSlBTRzdUVkhmcFBPb3FjSXJkUDZTOHhyVmRRSjlYSw?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -82,62 +123,16 @@
           ]
         },
         {
-          "lead": "Specialist construction bankruptcies surge.",
+          "lead": "Megaspeed becomes conduit for Nvidia chips to China.",
           "segments": [
             {
-              "text": "South Korea's specialist construction sector faces severe distress with nearly 3,000 firms forced out of the market as local employment and productivity metrics deteriorate.",
+              "text": "Regulatory scrutiny highlights how specific supply routes continue moving advanced processors into restricted markets.",
               "sources": [
                 {
-                  "title": "벼랑 끝 전문건설, 3000곳 시장 퇴출 ···고용·생산성마저 악화",
-                  "link": "https://www.koscaj.com/news/articleView.html?idxno=328251",
-                  "source": "Naver 뉴스 · 반도체",
-                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "US Semis / AI Chips",
-      "bullets": [
-        {
-          "lead": "Singapore charges Megaspeed in chip diversion scandal.",
-          "segments": [
-            {
-              "text": "Singapore authorities officially charged Megaspeed over the alleged illegal smuggling and transfer of servers equipped with restricted Nvidia AI chips.",
-              "sources": [
-                {
-                  "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
-                  "link": "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-nvidia-chip-smuggling-5105701",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-                },
-                {
-                  "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-                  "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+                  "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+                  "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
                   "source": "NYT Business",
                   "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
-                },
-                {
-                  "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-                  "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-                  "source": "The Guardian Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
-                },
-                {
-                  "title": "Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips",
-                  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVV9QMUg2WFBGbXpEX3dIQUtjR0NOY0RNdUhNS05BM3BXM2hBVGxrQ3EteS13bWZ0aHd2Nk9qc0RtR2g2ck9mTHY0aHVJZVNZYmlEZWVxMjZPSkQ5cjFLYl9DS2M3dFJ4RHl1TG15NjlBdEZJUml5R3pvcVBFOE5sTGEwaDB4MzhBbkstV2ZmYU9RMHhvcHdXV19Pa0pDcy1vRlNkS3pDRHpCZw?oc=5",
-                  "source": "The Information",
-                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
-                },
-                {
-                  "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-                  "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-                  "source": "BBC Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -147,34 +142,27 @@
       ]
     },
     {
-      "label": "Energy / Commodities",
+      "label": "Memory (DRAM/HBM/NAND)",
       "bullets": [
         {
-          "lead": "Oil steadies amid ongoing U.S.-Iran deadlock.",
+          "lead": "Soaring memory demand spurs global capacity expansion.",
           "segments": [
             {
-              "text": "Crude benchmarks steadied as ongoing geopolitical deadlock and persistent attacks on shipping vessels in the region kept supply concerns elevated.",
+              "text": "Component manufacturers are aggressively scaling production to keep pace with prolonged infrastructure shortages.",
               "sources": [
                 {
-                  "title": "Oil Steadies With US-Iran Deadlock and Attacks on Ships in Focus",
-                  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONkdNaURmRktGQVVBQnlJUTY5b3MySDY1WkhtZnBXTzItUUp1R19RRHV0bXNfVnN5alRXTDIyc0NYSV9pMk91VXUyQVZaRXRZalZHVmk4alVLR0J0U0FUMjN4NEE5bFl3MFM0MmNUZDFqRGNCVkdCZEpaMkR1Qm5EX2JXOG8yMWdxbnd2bTJoVmdrVFhiTUE5VnY2ckUxZw?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                },
-                {
-                  "title": "Oil Rises Amid Diminished Prospects of U.S.-Iran Talks to End Conflict",
-                  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUWhjRTF5YmZkc0hUWC1SUWNEU3hqb0NsVzIzT1RGZzhYcFlrcmJYZHVrOEI1Z3JsSjU0alRhS29pYkVZVmNIVlpOMWhueEEyRDBRVkc3cDY5QWJFdUxSTEdfMFhQckN4dWdjUUZia1l4aXhWV3JBUjFOOGlYQU1wVG12UkpiVVlxUWhqbkQtRWY1Sy15RDg4TV9VaGZDbVFKU3Z6UnZhYTFCWE5aRXl0cTE2Q2ppNXV5TWVKeGFxY3pMbmli?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
-                },
-                {
-                  "title": "Oil edges up as Hormuz attacks stoke supply concern",
-                  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                  "title": "2026 review: Soaring memory demand spurs global capacity expansions",
+                  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ3NnM25JNmNXbG5vVDI5cG1RblZnNzF4aGEzS0E4Q2ZCdWl1MzlGLUxYcWpETm42NUNJR3A0UjU5d1BoRHFld09aQ1lWYzVLaGJ4Qk9xanRacVRoRlp5TkJSUWFsd3dCcS02d2puQTYzX1lWQkhZREJkNGZMQzlBY0ZYUjh3WmZZVUxEeUhrOA?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
-              "x_mentions": []
+              "x_mentions": [
+                {
+                  "handle": "@jukan05",
+                  "url": "https://x.com/jukan05/status/2117796874392609013"
+                }
+              ]
             }
           ]
         }
@@ -183,37 +171,24 @@
   ],
   "watchlist": [
     {
-      "name": "Fed",
-      "note": "Watch upcoming minutes for clues on policy path.",
+      "name": "Google",
+      "note": "Monitor fallout from the Gemini code breach and subsequent security audits.",
       "sources": [
         {
-          "title": "Gold Rises; Market Attention Turns to Fed Minutes",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjB5NUwtdDNtSWNhZWZMOG9YU0t2cDBXbDVtWlpUVERpeEp2M2ZLOG1RZVkzdWNlYVpOWXFaeXFuTHpRbFRzT282VEs1QmpiM05ialYwSU04R2ZqaExyZVZOT1lzV2FwZzBXVW82QmphRnhQakpmRDFvLVI0VWJEWHlORlg5QXM3OWRIdWJXYUNyRGh0LUZRWC1VS0lLTDBmRlNOU25KeWU?oc=5",
-          "source": "WSJ Markets",
-          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
-      "name": "Nvidia",
-      "note": "Monitor fallout from Singapore chip diversion charges.",
-      "sources": [
-        {
-          "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
-          "link": "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-nvidia-chip-smuggling-5105701",
-          "source": "Investing.com",
-          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
         },
         {
-          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-          "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
-          "source": "NYT Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+          "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
         },
         {
-          "title": "Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVV9QMUg2WFBGbXpEX3dIQUtjR0NOY0RNdUhNS05BM3BXM2hBVGxrQ3EteS13bWZ0aHd2Nk9qc0RtR2g2ck9mTHY0aHVJZVNZYmlEZWVxMjZPSkQ5cjFLYl9DS2M3dFJ4RHl1TG15NjlBdEZJUml5R3pvcVBFOE5sTGEwaDB4MzhBbkstV2ZmYU9RMHhvcHdXV19Pa0pDcy1vRlNkS3pDRHpCZw?oc=5",
+          "title": "Hackers Steal Code from Google’s Gemini Models",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0pMVGtkMkt0YUU3NmUzNXhaM2hjd29VanpNdWdFOWVLWVlHMTlQLVZpRkhnQzd6bzl6SnZhUGxJWm1UNC1feFlVUDhSOU5yYzV0UGdWeWF1RXN5MHUySWdFeEFRaGtlT2s5cElLQ2JleFd6V25kOUhJMjUwOENzX1VVa0wtMElX?oc=5",
           "source": "The Information",
           "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
         }
@@ -221,20 +196,33 @@
       "x_mentions": []
     },
     {
-      "name": "BYD",
-      "note": "Track in-house supply chain execution in European expansion.",
+      "name": "Fed",
+      "note": "Watch for incoming rate trajectory signals in upcoming FOMC meeting minutes.",
       "sources": [
         {
-          "title": "[중국 특징주] BYD 1만달러 전기차 비밀 '수직계열화' 유럽 공략",
-          "link": "https://www.newspim.com/news/view/20261229000636",
-          "source": "Naver 뉴스 · 반도체",
-          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+          "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzRVLXp4b0QzR3hfUHlKR2ZDZGFBV1BhbF9vblRjbDF3NHhSZl9TY1oyWUYtQVFLZUlPN3ZCOXRfN0dXX3AtWkkzV0lSWjVRTXFHU1pUQzB2Q3ZmNy1tNm9wOFhlNFU5bi1IcG1VOXJLWm5hMmJHVEo0aS02d3BZSmJ6cl9jZUcySWNQX2xfU1g0WU9sZ2xtU1dZMDhjdHhJX1otdQ?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
         },
         {
-          "title": "BYD’s Europe Expansion Puts Its In-House EV Playbook to the Test",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWpsTDIzaFJKLUhDS2g2Vl9vRjRZV293MGh1TUFETjA4Y19qNHROYUFKUVZhNE5Fa1R4YUJza3kyYk04VFBJOGRsMWU0aVFCdzcyeW9mVnlDbnRSZVItcUVFRFZkNGV6bVh3bFpGSjlUbVd4TVdkTFdENUp5VkRQNjZYbTdOWkp6SlRrbzA4b29UeDdjeVMxWFg4dk5LSDhReGtXSDRjSjNkWnB6NDFnWnljZVFrUQ?oc=5",
-          "source": "Bloomberg (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+          "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Nvidia",
+      "note": "Track export channel audits and restrictions regarding alternative shipping routes to China.",
+      "sources": [
+        {
+          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+          "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+          "source": "NYT Business",
+          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
         }
       ],
       "x_mentions": []
@@ -309,67 +297,67 @@
       "name": "S&P 500",
       "symbol": "^GSPC",
       "group": "US",
-      "price": 7418.97,
-      "change": -11.96,
-      "change_pct": -0.16
+      "price": 7393.4,
+      "change": -25.82,
+      "change_pct": -0.35
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
       "group": "US",
-      "price": 25090.63,
-      "change": -96.52,
-      "change_pct": -0.38
+      "price": 24936.33,
+      "change": -147.61,
+      "change_pct": -0.59
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
       "group": "US",
-      "price": 50481.92,
-      "change": -57.23,
-      "change_pct": -0.11
+      "price": 50455.94,
+      "change": -26.31,
+      "change_pct": -0.05
     },
     {
       "name": "Russell 2000",
       "symbol": "^RUT",
       "group": "US",
-      "price": 2692.19,
-      "change": -9.2,
-      "change_pct": -0.34
+      "price": 2686.33,
+      "change": -6.18,
+      "change_pct": -0.23
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
       "group": "Asia",
-      "price": 60467.48,
-      "change": 457.3,
-      "change_pct": 0.76
+      "price": 61065.07,
+      "change": 357.35,
+      "change_pct": 0.59
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
       "group": "Asia",
-      "price": 22616.46,
-      "change": 232.91,
-      "change_pct": 1.04
+      "price": 22578.76,
+      "change": 82.67,
+      "change_pct": 0.37
     },
     {
       "name": "KOSPI",
       "symbol": "^KS11",
       "group": "Asia",
-      "price": 5226.49,
-      "change": 89.97,
-      "change_pct": 1.75
+      "price": 5160.26,
+      "change": -64.99,
+      "change_pct": -1.24
     },
     {
       "name": "TAIEX",
       "symbol": "^TWII",
       "group": "Asia",
-      "price": 38675.82,
-      "change": 764.34,
-      "change_pct": 2.02
+      "price": 38596.24,
+      "change": -193.86,
+      "change_pct": -0.5
     }
   ],
-  "story_count": 46,
+  "story_count": 54,
   "bucket_count": 11
 }
