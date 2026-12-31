@@ -1,46 +1,125 @@
 {
-  "generated_at": "2026-12-30T02:22:58+00:00",
+  "generated_at": "2026-12-31T02:06:38+00:00",
   "mode": "daily",
-  "for_date": "2026-12-30",
-  "headline": "Equities Fall on AI Code Breach and Yield Pressures",
-  "summary": "U.S. stocks retreated as rising Treasury yields and surging AI security concerns dampened sentiment. Meanwhile, global markets weighed geopolitical tensions surrounding recent U.S. strikes and trade updates.",
+  "for_date": "2026-12-31",
+  "headline": "Fed Minutes Spark Rate Hike Fears; Oil Bounces on Mideast Supply Risks",
+  "summary": "Asian stocks slipped and U.S. yields pressed toward 25-year peaks following hawkish Fed minutes showing a strong lean toward further rate increases. Meanwhile, oil prices rebounded on renewed Mideast supply anxieties and inventory focus.",
   "sections": [
     {
-      "label": "Software / Internet / Platforms",
+      "label": "Fed / Rates / Macro",
       "bullets": [
         {
-          "lead": "Google confirms hackers stole Gemini model code.",
+          "lead": "Fed December meeting minutes reveal a strong lean toward additional rate hikes.",
           "segments": [
             {
-              "text": "The company reported a major data breach involving the theft of source code for two advanced Gemini AI models.",
+              "text": "The U.S. benchmark yield is set to end the year near 25-year peaks as policymakers maintain heightened concern over inflation.",
               "sources": [
                 {
-                  "title": "Google says cutting-edge AI code stolen in Christmas hack",
-                  "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-                  "source": "BBC Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
-                },
-                {
-                  "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
-                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+                  "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+                  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 },
                 {
-                  "title": "Google says hacker stole code of two Gemini AI models in data breach",
-                  "link": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
-                  "source": "Investing.com",
-                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-                },
-                {
-                  "title": "Google says hacker stole code of two Gemini AI models in data breach",
-                  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+                  "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
                   "source": "Reuters Business (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            },
+            {
+              "text": "Asian stocks and Canadian yields dropped sharply following the release of the hawkish minutes, triggering a broad move into bonds.",
+              "sources": [
+                {
+                  "title": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+                  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 },
                 {
-                  "title": "Hackers Steal Code from Google’s Gemini Models",
-                  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0pMVGtkMkt0YUU3NmUzNXhaM2hjd29VanpNdWdFOWVLWVlHMTlQLVZpRkhnQzd6bzl6SnZhUGxJWm1UNC1feFlVUDhSOU5yYzV0UGdWeWF1RXN5MHUySWdFeEFRaGtlT2s5cElLQ2JleFd6V25kOUhJMjUwOENzX1VVa0wtMElX?oc=5",
+                  "title": "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds",
+                  "link": "https://www.investing.com/news/stock-market-news/canadian-yields-drop-as-hawkish-fed-minutes-equity-losses-spur-move-to-bonds-5108047",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Gold prices dropped as the hawkish Fed stance boosted expectations for rate tightening.",
+          "segments": [
+            {
+              "text": "Precious metals retreated as the stronger lean toward rate increases strengthened the dollar and bond yields.",
+              "sources": [
+                {
+                  "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+                  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Energy / Commodities",
+      "bullets": [
+        {
+          "lead": "Oil prices bounced back on fresh worries over U.S. strikes and Mideast ship attacks.",
+          "segments": [
+            {
+              "text": "Crude steadied as traders weighed ongoing regional conflicts against longer-term surplus projections for 2027.",
+              "sources": [
+                {
+                  "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGV0anEtWWtjM0llQjBVQmYzNHR2SXI5eURocU9OYThrbk01c01BVFRzaV9nN2d2ckZtd2p2QzNVNnJxNGVVR3ppUHpTeUFaRGpYcW5Cd09NRlh2X2dJc3g2WXYxaE5EZzd3RzZraEFxWklzNDdaTFJwak9zT2ctOUVWRDc3UlYycnEzYXQ1a2hvb2p5RlMzcmlKMWZuYmViT3Raenh2dnpnQTJuTzlVTDVoMV8?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmlxSlB2TVRMSTdvWTZMTUhubS1JclVHSWFjYmFZZHZPaHg0R0VnSjFxR2gzcU9IcnNyUmRLeG9wVXA5MkE1dkc5X0hubHBVa1NrbHlJWWpPUm1rTXlOR3AxWW9EWThZd3A2bXRvaUlUUXY5NDFiMGxJaUQyRE04aGhpZE9rcjhTdTNqeXJzSVdtZlhfU3lQOS1PQUxiTm9JN28xVFZ2MldWMGQyOVItQ2NVTE0?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "Oracle secured up to $16 billion in financing to fund OpenAI chip purchases.",
+          "segments": [
+            {
+              "text": "Broadcom reportedly agreed to lend Oracle up to $15.7 billion to support massive infrastructure scaling for OpenAI Jalapeño chips.",
+              "sources": [
+                {
+                  "title": "Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips",
+                  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHVfZXMxLTZsb3lXcHBOR0pZR0ZfVm5kSVVRcEZxYjNIU2Q4Vl85a0RjXzlocExMeGlNUDJDUWRqbXY5MzFUR3JjYkVwTElZQk5rcUlndE1Ud0trQXp2YWRQRnEwa29uT3M5MXVpM3AwR3FSZEFvVWtFNXZ6ZmJnb2t0WGVmQ0tlSWM0UDBxU1VTbkU?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                },
+                {
+                  "title": "Oracle Borrows Up to $16B for OpenAI’s Jalapeño Chips & Intel CEO Eyes a CPU Startup Deal — TITV [Video]",
+                  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VUENyMHE1bE8wM0lfV2Y1a0NVOXR0QXZPc3RELU5uZXo0Zjd4QTVfbGdpS2pQNXVXSHh3aXN0UFRod1hXN2IycVFsMzRSTG4xNVlz?oc=5",
                   "source": "The Information",
                   "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
                 }
@@ -50,50 +129,22 @@
           ]
         },
         {
-          "lead": "FBI launches investigation into state-of-the-art AI model theft.",
+          "lead": "Microsoft AI chief issued warnings regarding rogue AI development and medical breakthroughs.",
           "segments": [
             {
-              "text": "Federal authorities are actively probing the holiday breach to determine the full scope of proprietary code accessed.",
+              "text": "Executives predicted major AI safety incidents alongside significant medical advancements expected by 2027.",
               "sources": [
                 {
-                  "title": "FBI investigates theft of Google’s state of the art AI model",
-                  "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
-                  "source": "Financial Times",
-                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Fed / Rates / Macro",
-      "bullets": [
-        {
-          "lead": "Equities end lower amid rising Treasury yields.",
-          "segments": [
-            {
-              "text": "Stock futures remained muted and Wall Street closed down as investors awaited upcoming Federal Reserve meeting minutes.",
-              "sources": [
-                {
-                  "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
-                  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzRVLXp4b0QzR3hfUHlKR2ZDZGFBV1BhbF9vblRjbDF3NHhSZl9TY1oyWUYtQVFLZUlPN3ZCOXRfN0dXX3AtWkkzV0lSWjVRTXFHU1pUQzB2Q3ZmNy1tNm9wOFhlNFU5bi1IcG1VOXJLWm5hMmJHVEo0aS02d3BZSmJ6cl9jZUcySWNQX2xfU1g0WU9sZ2xtU1dZMDhjdHhJX1otdQ?oc=5",
-                  "source": "WSJ Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
-                },
-                {
-                  "title": "Equities end lower as AI worries, rising yields stir caution",
-                  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                },
-                {
-                  "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-                  "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+                  "title": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027",
+                  "link": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-warns-of-rogue-ai-risk-predicts-medical-advances-in-2027-5108408",
                   "source": "Investing.com",
                   "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+                  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -103,36 +154,19 @@
       ]
     },
     {
-      "label": "China / Tariffs / Geopolitics",
+      "label": "AI Infrastructure / Hyperscaler Capex",
       "bullets": [
         {
-          "lead": "China's economic support to Cuba faces scrutiny.",
+          "lead": "NRG Energy finalized a multi-billion dollar Texas plant deal for AI hyperscalers.",
           "segments": [
             {
-              "text": "Recent U.S. military strikes have escalated tensions, raising questions regarding Beijing's ongoing financial backing for the island.",
+              "text": "The energy provider will construct a $3.2 billion facility backed by a 15-year AI hyperscaler agreement.",
               "sources": [
                 {
-                  "title": "China’s Economic Support to Cuba Faces Test After US Strikes",
-                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2NWRnEzLXFDYVpFbE5xTEh5a01MZU5xcDNvNmVIMV9aLW96eHluMWlRZVJ0NVU2RDZZbExyd29meElnSjQ5MHUyaUtKQkdkZHVmelljZkZuTVRHRDBrT0s0bTREWXY5SEFRbFE1by10TnlIM0txa29KRWYtVXB1UVE0clBiTEFZSDlaOWhqalJhSlBTRzdUVkhmcFBPb3FjSXJkUDZTOHhyVmRRSjlYSw?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Megaspeed becomes conduit for Nvidia chips to China.",
-          "segments": [
-            {
-              "text": "Regulatory scrutiny highlights how specific supply routes continue moving advanced processors into restricted markets.",
-              "sources": [
-                {
-                  "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-                  "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-                  "source": "NYT Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                  "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
+                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHdaOHpmUElXU2Uzc1lOeEdHWEVmRnZpYk16YjhnbEdMcmZzd1kwT05VMTZPbkZyS1NpVjhYbEVqUkxMOEZvV2FXcDlvTGxReF9SUEdKa0pUUHZyUXZoM2hDcXNGU0djNWhzdXFSNk8xZ2RMbG9DbzQxam9tTE80T3hTaDRrRDNycHJTYjJoUGd2di1ybHhwVVQ3VENBWWRIZUhsLVlvOEFnUmdVTHc?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -142,27 +176,22 @@
       ]
     },
     {
-      "label": "Memory (DRAM/HBM/NAND)",
+      "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "Soaring memory demand spurs global capacity expansion.",
+          "lead": "Semiconductor packaging leaders expand capacity to meet heavy high-end compute demand.",
           "segments": [
             {
-              "text": "Component manufacturers are aggressively scaling production to keep pace with prolonged infrastructure shortages.",
+              "text": "TSMC will lead high-end compute chip packaging in 2027 while ASE and Amkor scale their manufacturing footprints.",
               "sources": [
                 {
-                  "title": "2026 review: Soaring memory demand spurs global capacity expansions",
-                  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ3NnM25JNmNXbG5vVDI5cG1RblZnNzF4aGEzS0E4Q2ZCdWl1MzlGLUxYcWpETm42NUNJR3A0UjU5d1BoRHFld09aQ1lWYzVLaGJ4Qk9xanRacVRoRlp5TkJSUWFsd3dCcS02d2puQTYzX1lWQkhZREJkNGZMQzlBY0ZYUjh3WmZZVUxEeUhrOA?oc=5",
+                  "title": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
+                  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wQ05UYzhxVUhBcXluLVlWSHY5MlhsMFFHZUV0TzhaYWpBQ3ZBcFR1SXlyMWJ6Uml5aGNkREJLMWg0VlRSeUV5OEhiSkFSMGZuRUpWSjZvbDM3ZnIzdlM2ZEc0Wm9NQndodUhZ?oc=5",
                   "source": "DigiTimes",
                   "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
-              "x_mentions": [
-                {
-                  "handle": "@jukan05",
-                  "url": "https://x.com/jukan05/status/2117796874392609013"
-                }
-              ]
+              "x_mentions": []
             }
           ]
         }
@@ -171,24 +200,25 @@
   ],
   "watchlist": [
     {
-      "name": "Google",
-      "note": "Monitor fallout from the Gemini code breach and subsequent security audits.",
+      "name": "Fed",
+      "note": "Monitor upcoming speeches and macro data for confirmation of aggressive rate trajectories.",
       "sources": [
         {
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
-        },
+          "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Oracle",
+      "note": "Track debt utilization for OpenAI infrastructure buildout and upcoming hyperscaler commitments.",
+      "sources": [
         {
-          "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-          "source": "Bloomberg (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-        },
-        {
-          "title": "Hackers Steal Code from Google’s Gemini Models",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0pMVGtkMkt0YUU3NmUzNXhaM2hjd29VanpNdWdFOWVLWVlHMTlQLVZpRkhnQzd6bzl6SnZhUGxJWm1UNC1feFlVUDhSOU5yYzV0UGdWeWF1RXN5MHUySWdFeEFRaGtlT2s5cElLQ2JleFd6V25kOUhJMjUwOENzX1VVa0wtMElX?oc=5",
+          "title": "Oracle Borrows Up to $16B for OpenAI’s Jalapeño Chips & Intel CEO Eyes a CPU Startup Deal — TITV [Video]",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VUENyMHE1bE8wM0lfV2Y1a0NVOXR0QXZPc3RELU5uZXo0Zjd4QTVfbGdpS2pQNXVXSHh3aXN0UFRod1hXN2IycVFsMzRSTG4xNVlz?oc=5",
           "source": "The Information",
           "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
         }
@@ -196,33 +226,20 @@
       "x_mentions": []
     },
     {
-      "name": "Fed",
-      "note": "Watch for incoming rate trajectory signals in upcoming FOMC meeting minutes.",
+      "name": "Crude Oil",
+      "note": "Watch Mideast shipping lanes and inventory reports for near-term price direction.",
       "sources": [
         {
-          "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzRVLXp4b0QzR3hfUHlKR2ZDZGFBV1BhbF9vblRjbDF3NHhSZl9TY1oyWUYtQVFLZUlPN3ZCOXRfN0dXX3AtWkkzV0lSWjVRTXFHU1pUQzB2Q3ZmNy1tNm9wOFhlNFU5bi1IcG1VOXJLWm5hMmJHVEo0aS02d3BZSmJ6cl9jZUcySWNQX2xfU1g0WU9sZ2xtU1dZMDhjdHhJX1otdQ?oc=5",
+          "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGV0anEtWWtjM0llQjBVQmYzNHR2SXI5eURocU9OYThrbk01c01BVFRzaV9nN2d2ckZtd2p2QzNVNnJxNGVVR3ppUHpTeUFaRGpYcW5Cd09NRlh2X2dJc3g2WXYxaE5EZzd3RzZraEFxWklzNDdaTFJwak9zT2ctOUVWRDc3UlYycnEzYXQ1a2hvb2p5RlMzcmlKMWZuYmViT3Raenh2dnpnQTJuTzlVTDVoMV8?oc=5",
           "source": "WSJ Markets",
           "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
         },
         {
-          "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-          "source": "Investing.com",
-          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
-        }
-      ],
-      "x_mentions": []
-    },
-    {
-      "name": "Nvidia",
-      "note": "Track export channel audits and restrictions regarding alternative shipping routes to China.",
-      "sources": [
-        {
-          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-          "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-          "source": "NYT Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+          "title": "Oil Steadies With Mideast Ship Attacks and Stockpiles in Focus",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMENIbXRqMlpVMTZOSTFHbnMwX2JzNk9VY3IyRmRtRzNBYjRJdEhwTXRTTDFpcUtWZHdtRUZMNE01Z2V5T1RscFd2ei1HdEVKOVJFX0t5aklURUVXM3pPcG5FV1FpSWNlV1NqeGxCbXBSSURXWTE0UmlzeDJ0QnlOV2tETGFYdDR0Z1A3S1g4ci1JNl9oOUppVDJqZmxuQQ?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
         }
       ],
       "x_mentions": []
@@ -297,67 +314,67 @@
       "name": "S&P 500",
       "symbol": "^GSPC",
       "group": "US",
-      "price": 7393.4,
-      "change": -25.82,
-      "change_pct": -0.35
+      "price": 7331.44,
+      "change": -61.94,
+      "change_pct": -0.84
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
       "group": "US",
-      "price": 24936.33,
-      "change": -147.61,
-      "change_pct": -0.59
+      "price": 24729.82,
+      "change": -206.13,
+      "change_pct": -0.83
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
       "group": "US",
-      "price": 50455.94,
-      "change": -26.31,
-      "change_pct": -0.05
+      "price": 49962.51,
+      "change": -491.9,
+      "change_pct": -0.97
     },
     {
       "name": "Russell 2000",
       "symbol": "^RUT",
       "group": "US",
-      "price": 2686.33,
-      "change": -6.18,
-      "change_pct": -0.23
+      "price": 2645.17,
+      "change": -40.93,
+      "change_pct": -1.52
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
       "group": "Asia",
-      "price": 61065.07,
-      "change": 357.35,
-      "change_pct": 0.59
+      "price": 61060.46,
+      "change": 352.74,
+      "change_pct": 0.58
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
       "group": "Asia",
-      "price": 22578.76,
-      "change": 82.67,
-      "change_pct": 0.37
+      "price": 22628.16,
+      "change": -95.65,
+      "change_pct": -0.42
     },
     {
       "name": "KOSPI",
       "symbol": "^KS11",
       "group": "Asia",
-      "price": 5160.26,
-      "change": -64.99,
-      "change_pct": -1.24
+      "price": 5177.8,
+      "change": -47.45,
+      "change_pct": -0.91
     },
     {
       "name": "TAIEX",
       "symbol": "^TWII",
       "group": "Asia",
-      "price": 38596.24,
-      "change": -193.86,
-      "change_pct": -0.5
+      "price": 38680.18,
+      "change": -402.05,
+      "change_pct": -1.03
     }
   ],
-  "story_count": 54,
-  "bucket_count": 11
+  "story_count": 57,
+  "bucket_count": 13
 }

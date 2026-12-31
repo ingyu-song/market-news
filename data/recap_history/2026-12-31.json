@@ -1,0 +1,380 @@
+{
+  "generated_at": "2026-12-31T02:06:38+00:00",
+  "mode": "daily",
+  "for_date": "2026-12-31",
+  "headline": "Fed Minutes Spark Rate Hike Fears; Oil Bounces on Mideast Supply Risks",
+  "summary": "Asian stocks slipped and U.S. yields pressed toward 25-year peaks following hawkish Fed minutes showing a strong lean toward further rate increases. Meanwhile, oil prices rebounded on renewed Mideast supply anxieties and inventory focus.",
+  "sections": [
+    {
+      "label": "Fed / Rates / Macro",
+      "bullets": [
+        {
+          "lead": "Fed December meeting minutes reveal a strong lean toward additional rate hikes.",
+          "segments": [
+            {
+              "text": "The U.S. benchmark yield is set to end the year near 25-year peaks as policymakers maintain heightened concern over inflation.",
+              "sources": [
+                {
+                  "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+                  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            },
+            {
+              "text": "Asian stocks and Canadian yields dropped sharply following the release of the hawkish minutes, triggering a broad move into bonds.",
+              "sources": [
+                {
+                  "title": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+                  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds",
+                  "link": "https://www.investing.com/news/stock-market-news/canadian-yields-drop-as-hawkish-fed-minutes-equity-losses-spur-move-to-bonds-5108047",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Gold prices dropped as the hawkish Fed stance boosted expectations for rate tightening.",
+          "segments": [
+            {
+              "text": "Precious metals retreated as the stronger lean toward rate increases strengthened the dollar and bond yields.",
+              "sources": [
+                {
+                  "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
+                  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+                  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Energy / Commodities",
+      "bullets": [
+        {
+          "lead": "Oil prices bounced back on fresh worries over U.S. strikes and Mideast ship attacks.",
+          "segments": [
+            {
+              "text": "Crude steadied as traders weighed ongoing regional conflicts against longer-term surplus projections for 2027.",
+              "sources": [
+                {
+                  "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGV0anEtWWtjM0llQjBVQmYzNHR2SXI5eURocU9OYThrbk01c01BVFRzaV9nN2d2ckZtd2p2QzNVNnJxNGVVR3ppUHpTeUFaRGpYcW5Cd09NRlh2X2dJc3g2WXYxaE5EZzd3RzZraEFxWklzNDdaTFJwak9zT2ctOUVWRDc3UlYycnEzYXQ1a2hvb2p5RlMzcmlKMWZuYmViT3Raenh2dnpnQTJuTzlVTDVoMV8?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmlxSlB2TVRMSTdvWTZMTUhubS1JclVHSWFjYmFZZHZPaHg0R0VnSjFxR2gzcU9IcnNyUmRLeG9wVXA5MkE1dkc5X0hubHBVa1NrbHlJWWpPUm1rTXlOR3AxWW9EWThZd3A2bXRvaUlUUXY5NDFiMGxJaUQyRE04aGhpZE9rcjhTdTNqeXJzSVdtZlhfU3lQOS1PQUxiTm9JN28xVFZ2MldWMGQyOVItQ2NVTE0?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "bullets": [
+        {
+          "lead": "Oracle secured up to $16 billion in financing to fund OpenAI chip purchases.",
+          "segments": [
+            {
+              "text": "Broadcom reportedly agreed to lend Oracle up to $15.7 billion to support massive infrastructure scaling for OpenAI Jalapeño chips.",
+              "sources": [
+                {
+                  "title": "Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips",
+                  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHVfZXMxLTZsb3lXcHBOR0pZR0ZfVm5kSVVRcEZxYjNIU2Q4Vl85a0RjXzlocExMeGlNUDJDUWRqbXY5MzFUR3JjYkVwTElZQk5rcUlndE1Ud0trQXp2YWRQRnEwa29uT3M5MXVpM3AwR3FSZEFvVWtFNXZ6ZmJnb2t0WGVmQ0tlSWM0UDBxU1VTbkU?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                },
+                {
+                  "title": "Oracle Borrows Up to $16B for OpenAI’s Jalapeño Chips & Intel CEO Eyes a CPU Startup Deal — TITV [Video]",
+                  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VUENyMHE1bE8wM0lfV2Y1a0NVOXR0QXZPc3RELU5uZXo0Zjd4QTVfbGdpS2pQNXVXSHh3aXN0UFRod1hXN2IycVFsMzRSTG4xNVlz?oc=5",
+                  "source": "The Information",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Microsoft AI chief issued warnings regarding rogue AI development and medical breakthroughs.",
+          "segments": [
+            {
+              "text": "Executives predicted major AI safety incidents alongside significant medical advancements expected by 2027.",
+              "sources": [
+                {
+                  "title": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027",
+                  "link": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-warns-of-rogue-ai-risk-predicts-medical-advances-in-2027-5108408",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
+                },
+                {
+                  "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+                  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "AI Infrastructure / Hyperscaler Capex",
+      "bullets": [
+        {
+          "lead": "NRG Energy finalized a multi-billion dollar Texas plant deal for AI hyperscalers.",
+          "segments": [
+            {
+              "text": "The energy provider will construct a $3.2 billion facility backed by a 15-year AI hyperscaler agreement.",
+              "sources": [
+                {
+                  "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
+                  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHdaOHpmUElXU2Uzc1lOeEdHWEVmRnZpYk16YjhnbEdMcmZzd1kwT05VMTZPbkZyS1NpVjhYbEVqUkxMOEZvV2FXcDlvTGxReF9SUEdKa0pUUHZyUXZoM2hDcXNGU0djNWhzdXFSNk8xZ2RMbG9DbzQxam9tTE80T3hTaDRrRDNycHJTYjJoUGd2di1ybHhwVVQ3VENBWWRIZUhsLVlvOEFnUmdVTHc?oc=5",
+                  "source": "Reuters Business (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "bullets": [
+        {
+          "lead": "Semiconductor packaging leaders expand capacity to meet heavy high-end compute demand.",
+          "segments": [
+            {
+              "text": "TSMC will lead high-end compute chip packaging in 2027 while ASE and Amkor scale their manufacturing footprints.",
+              "sources": [
+                {
+                  "title": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
+                  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wQ05UYzhxVUhBcXluLVlWSHY5MlhsMFFHZUV0TzhaYWpBQ3ZBcFR1SXlyMWJ6Uml5aGNkREJLMWg0VlRSeUV5OEhiSkFSMGZuRUpWSjZvbDM3ZnIzdlM2ZEc0Wm9NQndodUhZ?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Fed",
+      "note": "Monitor upcoming speeches and macro data for confirmation of aggressive rate trajectories.",
+      "sources": [
+        {
+          "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+          "source": "Reuters Business (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Oracle",
+      "note": "Track debt utilization for OpenAI infrastructure buildout and upcoming hyperscaler commitments.",
+      "sources": [
+        {
+          "title": "Oracle Borrows Up to $16B for OpenAI’s Jalapeño Chips & Intel CEO Eyes a CPU Startup Deal — TITV [Video]",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VUENyMHE1bE8wM0lfV2Y1a0NVOXR0QXZPc3RELU5uZXo0Zjd4QTVfbGdpS2pQNXVXSHh3aXN0UFRod1hXN2IycVFsMzRSTG4xNVlz?oc=5",
+          "source": "The Information",
+          "favicon": "https://www.google.com/s2/favicons?domain=theinformation.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    },
+    {
+      "name": "Crude Oil",
+      "note": "Watch Mideast shipping lanes and inventory reports for near-term price direction.",
+      "sources": [
+        {
+          "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGV0anEtWWtjM0llQjBVQmYzNHR2SXI5eURocU9OYThrbk01c01BVFRzaV9nN2d2ckZtd2p2QzNVNnJxNGVVR3ppUHpTeUFaRGpYcW5Cd09NRlh2X2dJc3g2WXYxaE5EZzd3RzZraEFxWklzNDdaTFJwak9zT2ctOUVWRDc3UlYycnEzYXQ1a2hvb2p5RlMzcmlKMWZuYmViT3Raenh2dnpnQTJuTzlVTDVoMV8?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+        },
+        {
+          "title": "Oil Steadies With Mideast Ship Attacks and Stockpiles in Focus",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMENIbXRqMlpVMTZOSTFHbnMwX2JzNk9VY3IyRmRtRzNBYjRJdEhwTXRTTDFpcUtWZHdtRUZMNE01Z2V5T1RscFd2ei1HdEVKOVJFX0t5aklURUVXM3pPcG5FV1FpSWNlV1NqeGxCbXBSSURXWTE0UmlzeDJ0QnlOV2tETGFYdDR0Z1A3S1g4ci1JNl9oOUppVDJqZmxuQQ?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+        }
+      ],
+      "x_mentions": []
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ],
+  "x_account_count": 5,
+  "x_generated_at": "2026-11-04T02:57:50+00:00",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "US",
+      "price": 7331.44,
+      "change": -61.94,
+      "change_pct": -0.84
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "group": "US",
+      "price": 24729.82,
+      "change": -206.13,
+      "change_pct": -0.83
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "US",
+      "price": 49962.51,
+      "change": -491.9,
+      "change_pct": -0.97
+    },
+    {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "group": "US",
+      "price": 2645.17,
+      "change": -40.93,
+      "change_pct": -1.52
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "group": "Asia",
+      "price": 61060.46,
+      "change": 352.74,
+      "change_pct": 0.58
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "group": "Asia",
+      "price": 22628.16,
+      "change": -95.65,
+      "change_pct": -0.42
+    },
+    {
+      "name": "KOSPI",
+      "symbol": "^KS11",
+      "group": "Asia",
+      "price": 5177.8,
+      "change": -47.45,
+      "change_pct": -0.91
+    },
+    {
+      "name": "TAIEX",
+      "symbol": "^TWII",
+      "group": "Asia",
+      "price": 38680.18,
+      "change": -402.05,
+      "change_pct": -1.03
+    }
+  ],
+  "story_count": 57,
+  "bucket_count": 13
+}
