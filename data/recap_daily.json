@@ -1,19 +1,43 @@
 {
-  "generated_at": "2027-01-01T02:22:05+00:00",
+  "generated_at": "2027-01-02T02:23:19+00:00",
   "mode": "daily",
-  "for_date": "2027-01-01",
-  "headline": "Oil and Treasuries spike as Trump weighs new Iran strikes and Canadian auto tariffs",
-  "summary": "Crude oil and Treasury yields surged as geopolitical risks intensified with potential Iran strikes and planned 35 percent tariffs on Canadian automotive imports. Markets faced inflation fears and supply chain strains while semiconductor equipment vendors finalized extended delivery orders.",
+  "for_date": "2027-01-02",
+  "headline": "Trump Auto Tariffs Up to 35%; Memory Prices Surge as Equipment Orders Rise",
+  "summary": "Trump escalated trade tensions by raising auto tariffs on Canada to 35%, triggering immediate retaliatory warnings. Meanwhile, memory prices are expected to climb further into 2027 while semiconductor equipment makers lock in strong 2028 orders.",
   "sections": [
     {
       "label": "China / Tariffs / Geopolitics",
       "bullets": [
         {
-          "lead": "Trump moves to impose 35 percent tariffs on Canadian vehicles and parts.",
+          "lead": "Trump raises US auto tariffs on Canada to 35 percent.",
           "segments": [
             {
-              "text": "The proposed trade measure reignites cross-border tensions and targets automotive imports from Canada.",
+              "text": "The new tariff hike immediately reignited trade war fears and prompted warnings of potential Chinese and Canadian retaliatory actions.",
               "sources": [
+                {
+                  "title": "미국 캐나다산 자동차 35% 관세… 중국 보복 예고에 한국 자동차 부품도...",
+                  "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089720",
+                  "source": "Naver 뉴스 · 반도체",
+                  "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
+                },
+                {
+                  "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada",
+                  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5",
+                  "source": "WSJ Markets",
+                  "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
+                },
+                {
+                  "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney",
+                  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
+                  "source": "Bloomberg (via Google News)",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+                },
+                {
+                  "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+                  "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+                  "source": "BBC Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=bbc.com&sz=64"
+                },
                 {
                   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
                   "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
@@ -21,51 +45,10 @@
                   "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
                 },
                 {
-                  "title": "US raises tariff on Canadian autos, intensifying trade war",
-                  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
-                },
-                {
-                  "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-                  "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-                  "source": "Financial Times",
-                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
-                },
-                {
-                  "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
-                  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHF6Z1F3Q2ZhUk1NMHZHa2NPLWZ6RjRSSVdEd3FESmFHZlZOQlg0bTBiTThiYkZ0NTNhOXBROTM4V3ZKc3JhUDFIcnJMVGlZa3p0U0VudjBjWWhUdkxvWXVLLUtXQndRSDlnWjNXWDUyQk9IY0NmaFZmV2dJWGdoOVNPZnJaV2dsRlYwNTB4clc1cGtKbUwwY2dzTnZwcmo3M3FFTVR3?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        },
-        {
-          "lead": "Crude oil jumps as new strikes on Iran are evaluated.",
-          "segments": [
-            {
-              "text": "Oil prices surged over seven percent while Treasury yields climbed amid escalating Middle East military risks.",
-              "sources": [
-                {
-                  "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-                  "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-                  "source": "Financial Times",
-                  "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
-                },
-                {
-                  "title": "Oil Prices Jump As Trump Says He Hasn’t Made Decision On Further Strikes In Iran",
-                  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZU16RnhVSDh6Z1Ric203eXJIM3ZWRVVMcjlmWmo1Y3VESmo5MklSOEpXMTlYblpuMjJlSDVjWmtNMUw3d1Uyc0d5UEdXVWdGVHR2Vk0wMENsV1RCNTF5dS1naW1aYjFBYmhQVTVSalF0cUR1RnVYSXR6ZHNSb2U5Q3g4S2tuMjV2T1M2VF9oajBkbnpBNF9ST29MV19CcUpLam1pcTBKeVV6UXRtQXFLV1d1Z1lzY2kxVUJyZDkzcG14dE5SLWI4Q3Q5R2E?oc=5",
-                  "source": "Forbes Markets",
-                  "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
-                },
-                {
-                  "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
-                  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                  "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+                  "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+                  "source": "The Guardian Business",
+                  "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -75,25 +58,36 @@
       ]
     },
     {
-      "label": "Fed / Rates / Macro",
+      "label": "Memory (DRAM/HBM/NAND)",
       "bullets": [
         {
-          "lead": "Treasury yields and bond markets react to surging energy commodities.",
+          "lead": "Industry expects memory prices to maintain upward momentum.",
           "segments": [
             {
-              "text": "Surging oil and copper prices reignite broader inflation fears across domestic debt markets.",
+              "text": "Memory pricing pressures continue to build across the sector as supply remains tight heading through 2027.",
               "sources": [
                 {
-                  "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
-                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
-                  "source": "Bloomberg (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
-                },
+                  "title": "Xiaomi president says industry expects memory prices to keep rising in 2027",
+                  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0lUQm9oWHlNdjVnZS1sa0tzUEdwYkpxLWE0LWo4WEJ3OUE2OHFnd2RuaVRRSS1fUFFBc1FNVjZYWnZHSW12Rzhxd2FONEpGai14NGZGYTFjVGFWcDZSNFloblFaUE5JZUVzd0NlR3lzaF9aNEJWSGxPTDRSck9SVDBnN0ZvYk15UmpabVVB?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
+                }
+              ],
+              "x_mentions": []
+            }
+          ]
+        },
+        {
+          "lead": "Apple accepts Samsung memory price increases of about 30 percent.",
+          "segments": [
+            {
+              "text": "Sigmaintell data confirms major hardware buyers are absorbing significant component cost adjustments.",
+              "sources": [
                 {
-                  "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-                  "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-                  "source": "NYT Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+                  "title": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says",
+                  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWpDNmNxRTJvOHdXek9wOXhoaDNiMVJuaTQ4T3M4RlFVNEZ6NUs0LXpTNVQ0LWczcTY0b1ZxOG01ekd3cE5VQjhDZlN4WmNCMnBjX1hPenBoMGFUV3o2RXRPdWRrQjJiaFJURkwxUlVEMzR5WFBPbzRqaHZ1eUQzajcydmZWWXd3ME4wTlNuRGU?oc=5",
+                  "source": "DigiTimes",
+                  "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
                 }
               ],
               "x_mentions": []
@@ -106,30 +100,15 @@
       "label": "US Semis / AI Chips",
       "bullets": [
         {
-          "lead": "Equipment suppliers finalize extended supply contracts for future production cycles.",
+          "lead": "Semiconductor equipment suppliers finalize contracts for 2028 and 2029.",
           "segments": [
             {
-              "text": "Leading lithography and deposition vendors are locking in supply POs for twenty-eight and twenty-nine.",
+              "text": "Leading toolmakers including AMAT, ASML, LRCX, TEL, and KLA are locking in purchase orders as fab demand holds firm.",
               "sources": [],
               "x_mentions": [
                 {
                   "handle": "@jukan05",
                   "url": "https://x.com/jukan05/status/2117796874392609013"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "lead": "Indium phosphide supply agreements secure key raw material volumes.",
-          "segments": [
-            {
-              "text": "Significant wafer supply commitments have been executed to maintain manufacturing throughput for photonics components.",
-              "sources": [],
-              "x_mentions": [
-                {
-                  "handle": "@zephyr_z9",
-                  "url": "https://x.com/zephyr_z9/status/2117681468738777552"
                 }
               ]
             }
@@ -141,42 +120,20 @@
       "label": "Autos / EVs",
       "bullets": [
         {
-          "lead": "Hyundai and Kia settle engine fire litigation for eighty million dollars.",
+          "lead": "BYD closes out 2026 as Brazil's fourth-largest automaker.",
           "segments": [
             {
-              "text": "The automotive manufacturers resolved class actions tied to fire-prone engine defects.",
+              "text": "The Chinese EV giant nearly doubled its market share in the region despite facing moderating overall sales growth globally.",
               "sources": [
                 {
-                  "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
-                  "link": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
-                  "source": "NYT Business",
-                  "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
-                }
-              ],
-              "x_mentions": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Energy / Commodities",
-      "bullets": [
-        {
-          "lead": "Crude oil closes out the year as top commodity gainer.",
-          "segments": [
-            {
-              "text": "Ongoing geopolitical tensions and supply risk premiums kept energy prices elevated relative to precious metals.",
-              "sources": [
-                {
-                  "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-                  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-                  "source": "Reuters Business (via Google News)",
-                  "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+                  "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
+                  "link": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+                  "source": "Investing.com",
+                  "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
                 },
                 {
-                  "title": "Oil Market Braces for Surplus as Year Ends With Fresh Iran Risk",
-                  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmlxSlB2TVRMSTdvWTZMTUhubS1JclVHSWFjYmFZZHZPaHg0R0VnSjFxR2gzcU9IcnNyUmRLeG9wVXA5MkE1dkc5X0hubHBVa1NrbHlJWWpPUm1rTXlOR3AxWW9EWThZd3A2bXRvaUlUUXY5NDFiMGxJaUQyRE04aGhpZE9rcjhTdTNqeXJzSVdtZlhfU3lQOS1PQUxiTm9JN28xVFZ2MldWMGQyOVItQ2NVTE0?oc=5",
+                  "title": "BYD Overseas Sales Surge to More Than 1.8 Million for First Time",
+                  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmtyeU01RlVhbENrVlJfc3lBVTB0Uk5LNVpaajZxRVBNWlR0ZzhORzZLX1QtZ1AwZUI4MEVNTE44aTFnakhFU3FYeWtIRUFib1ViRHVCczB2UGlFUW10WWlhZkFXaF8tZTV2SDBzSTVzdWQxbTVXdjFiZFFDUndibzlRSjNQSFNwbG9IZG5sbWsydUM3eXhkU18tUDhpMTNGWW5IY3lqNHpRT1NwckxGeGtvQnAydw?oc=5",
                   "source": "Bloomberg (via Google News)",
                   "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
                 }
@@ -190,51 +147,45 @@
   ],
   "watchlist": [
     {
-      "name": "Crude Oil",
-      "note": "Monitor Middle East developments and potential supply disruptions following strike deliberations.",
+      "name": "BYD",
+      "note": "Watch overseas delivery metrics and regulatory headwinds in Latin America and Europe.",
       "sources": [
         {
-          "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-          "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-          "source": "Financial Times",
-          "favicon": "https://www.google.com/s2/favicons?domain=ft.com&sz=64"
+          "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
+          "link": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+          "source": "Investing.com",
+          "favicon": "https://www.google.com/s2/favicons?domain=investing.com&sz=64"
         },
         {
-          "title": "Oil Prices Jump As Trump Says He Hasn’t Made Decision On Further Strikes In Iran",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZU16RnhVSDh6Z1Ric203eXJIM3ZWRVVMcjlmWmo1Y3VESmo5MklSOEpXMTlYblpuMjJlSDVjWmtNMUw3d1Uyc0d5UEdXVWdGVHR2Vk0wMENsV1RCNTF5dS1naW1aYjFBYmhQVTVSalF0cUR1RnVYSXR6ZHNSb2U5Q3g4S2tuMjV2T1M2VF9oajBkbnpBNF9ST29MV19CcUpLam1pcTBKeVV6UXRtQXFLV1d1Z1lzY2kxVUJyZDkzcG14dE5SLWI4Q3Q5R2E?oc=5",
-          "source": "Forbes Markets",
-          "favicon": "https://www.google.com/s2/favicons?domain=forbes.com&sz=64"
-        },
-        {
-          "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-          "source": "Reuters Business (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+          "title": "BYD Overseas Sales Surge to More Than 1.8 Million for First Time",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmtyeU01RlVhbENrVlJfc3lBVTB0Uk5LNVpaajZxRVBNWlR0ZzhORzZLX1QtZ1AwZUI4MEVNTE44aTFnakhFU3FYeWtIRUFib1ViRHVCczB2UGlFUW10WWlhZkFXaF8tZTV2SDBzSTVzdWQxbTVXdjFiZFFDUndibzlRSjNQSFNwbG9IZG5sbWsydUM3eXhkU18tUDhpMTNGWW5IY3lqNHpRT1NwckxGeGtvQnAydw?oc=5",
+          "source": "Bloomberg (via Google News)",
+          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
         }
       ],
       "x_mentions": []
     },
     {
-      "name": "Canadian Autos",
-      "note": "Track retaliatory measures and trade policy updates regarding the 35 percent tariff plan.",
+      "name": "SK Hynix",
+      "note": "Monitor corporate restructuring and advanced memory technology deployment timelines.",
       "sources": [
         {
-          "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-          "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-          "source": "NYT Business",
-          "favicon": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=64"
+          "title": "곽노정 SK하이닉스 사장 \"AI가 세상 바꾸는 속도보다 빨라야\"",
+          "link": "https://www.joongangenews.com/news/articleView.html?idxno=574654",
+          "source": "Naver 뉴스 · 반도체",
+          "favicon": "https://www.google.com/s2/favicons?domain=naver.com&sz=64"
         },
         {
-          "title": "US raises tariff on Canadian autos, intensifying trade war",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-          "source": "Reuters Business (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=reuters.com&sz=64"
+          "title": "SK hynix Inc. ADR (SKHY) Stock Price Today - The Wall Street Journal",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TNS1odXZqVDRablNUVmtKQmlQa2N5V2wwUW5helN0bXlZUXV0REROSUFHNXVickFLbVlWajBBYTd5LU9lU2dSYmp6TG55RW5YZWtxUw?oc=5",
+          "source": "WSJ Markets",
+          "favicon": "https://www.google.com/s2/favicons?domain=wsj.com&sz=64"
         },
         {
-          "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHF6Z1F3Q2ZhUk1NMHZHa2NPLWZ6RjRSSVdEd3FESmFHZlZOQlg0bTBiTThiYkZ0NTNhOXBROTM4V3ZKc3JhUDFIcnJMVGlZa3p0U0VudjBjWWhUdkxvWXVLLUtXQndRSDlnWjNXWDUyQk9IY0NmaFZmV2dJWGdoOVNPZnJaV2dsRlYwNTB4clc1cGtKbUwwY2dzTnZwcmo3M3FFTVR3?oc=5",
-          "source": "Bloomberg (via Google News)",
-          "favicon": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=64"
+          "title": "SK Hynix targets memory cheaper than DRAM, faster than NAND",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWk4N280NHlva3lkQjFxZHRzR3BCVFU5amN1V2psX1ViZnY0aTRBWXJnd3B0WTlvQ1dLd2lmVDhyWW9ZLW14YlN4a2U5ZUxKaFcxS2Q0QmxXZFJkeHpGVHpLQUxkQWFHSmFFSWNBeHdmbW5UdmdlVUdtWkN1c1VyQjBsSVlmbnlWeVhOb19n?oc=5",
+          "source": "DigiTimes",
+          "favicon": "https://www.google.com/s2/favicons?domain=digitimes.com&sz=64"
         }
       ],
       "x_mentions": []
@@ -370,6 +321,6 @@
       "change_pct": -0.63
     }
   ],
-  "story_count": 52,
-  "bucket_count": 11
+  "story_count": 41,
+  "bucket_count": 10
 }

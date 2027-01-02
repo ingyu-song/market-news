@@ -1,0 +1,142 @@
+{
+  "generated_at": "2027-01-02T02:23:22+00:00",
+  "mode": "weekly",
+  "for_week_start": "2026-12-27",
+  "for_week_ending": "2027-01-02",
+  "days_covered": 7,
+  "headline": "Markets Hit by Trump Auto Tariffs, Hawkish Fed Minutes, and AI Security Risks",
+  "summary": "Equities retreated over the past week as escalating trade tensions met hawkish Fed minutes pointing toward potential rate increases. President Trump enacted a 35 percent tariff on Canadian auto imports and allowed the China AI chip access bill to pass without signature, sparking immediate retaliatory warnings. Meanwhile, crude oil and Treasury yields surged amid renewed Middle East supply anxieties, contrasting with robust memory pricing and equipment order momentum.",
+  "themes": [
+    {
+      "label": "China / Tariffs / Geopolitics",
+      "narrative": "Trade pressures intensified as Trump escalated Canadian auto tariffs to 35 percent and permitted the China AI chip access bill to become law. Geopolitical tensions remained elevated alongside ongoing Middle East supply anxieties and shipping lane disruptions.",
+      "movers": [
+        "Trump",
+        "Canada",
+        "China",
+        "SMIC"
+      ],
+      "sources": []
+    },
+    {
+      "label": "Fed / Rates / Macro",
+      "narrative": "U.S. Treasury yields pressed toward 25-year peaks following hawkish Fed minutes that signaled a strong lean toward further rate increases. Gold ticked up as the dollar rally paused, while persistent macroeconomic debt pressures weighed on sentiment.",
+      "movers": [
+        "Federal Reserve",
+        "Treasury Yields",
+        "Gold"
+      ],
+      "sources": []
+    },
+    {
+      "label": "US Semis / AI Chips",
+      "narrative": "The semiconductor space navigated evolving trade restrictions and supply chain strains as equipment vendors finalized extended delivery orders for 2028. SK Hynix initiated production of HBM4E chips to intensify competition with Samsung amidst surging memory prices.",
+      "movers": [
+        "SK Hynix",
+        "Samsung",
+        "NVIDIA"
+      ],
+      "sources": []
+    },
+    {
+      "label": "Energy / Commodities",
+      "narrative": "Crude oil and Treasury yields surged as geopolitical risks intensified with potential Iran strikes and trade tariff threats. Prices found a strong floor due to ongoing inventory focus and Middle East supply concerns.",
+      "movers": [
+        "WTI Crude",
+        "Iran",
+        "OPEC"
+      ],
+      "sources": []
+    },
+    {
+      "label": "Software / Internet / Platforms",
+      "narrative": "Equities faced downward pressure as rising Treasury yields combined with surging AI security concerns and code breach reports. Platform integrations and shifting software guidance added to overall tech sector volatility.",
+      "movers": [
+        "OpenAI",
+        "Anthropic",
+        "Microsoft"
+      ],
+      "sources": []
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "SK Hynix",
+      "note": "Monitor production scale and yield performance for new HBM4E memory lines."
+    },
+    {
+      "name": "Federal Reserve",
+      "note": "Track upcoming commentary for further signals on rate hike trajectories and balance sheet actions."
+    },
+    {
+      "name": "Canadian Auto Sector",
+      "note": "Watch for retaliatory measures and official responses following the implementation of 35 percent tariffs."
+    },
+    {
+      "name": "Crude Oil",
+      "note": "Observe Middle East developments and shipping lane updates for potential supply shocks."
+    }
+  ],
+  "x_themes": [
+    {
+      "topic": "Semiconductor equipment suppliers securing 2028-2029 POs",
+      "category": "sectors",
+      "subcategory": "semicap",
+      "summary": "Leading semiconductor equipment suppliers (AMAT, ASML, LRCX, TEL, KLA) are finalizing equipment supply contracts for 2028 and discussing 2029 POs, driven by chipmakers' concerns over AI dominance and extended lead times. This trend of early ordering is expected to continue through at least 2030.",
+      "mentions": [
+        {
+          "handle": "@jukan05",
+          "url": "https://x.com/jukan05/status/2117796874392609013"
+        }
+      ]
+    },
+    {
+      "topic": "AAOI InP supply agreement with Yunnan Germanium",
+      "category": "sectors",
+      "subcategory": "optical",
+      "summary": "AAOI secured a significant Indium Phosphide (InP) supply agreement with Yunnan Germanium for $194M, covering 180k 4-inch wafers at a cost of $1077 per wafer.",
+      "mentions": [
+        {
+          "handle": "@zephyr_z9",
+          "url": "https://x.com/zephyr_z9/status/2117681468738777552"
+        }
+      ]
+    },
+    {
+      "topic": "Market reaction to Abbott's potential loss",
+      "category": "out_of_ai",
+      "subcategory": "macro",
+      "summary": "Citrini questions why market futures are not down more given the expectation of Abbott losing by 4-5 points.",
+      "mentions": [
+        {
+          "handle": "@citrini",
+          "url": "https://x.com/citrini/status/2117812815239262664"
+        }
+      ]
+    },
+    {
+      "topic": "Upcoming article on chip substrates",
+      "category": "sectors",
+      "subcategory": "abf_substrate",
+      "summary": "@damnang2 is preparing to publish an article on chip substrates this week, indicating recent significant news flow in the area.",
+      "mentions": [
+        {
+          "handle": "@damnang2",
+          "url": "https://x.com/damnang2/status/2117674282818195509"
+        }
+      ]
+    },
+    {
+      "topic": "Elon Musk promotes Grok for making calls",
+      "category": "sectors",
+      "subcategory": "software",
+      "summary": "Elon Musk suggests using Grok, an AI bot, for making calls, highlighting its potential application.",
+      "mentions": [
+        {
+          "handle": "@elonmusk",
+          "url": "https://x.com/elonmusk/status/2117722703738310713"
+        }
+      ]
+    }
+  ]
+}
